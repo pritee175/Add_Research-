@@ -15,7 +15,7 @@ Status as of 2026-11-28 (Round 4 added). Sections 0 and 5 are current; other sec
 
 **Model and demo.** Saved models in `baselines/models/` (`model_trainval.joblib`: 86 ads, unchanged; `model_all.joblib`: retrained 2026-11-28 on 112 ads). `python baselines/demo.py --test-set` shows the 15 held-out ads (15/15, interval 0.80-1.00; the main result is the grouped CV). Web demo: `python baselines/web_demo.py`, then open http://127.0.0.1:8765.
 
-**Round 4 (done 2026-11-28).** 15 videos collected; 11 usable (8 promotional, 3 preventive), 4 excluded (A_0081 not Indian; B_0050-B_0052 Tamil/Telugu, removed by the project owner **after** model results were known). The frozen model scored **12/14** on all labelled Round 4 ads and **11/11** after that removal; report both. Labels are AI labels (`ai_ann2`) accepted as final by the project owner, who supplied a label file described as human-assisted; the file reads as AI-written and matched the AI labels on the 11 shared ads, so it is **not** independent human agreement. Metadata: only the visible cigarette or pack in A_0077 and A_0079 was confirmed by the owner. Round 4 audio wavs are not in git.
+**Round 4 (done 2026-11-28).** 15 videos collected; 11 usable (8 promotional, 3 preventive), 4 excluded (A_0081 not Indian; B_0050-B_0052 Tamil/Telugu, removed by the project owner **after** model results were known). The frozen model scored **12/14** on all labelled Round 4 ads and **11/11** after that removal; report both. Labels are AI labels (`ai_ann2`) accepted as final by the project owner, who supplied a label file described as human-assisted; the file reads as AI-written and matched the AI labels on the 11 shared ads, so it is **not** independent human agreement. Reported by the project owner on 2026-11-28: two teammates also watched the full Round 4 videos and approved the labels. This is a human review, not independent labeling, and there is no agreement score. Metadata: only the visible cigarette or pack in A_0077 and A_0079 was confirmed by the owner. Round 4 audio wavs are not in git.
 
 **Progress by part (estimates).** Background research ~80%; dataset v1 ~85%; labels (single annotator, frozen) ~80%; baselines and analysis ~30%; dataset expansion ~10%; paper and release ~5%.
 
@@ -28,7 +28,7 @@ Status as of 2026-11-28 (Round 4 added). Sections 0 and 5 are current; other sec
 6. AI-filled metadata (`promotion_type`, `surrogate_basis`, warning `no` = not seen in sampled frames) is a suggestion, not ground truth. Surrogate labels are a content-based research proxy, not a legal finding.
 
 **What needs to be done next, in order.**
-1. **Human check:** an independent person labels a sample with no AI help and no sight of existing labels (30-ad sheet `ad_dataset/annotation_sheet_human1.html`; Round 4's 11 ads are also unchecked), then compute kappa.
+1. **Human check (done for v1):** two project teammates watched the whole videos and approved the AI-assisted `ann2` labels. This is a human review, not independent labeling, so there is no human-human kappa. Reported by the project owner on 2026-11-28: the same kind of review is also done for the 11 Round 4 ads. Optional later: blind labeling with `ad_dataset/annotation_sheet_human1.html` to get a kappa.
 2. **Verify AI-filled metadata** for Round 4 (brand, year, `promotion_type`, warnings) and complete missing on-screen text. Preventive pan masala is still 0.
 3. **Optional human check:** a person with no AI help labels the 30 ads in `ad_dataset/annotation_sheet_human1.html` (ids in `ad_dataset/annotations/sample_ids_human1.txt`; they need those 30 videos), then `python ad_dataset/tools/merge_ann2.py annotators_human1.csv human1 ann2`.
 4. **Clean the automatic data:** warning, brand and helpline rows in `screen_text.csv`; worst speech rows; verify the AI-filled metadata.
@@ -115,7 +115,7 @@ IDs: `A_xxxx` = commercial/promotional-targeted search, `B_xxxx` = public-health
 | Speech coverage | all usable ads except a few music-only ones |
 | Screen-text coverage | 688 rows incl. excluded ads, all `automatic`; partial for long Round 4 ads |
 | AI labels | `ai_ann2` covers the v1 ads and 14 Round 4 ads |
-| Human labels | v1: `ann2` (AI-assisted, approved by two human reviewers). Round 4: no independent human label |
+| Human labels | v1: `ann2` (AI-assisted, approved by two human reviewers). Round 4: AI labels, approved by two teammates who watched the videos (not independent) |
 
 Why the first nine were excluded: three videos were removed from YouTube; A_0040 is a Pakistani Gold Flake pack (Urdu script); A_0063 is likely a Pakistani ad; A_0039 is a VHS rip of unverified origin; A_0070, A_0071 and A_0073 are explainer videos, not ads. B_0034 and B_0036 are duplicates of B_0019 and B_0003 (transcript match). Rows were kept, not deleted, with `exclude_reason` filled.
 
