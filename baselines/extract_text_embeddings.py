@@ -56,14 +56,16 @@ torch.manual_seed(0); torch.set_num_threads(os.cpu_count() or 4)
 tok = AutoTokenizer.from_pretrained(path); tok.model_max_length = 10 ** 9   # we chunk ourselves; silence the length warning
 model = AutoModel.from_pretrained(path).eval()
 prefix_ids = tok(args.prefix, add_special_tokens=False)['input_ids'] if args.prefix else []
-n_special = len(tok.build_inputs_with_special_tokens([]))
+# newer transformers dropped build_inputs_with_special_tokens; <cls> ids <sep> is the same layout for these models
+special = getattr(tok, 'build_inputs_with_special_tokens', None) or (lambda ids: [tok.cls_token_id] + ids + [tok.sep_token_id])
+n_special = len(special([]))
 body = args.max_len - n_special - len(prefix_ids)
 assert body > 16, 'max-len too small for this prefix'
 
 
 @torch.no_grad()
 def embed_chunk(ids):
-    inp = tok.build_inputs_with_special_tokens(prefix_ids + ids)
+    inp = special(prefix_ids + ids)
     x = torch.tensor([inp]); hs = model(input_ids=x, attention_mask=torch.ones_like(x)).last_hidden_state[0]
     v = hs[0] if args.pooling == 'cls' else hs.mean(0)   # batch of one chunk -> no padding, so a plain mean is the masked mean
     return torch.nn.functional.normalize(v, dim=-1).numpy(), len(ids)
