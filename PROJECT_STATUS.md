@@ -27,6 +27,8 @@ Status as of 2026-11-28 (Round 4 added). Sections 0 and 5 are current; other sec
 5. 15 test ads is too few for single-split claims; report grouped CV.
 6. AI-filled metadata (`promotion_type`, `surrogate_basis`, warning `no` = not seen in sampled frames) is a suggestion, not ground truth. Surrogate labels are a content-based research proxy, not a legal finding.
 
+**Current to-do list (done and remaining): see `REMAINING_WORK.md`.** The notes below are older.
+
 **What needs to be done next, in order.**
 1. **Human check (done for v1):** two project teammates watched the whole videos and approved the AI-assisted `ann2` labels. This is a human review, not independent labeling, so there is no human-human kappa. Reported by the project owner on 2026-11-28: the same kind of review is also done for the 11 Round 4 ads. Optional later: blind labeling with `ad_dataset/annotation_sheet_human1.html` to get a kappa.
 2. **Verify AI-filled metadata** for Round 4 (brand, year, `promotion_type`, warnings) and complete missing on-screen text. Preventive pan masala is still 0.
