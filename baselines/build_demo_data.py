@@ -27,7 +27,7 @@ sp = {}
 for s in ('train', 'val', 'test'):
     ix = [i for i in range(n) if m.split[i] == s]
     sp[s] = dict(n=len(ix), promotional=sum(m.ads[i]['main_label'] == 'promotional' for i in ix), preventive=sum(m.ads[i]['main_label'] == 'preventive' for i in ix))
-te = [i for i in range(n) if m.split[i] == 'test']; tr = [i for i in range(n) if m.split[i] != 'test']; S = m.X_img @ m.X_img.T
+te = [i for i in range(n) if m.split[i] == 'test']; tr = [i for i in range(n) if m.split[i] in ('train', 'val')]; S = m.X_img @ m.X_img.T
 nn = [float(S[i, tr].max()) for i in te]; tt = [float(max(S[i, [j for j in tr if j != i]])) for i in tr]
 G = lambda s: {m.g[i] for i in range(n) if m.split[i] == s}; V = lambda s: {m.ads[i]['youtube_video_id'] for i in range(n) if m.split[i] == s}
 cv = lambda d: dict(f1=round(d['cv']['macro_f1_mean'], 3), sd=round(d['cv']['macro_f1_sd'], 3), acc=round(d['cv']['acc_mean'], 3))

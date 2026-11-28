@@ -1,19 +1,21 @@
 # Project Status and Handover - Indian Addiction-Ad Dataset (v1)
 
-Status as of 2026-11-20. Everything here was checked against the files in this repo on that date. If you only read one section, read **Section 1** and **Section 7**.
+Status as of 2026-11-28 (Round 4 added). Sections 0 and 5 are current; other sections keep the v1 history.
 
 ## 0. START HERE (teammates and AI agents)
 
 **What this repo is.** A research dataset of Indian video ads for alcohol, tobacco and pan masala, labeled promotional vs preventive (with surrogate ads as a hard case), plus baseline classifiers. Target: a pilot paper and a released annotations-and-links dataset.
 
-**Where it stands (2026-11-20, git tag `v1.0-labels`, about 45-50% of a pilot paper, my estimate).**
-- **Data:** 119 collected, **102 usable** (17 excluded or unavailable; the 3 failed downloads are A_0020, B_0024, A_0057). Final labels in `ads.csv` `main_label`: 63 promotional, 38 preventive, 1 unclear_mixed (B_0016). Products: tobacco 37, alcohol 33, pan masala 29, elaichi 3. Preventive by product: tobacco 33, alcohol 5, **pan masala 0**. Promotional tobacco: only 4.
-- **Per-ad features (all automatic, not human-corrected):** speech (`speech.csv`, 347 rows), on-screen text (`screen_text.csv`, 644 rows), 5 sampled frames (`frames.csv`, `ad_dataset/frames/`), evidence notes (`evidence.csv`), AI-filled metadata in `ads.csv` (`promotion_type`, `surrogate_basis`, shown/implied product, warnings, celebrity, language).
+**Where it stands (2026-11-28, git tag `v1.1-round4`; v1 stays reproducible at `v1.0-labels`).**
+- **Data:** 134 collected, **113 usable** (21 excluded or unavailable). Final labels in `ads.csv` `main_label`: 71 promotional, 41 preventive, 1 unclear_mixed (B_0016). Products: tobacco 44, alcohol 37, pan masala 29, elaichi 3. Preventive by product: tobacco 33, alcohol 8, **pan masala 0**. Promotional tobacco: 11.
+- **Per-ad features (all automatic, not human-corrected):** speech (`speech.csv`, 391 rows), on-screen text (`screen_text.csv`, 688 rows; partial for long Round 4 ads), 5 sampled frames (`frames.csv`, `ad_dataset/frames/`), evidence notes (`evidence.csv`), AI-filled metadata in `ads.csv`.
 - **Labels:** `ann1` and `ai_draft` (AI, same pass), `ai_ann2` (second AI pass, all ads), `ann2` (a teammate, all ads; matches `ai_ann2` on 98 of 103, kappa 0.902). Five disagreements (A_0015, B_0016, B_0017, B_0027, B_0030) were adjudicated by Claude with the project owner's approval (`adjudicator_id` = `claude_adj (approved by project owner)`). The project owner then accepted `ann2` as the final human annotator.
-- **Splits (frozen):** train 71 / val 16 / test 15, grouped by campaign or brand, stratified, seed 42.
-- **Baselines (5x5 grouped CV, macro-F1, binary, 101 ads):** majority 0.38, transcript 0.76, screen text 0.88, transcript+screen 0.93, CLIP ViT-L/14 image 0.94, text+image fused **0.96**. Weak spot: preventive messages in non-institutional (film) style, accuracy 0.66-0.82 on only 10 ads. Details: `baselines/README.md`.
+- **Splits:** train 70 / val 16 / test 15 (binary ads, frozen at `v1.0-labels`) plus 11 ads with `split = round4`. The round4 ads take part in cross-validation but not in the frozen train/val/test results.
+- **Baselines (5x5 grouped CV, macro-F1, 112 binary ads):** majority 0.38, transcript 0.75, screen text 0.90, TF-IDF text 0.92, CLIP image 0.91, TF-IDF+CLIP **0.96**, e5 text 0.94, e5+CLIP 0.99. Weak spot: preventive messages in non-institutional style (13 ads: TF-IDF+CLIP accuracy 0.77). Details: `baselines/README.md`, last section.
 
-**Model and demo (built 2026-11-22).** A trained fused model is saved in `baselines/models/`; `python baselines/demo.py --test-set` shows it on the 15 held-out ads (15/15, interval 0.80-1.00; main result is the grouped CV, macro-F1 0.96). Details and caveats: `baselines/README.md`, section "Final model and demo". **Web demo for presentations:** `python baselines/web_demo.py`, then open http://127.0.0.1:8765. Round 4 candidates (15 keep, 13 maybe) are screened in `ad_dataset/candidates/candidates_round4.csv`; **the project owner decided on 2026-11-22 to finish the other work first and add the round-4 ads at the end**, after the teammate can label them. **Text-embedding comparison (2026-11-23):** multilingual-e5 text embeddings alone reach grouped-CV macro-F1 0.960 (TF-IDF 0.932), and e5 text + CLIP images reach 0.991 (previous best 0.961), fixing film-style preventive ads B_0014, B_0028, B_0044 and A_0048; same caveats (circular labels, style/class confound, small n). Results, run commands and caveats: `baselines/README.md`, section "Multilingual text embeddings vs TF-IDF". Run `baselines/extract_text_embeddings.py`, then `baselines/text_embedding_comparison.py`.
+**Model and demo.** Saved models in `baselines/models/` (`model_trainval.joblib`: 86 ads, unchanged; `model_all.joblib`: retrained 2026-11-28 on 112 ads). `python baselines/demo.py --test-set` shows the 15 held-out ads (15/15, interval 0.80-1.00; the main result is the grouped CV). Web demo: `python baselines/web_demo.py`, then open http://127.0.0.1:8765.
+
+**Round 4 (done 2026-11-28).** 15 videos collected; 11 usable (8 promotional, 3 preventive), 4 excluded (A_0081 not Indian; B_0050-B_0052 Tamil/Telugu, removed by the project owner **after** model results were known). The frozen model scored **12/14** on all labelled Round 4 ads and **11/11** after that removal; report both. Labels are AI labels (`ai_ann2`) accepted as final by the project owner, who supplied a label file described as human-assisted; the file reads as AI-written and matched the AI labels on the 11 shared ads, so it is **not** independent human agreement. Metadata: only the visible cigarette or pack in A_0077 and A_0079 was confirmed by the owner. Round 4 audio wavs are not in git.
 
 **Progress by part (estimates).** Background research ~80%; dataset v1 ~85%; labels (single annotator, frozen) ~80%; baselines and analysis ~30%; dataset expansion ~10%; paper and release ~5%.
 
@@ -26,8 +28,8 @@ Status as of 2026-11-20. Everything here was checked against the files in this r
 6. AI-filled metadata (`promotion_type`, `surrogate_basis`, warning `no` = not seen in sampled frames) is a suggestion, not ground truth. Surrogate labels are a content-based research proxy, not a legal finding.
 
 **What needs to be done next, in order.**
-1. **Teammate:** answer in writing whether `ann2` used AI or looked the videos up; record it in Section 7, item 1 and the datasheet.
-2. **Round 4 data collection** (deferred by the project owner to the end; candidates already screened): preventive ads in commercial style (brand drink-driving spots, agency PSAs, Diageo and Pernod Ricard responsible-drinking films), preventive pan masala, promotional tobacco, and promotional ads in a PSA or CSR style. Follow Section 8, Phase 1 (candidates in `ad_dataset/candidates/candidates_all.csv`, new ids continue `B_0047...` and `A_0074...`). Append new rows to `speech.csv` and `screen_text.csv`; label them with a human first.
+1. **Human check:** an independent person labels a sample with no AI help and no sight of existing labels (30-ad sheet `ad_dataset/annotation_sheet_human1.html`; Round 4's 11 ads are also unchecked), then compute kappa.
+2. **Verify AI-filled metadata** for Round 4 (brand, year, `promotion_type`, warnings) and complete missing on-screen text. Preventive pan masala is still 0.
 3. **Optional human check:** a person with no AI help labels the 30 ads in `ad_dataset/annotation_sheet_human1.html` (ids in `ad_dataset/annotations/sample_ids_human1.txt`; they need those 30 videos), then `python ad_dataset/tools/merge_ann2.py annotators_human1.csv human1 ann2`.
 4. **Clean the automatic data:** warning, brand and helpline rows in `screen_text.csv`; worst speech rows; verify the AI-filled metadata.
 5. **Stronger models and analysis:** fine-tuned or multimodal models, per-class errors, ablations that separate style from message.
@@ -99,21 +101,21 @@ IDs: `A_xxxx` = commercial/promotional-targeted search, `B_xxxx` = public-health
 7. **Pre-filled field.** `statutory_warning_present = yes` was set for 12 pan masala ads where a "chewing of pan masala is injurious to health" warning was read from frames. Marked as an automatic suggestion for annotators to confirm.
 8. **Splits.** `make_splits.py` assigns train/val/test grouped by campaign or brand so near-copies never straddle splits, stratified by search target, fixed seed 42. Current: **train 71 / val 16 / test 15**.
 
-## 5. Current numbers (102 usable ads)
+## 5. Current numbers (113 usable ads)
 
 | | Count |
 |---|---|
-| Total rows in `ads.csv` | 119 |
-| Usable | 102 |
-| Excluded | 17 (A_0020, A_0031, A_0039, A_0040, A_0057, A_0062, A_0063, A_0070, A_0071, A_0073, B_0024, B_0034, B_0036, B_0039, B_0043, B_0046, B_0017) |
-| By product | tobacco 38, alcohol 33, pan masala 29, elaichi 3 |
-| By search target | promotional 63, preventive 39 |
-| Preventive by product | tobacco 33, **alcohol 5**, pan masala 0 |
-| Promotional by product | pan masala 30, alcohol 28, tobacco 4, elaichi 3 |
+| Total rows in `ads.csv` | 134 |
+| Usable | 113 |
+| Excluded or unavailable | 21 (includes A_0081, B_0050, B_0051, B_0052 from Round 4) |
+| By product (usable) | tobacco 44, alcohol 37, pan masala 29, elaichi 3 |
+| Final labels | promotional 71, preventive 41, unclear_mixed 1 |
+| Preventive by product | tobacco 33, **alcohol 8**, pan masala 0 |
+| Promotional by product | pan masala 29, alcohol 28, tobacco 11, elaichi 3 |
 | Speech coverage | all usable ads except a few music-only ones |
-| Screen-text coverage | all usable ads (644 rows incl. excluded ads, all `automatic`) |
-| AI labels | `ai_ann2` covers all 103 ads, 102 usable (the 8 round-3 ads are all preventive, high confidence). |
-| Human labels | **0** |
+| Screen-text coverage | 688 rows incl. excluded ads, all `automatic`; partial for long Round 4 ads |
+| AI labels | `ai_ann2` covers the v1 ads and 14 Round 4 ads |
+| Human labels | v1: `ann2` (AI-assisted, approved by two human reviewers). Round 4: no independent human label |
 
 Why the first nine were excluded: three videos were removed from YouTube; A_0040 is a Pakistani Gold Flake pack (Urdu script); A_0063 is likely a Pakistani ad; A_0039 is a VHS rip of unverified origin; A_0070, A_0071 and A_0073 are explainer videos, not ads. B_0034 and B_0036 are duplicates of B_0019 and B_0003 (transcript match). Rows were kept, not deleted, with `exclude_reason` filled.
 

@@ -169,3 +169,34 @@ What to expect: step 5 prints the table above and a `sanity check` line that mus
 Wrong for the fused model: B_0051 (Dinamalar spot, no speech, Tamil on-screen text) and B_0052 (Chennai Traffic Police film). The four preventive ads it got right are barely over the line (P(promotional) 0.35-0.46), so commercial-style preventive ads are still the weak spot, as predicted. All 8 promotional tobacco and surrogate ads were correct.
 
 **How to read it:** n=14 is tiny and the interval is wide. The labels are AI labels (the model watched the frames and read the transcript) **pending human review**, so scores are provisional. Round 4 on-screen text is **partial**: for long ads only the first and last contact sheets, and for 4 ads only some frames, were read; warnings or end cards in unread frames are missing. Speech is automatic and uncorrected (A_0074 and B_0051 have none). The model was **not** retrained, so this is a clean second held-out set. Wills (A_0024) and Royal Stag (A_0012) are in the v1 test split, not in training. Promotion type (`surrogate_verified`) and brand attribution are AI-filled and unverified. **Next:** a human labels these 14 blind, then merge them into `ads.csv` only after review and a new split plan.
+
+# Retraining with Round 4 (2026-11-28)
+
+The 11 usable Round 4 ads were appended to `ad_dataset/annotations/` and all evaluations were re-run on 112 binary ads (71 promotional, 41 preventive). **The tables in the sections above are the 101-ad v1 results** (git tag `v1.0-labels`).
+
+| Model | CV macro-F1, 101 ads | CV macro-F1, 112 ads | CV acc, 112 ads |
+|---|---|---|---|
+| majority class | 0.38 | 0.38 +/- 0.04 | 0.62 |
+| transcript only | 0.76 | 0.75 +/- 0.09 | 0.77 |
+| screen text only | 0.89 | 0.90 +/- 0.08 | 0.91 |
+| TF-IDF transcript + screen | 0.93 | 0.92 +/- 0.08 | 0.93 |
+| CLIP image | 0.94 | 0.91 +/- 0.07 | 0.93 |
+| TF-IDF + CLIP | 0.96 | 0.96 +/- 0.07 | 0.97 |
+| e5 text | 0.96 | 0.94 +/- 0.06 | 0.95 |
+| e5 + CLIP | 0.99 | 0.99 +/- 0.02 | 0.995 |
+
+Frozen test split (same 15 ads, trained on train+val): fused 15/15, image 15/15, text 14/15, as before.
+
+| Subset (out-of-fold accuracy) | n | TF-IDF | CLIP | TF-IDF+CLIP | e5+CLIP |
+|---|---|---|---|---|---|
+| surrogate promotional | 28 | 0.99 | 0.87 | 1.00 | 1.00 |
+| direct promotional | 43 | 0.96 | 0.98 | 1.00 | 1.00 |
+| preventive, non-institutional | 13 | 0.68 | 0.85 | 0.77 | 0.95 |
+| preventive, NGO/government | 28 | 0.96 | 0.93 | 0.98 | 1.00 |
+| all | 112 | 0.93 | 0.92 | 0.97 | 0.99 |
+
+**Round 4 held-out result (the earlier section):** the frozen model was correct on 12 of all 14 labelled Round 4 ads. After the project owner removed the three Tamil/Telugu ads, a decision made after seeing the results, it is 11 of 11 (Wilson 95% 0.74-1.00; 3 preventive, 8 promotional); text only 9/11, image only 9/11. Report both. `results_round4.json` keeps the 14-ad run; re-running `round4_eval.py` now would overwrite it with the 11-ad subset.
+
+**Caveats:** Round 4 labels are AI labels accepted by the project owner, not independent human labels. Wills ads fall into two grouping keys (campaign `CAMP_WILLS_TEAM` and brand `Wills`), so some CV folds train on one Wills ad and test on another; this may raise scores slightly. Circularity and the style/class confound remain.
+
+**Environment:** the new features and results were produced with transformers 5.17; `extract_text_embeddings.py` has a small compatibility fix, and the 101 earlier text vectors and 512 earlier image vectors came out identical (cosine 1.0).

@@ -55,3 +55,11 @@ Why created: no existing public dataset labels Indian ads (or any ads, in any co
 - Metadata fields `promotion_type`, `surrogate_basis`, `statutory_warning_present` ('no' = not seen in sampled frames), `responsible_message_present` and `shown_product`/`implied_product` were filled by AI on 2026-11-06 and are unverified suggestions. `evidence.csv` rows for rounds 2-3 are generated from screen text and speech, not hand-written.
 - `frames.csv` currently holds frames extracted for AI review purposes (regular percentage-based sampling, 5 per ad) rather than frames specifically curated for model training (e.g. deliberately including brief logo/warning flashes) — may need resampling before use as model input.
 - `speech.csv` and `screen_text.csv` are populated automatically and still need manual correction; speech segments come from Sarvam in chunks of up to 25 s, so long ads have few, long rows.
+
+## 9. Round 4 update (2026-11-28, version v1.1-round4)
+This section is current and replaces the counts above.
+- **Composition:** 134 rows, 113 usable (21 excluded or unavailable): 71 promotional, 41 preventive, 1 unclear_mixed. Products: tobacco 44, alcohol 37, pan masala 29, elaichi 3. Preventive: tobacco 33, alcohol 8, pan masala 0. Promotional: pan masala 29, alcohol 28, tobacco 11, elaichi 3.
+- **Splits:** train 70 / val 16 / test 15 unchanged; the 11 new usable ads have `split = round4`.
+- **Collection:** 15 YouTube videos, same pipeline (Sarvam speech from audio only, on-screen text read by a vision-language model, 5 frames). A_0081 was excluded as not Indian. B_0050, B_0051 and B_0052 (Telugu and Tamil) were excluded by the project owner on 2026-11-28 **after** model results were known; v1 keeps its Tamil, Bengali and Marathi ads.
+- **Labels:** AI labels (`ai_ann2`), accepted as final by the project owner. The owner supplied a second label file described as human-assisted; it reads as AI-written and matched the AI labels on the 11 shared ads. It is not stored as an annotator and is **not** independent human agreement. No kappa is reported for Round 4.
+- **Unverified:** metadata is AI-filled (the owner confirmed only that a cigarette or pack is visible in A_0077 and A_0079). On-screen text is partial for long ads. Speech is uncorrected.
