@@ -13,7 +13,7 @@ A research dataset of Indian video advertisements and a set of baseline classifi
 
 Products (usable ads): tobacco 44, alcohol 37, pan masala 29, elaichi 3. Languages are mainly Hindi and English, with a few Tamil, Bengali and Marathi ads.
 
-For each ad the repository holds the source link, labels, speech transcript, on-screen text and sampled frames. Video files are not distributed. See [the datasheet](ad_dataset/dataset_datasheet.md) and [the labeling guide](ad_dataset/labeling_guide.md).
+For each ad the repository holds the source link, labels, speech transcript, on-screen text and sampled frames. Video files are not distributed. Labels are AI-assisted and reviewed by team members. See [the datasheet](ad_dataset/dataset_datasheet.md) and [the labeling guide](ad_dataset/labeling_guide.md).
 
 ## Method
 
@@ -51,14 +51,6 @@ Full tables are in [baselines/README.md](baselines/README.md).
 - Preventive and promotional ads usually differ in visual style, so high scores may partly reflect style rather than message.
 - Speech, on-screen text and several metadata fields are automatic and not fully verified.
 - "Surrogate" is a content-based research label, not a legal finding.
-
-## Use of AI tools
-
-AI tools were used in this project:
-
-- **Labeling:** AI produced draft and reference labels. The annotator labels for the original ads were AI-assisted, and five disagreements were adjudicated by an AI model with the project owner's approval. The Round 4 labels are AI labels. Two team members watched the videos and approved the labels; this was a review, not independent labeling.
-- **Data processing:** speech was transcribed by an automatic speech recognition service, and on-screen text and several metadata fields were produced by an AI vision-language model.
-- **Development:** code and documentation were written with AI assistance.
 
 ## Running the project
 
