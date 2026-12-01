@@ -100,11 +100,8 @@ The first two steps download the pretrained models. Features are already include
 
 ## Future work
 
-1. Independent labeling of a 30-ad sample (`ad_dataset/annotation_sheet_human1.html`) to measure agreement.
-2. Verification of metadata and correction of automatic text.
-3. Experiments that separate message from visual style.
-4. More ads, especially preventive alcohol and pan masala.
-5. A public release of labels and links with a license.
+1. More ads, especially preventive alcohol and pan masala.
+2. A public release of labels and links with a license.
 
 ## Working rules
 
