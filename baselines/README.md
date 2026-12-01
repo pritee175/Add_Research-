@@ -59,8 +59,6 @@ Findings
 
 **Held-out test split (15 ads, trained on train+val only):** fused 15/15 correct (95% Wilson interval 0.80-1.00), image only 15/15, text only 14/15. Per-ad probabilities: `results_final_test.csv`. This agrees with the grouped CV (macro-F1 0.96) but 15 ads is too few to report 1.00 as an accuracy; **quote the cross-validated numbers as the main result** and the test split as a sanity check.
 
-**Informal out-of-sample check** (`external_check.py`): 15 round-4 "keep" candidates (6 drink-driving films, 8 old Indian cigarette TV ads, 1 Royal Stag short film) downloaded to `.tmp/` and never used for training or added to the dataset. Image-only predictions vs my expected labels (from titles and descriptions, NOT human-annotated): 12 videos were scored before the machine ran out of memory; **11 of 12 agreed** (5/6 drink-driving films, 6/6 cigarette ads). The one miss: "Chennai Traffic Police Advises (Do Not Drink and Drive)", predicted promotional at P=0.70. Three videos (Wills 96 World Cup, an old Doordarshan cigarette ad, the Royal Stag short film) were not scored. Treat this as a sanity check, not a result: n is tiny and the labels are unverified.
-
 **Demo** (`demo.py`):
 ```
 python baselines/demo.py --test-set                  # the 15 held-out ads: true vs predicted vs probability
@@ -168,7 +166,7 @@ What to expect: step 5 prints the table above and a `sanity check` line that mus
 
 Wrong for the fused model: B_0051 (Dinamalar spot, no speech, Tamil on-screen text) and B_0052 (Chennai Traffic Police film). The four preventive ads it got right are barely over the line (P(promotional) 0.35-0.46), so commercial-style preventive ads are still the weak spot, as predicted. All 8 promotional tobacco and surrogate ads were correct.
 
-**How to read it:** n=14 is tiny and the interval is wide. The labels are AI labels (the model watched the frames and read the transcript) **pending human review**, so scores are provisional. Round 4 on-screen text is **partial**: for long ads only the first and last contact sheets, and for 4 ads only some frames, were read; warnings or end cards in unread frames are missing. Speech is automatic and uncorrected (A_0074 and B_0051 have none). The model was **not** retrained, so this is a clean second held-out set. Wills (A_0024) and Royal Stag (A_0012) are in the v1 test split, not in training. Promotion type (`surrogate_verified`) and brand attribution are AI-filled and unverified. **Next:** a human labels these 14 blind, then merge them into `ads.csv` only after review and a new split plan.
+**How to read it:** n=14 is tiny and the interval is wide. The labels are AI labels (the model watched the frames and read the transcript) **pending human review**, so scores are provisional. Round 4 on-screen text is **partial**: for long ads only the first and last contact sheets, and for 4 ads only some frames, were read; warnings or end cards in unread frames are missing. Speech is automatic and uncorrected (A_0074 and B_0051 have none). The model was **not** retrained, so this is a clean second held-out set. Wills (A_0024) and Royal Stag (A_0012) are in the v1 test split, not in training. Promotion type (`surrogate_verified`) and brand attribution are AI-filled and unverified. These ads were merged into the main dataset on 2026-11-28 (see the last section).
 
 # Retraining with Round 4 (2026-11-28)
 
