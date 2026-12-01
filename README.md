@@ -1,4 +1,4 @@
-# Promotional or Preventive? Indian Alcohol, Tobacco and Pan Masala Video Ads
+# Indian Video Advertisements Related to Addiction-Causing Products
 
 A research dataset of Indian video advertisements and a set of baseline classifiers that predict whether an ad is **promotional** (makes the product or brand attractive) or **preventive** (warns against use). Surrogate advertising, where a brand name is used to push another product, is included as a hard case.
 
