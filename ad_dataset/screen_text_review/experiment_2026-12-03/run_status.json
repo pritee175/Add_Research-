@@ -1,0 +1,135 @@
+{
+  "state": "complete",
+  "root": "C:\\Users\\tanvi\\OneDrive\\Desktop\\FINAL_PROJECT_INTERNSHIP\\Add_Research-\\.tmp\\experiments\\screen_text_2026-12-03",
+  "original_source": "git HEAD screen_text.csv",
+  "original_git_commit": "235e3c9b1414cde1a2947a91e640d4dd991d1e90",
+  "original_screen_sha256": "760e62838fde01af75a540d21151cd33a49e1c287c19cead1edcf939d36c425e",
+  "revised_screen_sha256": "dc4e20274cba9530e9d119544ae881b5cc1bd0fa2c369813e0f513092ee62228",
+  "embedding_revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "stages": [
+    {
+      "name": "before_text_baseline",
+      "exit_code": 0,
+      "seconds": 13.4
+    },
+    {
+      "name": "before_image_fusion_baseline",
+      "exit_code": 0,
+      "seconds": 10.8
+    },
+    {
+      "name": "before_text_embedding_comparison",
+      "exit_code": 0,
+      "seconds": 7.9
+    },
+    {
+      "name": "revised_extract_text_embeddings",
+      "exit_code": 0,
+      "seconds": 49.9
+    },
+    {
+      "name": "revised_text_baseline",
+      "exit_code": 0,
+      "seconds": 30.1
+    },
+    {
+      "name": "revised_image_fusion_baseline",
+      "exit_code": 0,
+      "seconds": 25.0
+    },
+    {
+      "name": "revised_text_embedding_comparison",
+      "exit_code": 0,
+      "seconds": 18.8
+    },
+    {
+      "name": "revised_hard_subsets",
+      "exit_code": 0,
+      "seconds": 24.5
+    },
+    {
+      "name": "revised_final_model",
+      "exit_code": 0,
+      "seconds": 6.7
+    },
+    {
+      "name": "revised_build_demo_data",
+      "exit_code": 0,
+      "seconds": 7.0
+    },
+    {
+      "name": "revised_demo",
+      "exit_code": 0,
+      "seconds": 5.7
+    }
+  ],
+  "protected_files_changed": [],
+  "protected_hashes": {
+    "baselines/build_demo_data.py": "98ca5cfe244bea4a387ee7ed25bcb7481fb95ce4d5ea1178ee401ce860ec11cd",
+    "baselines/clip_embed.py": "074c764be57508fd6a26f31a452af89690aba5ee5ed1ba6fb6443b003d4d772f",
+    "baselines/demo.py": "43d8963b996d0b958b21c794f019b7004d57f9d9428ba8066603ec832cbee668",
+    "baselines/external_check.py": "b5d85a3e6a8fc8df9c81dff9c44f3bf9972b9d6eb716e6db69bd3200dcb68ebe",
+    "baselines/extract_clip_features.py": "ac821f6c8ffae428a9fcc76ffa19f4485416a1a6a984d705020f91249dca6ddb",
+    "baselines/extract_text_embeddings.py": "4be3f4cd4d8a67a93c0e906ae0951576ba64eb6cdc214e085751a8d4163980a8",
+    "baselines/final_model.py": "707cb23e75fedc636be4e8b9f3a0a2240852c5b8b1f4a3edef26024bd7ac00f8",
+    "baselines/fused_model.py": "76c6da50d132fb56abf395642f362c77658dd9b539ab0d3422ed1337acec4d49",
+    "baselines/hard_subsets.py": "b77b9e2f54a023dbee4966b50cd2164f70ae2831a4a8ae2e24d055521cf6f9f7",
+    "baselines/image_fusion_baseline.py": "93bd6c72e547809c44fcb321f59ab90b0753ee5f9bc68f612c43970dc820c692",
+    "baselines/predict_video.py": "f25e590201667518cfe742cb0cbb7a8c3a7416bcb240ddb36a2d16cd313e067c",
+    "baselines/README.md": "8e1f5443749a1497d4e6f0625712555ee4e6a1a82aaf64eef4163d9f666d8ff6",
+    "baselines/results_final_test.csv": "a90b960889f1fda5980d2c3ef5f06adc4950ea557fc40d8f39e10bdfc580b373",
+    "baselines/results_final_test.json": "9de0ffe110c4a10d538fb43e00e8f5c5d821f8eb3af54ae23b258b24abd9f225",
+    "baselines/results_hard_subsets.json": "0238059656b1336b626f3635683b01860fd9bdea675dbdb679107c1a6063f463",
+    "baselines/results_image_fusion.json": "22e7c635508d0e3e7b120badbd88156f457f2a411f2273d5cfc666de720db047",
+    "baselines/results_round4.json": "ad345765dde16c28cbdcf98bdac460a5a7be5f45a8c419797d7da09e16fa14f7",
+    "baselines/results_text.json": "13ea448aeebc4d8892e4273eaf2828c86520ba9d186fdeca7175735f633c546f",
+    "baselines/results_text_embeddings_multilingual-e5-base.json": "42723372e602fdbb5d9a36fce7eb48165e91a5359f895485ebd8a666ce199564",
+    "baselines/round4_eval.py": "a731948757b9f55f462c3eb06e0d7f88a54a9f4106db0b75885848ed29b99016",
+    "baselines/text_baseline.py": "eff56296ca866c0a4504dffabcfbd45263ba1a8f120540e1ee1fa130caee19ec",
+    "baselines/text_embedding_comparison.py": "56d9bb4bedbf412efe5a9c540c5edf93fd6bef76bece06c81f05e28d02d405a9",
+    "baselines/web_demo.py": "b8b020d3fdbefee0cba9b5445d4ee9a6baad3429fd0aed418479467208cb7860",
+    "baselines/features/clip_vitl14_frames.json": "2e0f6238e6c1e0212c96d31039f63e6994ad30262bac4f5cac66814b0dfed6a3",
+    "baselines/features/clip_vitl14_frames.npz": "8ea48316e2234ba97694c18c99e32e122708c7ee87099d2240559563bacaaace",
+    "baselines/features/text_multilingual-e5-base.json": "678658e5bd74f1c62b52b1eab0f0d4914471379c8a9d7d2d0aeb14b4d30b6325",
+    "baselines/features/text_multilingual-e5-base.npz": "d174e619e7972344d21f8ca3bbed2ac0d1f660e8a4178703b7174ef9ef0e70e0",
+    "baselines/models/model_all.joblib": "7cb20159c374b2318281dbf62216ef1e32d829cc4e0d8d7408a8abe5a57ec3f4",
+    "baselines/models/model_trainval.joblib": "155cf9f8f94d3cb9cbe72667080a05ef6b010d5474ecf173c12ff94483f1cc98",
+    "baselines/web/demo_data.json": "6ebc50cf5e8836725f0a0b6663568b46977ab94d3b2883a309ad5488ea4ef7f3",
+    "baselines/web/index.html": "a0efe7a4e1b1660ee794c3178501801f3a29f02c2a7747b90760124fa6c4189a",
+    "ad_dataset/annotations/ads.csv": "41f96d4789f92aac084f2f1a787a027820ef52e292cb799558341cdad47e48eb",
+    "ad_dataset/annotations/annotators.csv": "145572c61476768bb386cb3bc76824a0a60ef769dc86b3c0f3da298f2d7428b3",
+    "ad_dataset/annotations/annotators_ann2.csv": "556873bbe8693db1e231434f6871874d8c0ade4f5652b04fc27942de39558e0f",
+    "ad_dataset/annotations/evidence.csv": "83c31199a0e346c1ef12955876b3484fd0bb1ddf53f0f89858690509009f8d8d",
+    "ad_dataset/annotations/frames.csv": "a7d59c04311be2b163b790c2772026f35721f42a135ea464d47691a138beecc6",
+    "ad_dataset/annotations/sample_ids_human1.txt": "2ca32994399ebf329c47495c6b484c32827cb45612bb7fdc08d72ad85cdb8065",
+    "ad_dataset/annotations/screen_text.csv": "d1e2ccbd812c6dfed12c8ea312d76de29cfa38f63005fd8ad12d2ed7093f8418",
+    "ad_dataset/annotations/speech.csv": "be0eef0f7e7e1fb922dc26c595cb63e33da34de430003792e96d4624a273492c",
+    "scripts/apply_screen_text_reread.py": "5da6ecb7dc13bbf76f1b89413b5678672330a6c9246bb754abd6da72832eb5eb",
+    "scripts/apply_screen_text_review_dec03.py": "15fcc06507f9fe8e22b2c1a483fbd8f31bf2ba15e64a1a6efdc054a495e00419",
+    "scripts/build_screen_text_revision.py": "47367dc79bb6a0e3433c136e61b8b753a1206ba6bcaf047b77b63ec2fcf89c6f",
+    "scripts/check_screen_text.py": "7a367ca226da2e6eadc04d2aad29e688bfbcf6569f9edb930a58a438dacc8875",
+    "scripts/extract_keyframes.py": "f89e7a4585b741dbafbe8005507d9c332fe83802c4d7efba090038da574f87c5",
+    "scripts/extract_keyframes_v2.py": "bd46d028bf15fee5adf53ae894f3e8a9193d9fb0cef596eb726552d1e3158634",
+    "scripts/make_contact_sheets.py": "1aecf1f1745c74e970194cec15dbfed0486ffcae20a1add1e610c9ee82fa7786",
+    "scripts/make_reading_sheets.py": "8b1e6f90e6d9f7c17a9cff38d9f00e713c9f5cf6f3b9e3c0f504271f414f046f",
+    "scripts/round4_build.py": "96e749ccf965680c6a823eb36e8ec21de312481eb9ad3c96eab578769a78f8fd",
+    "scripts/round4_ingest.py": "171828495ffab3aacf8771e0d73a6c153661276712618b10247f03a4947d385c",
+    "scripts/round4_sheets.py": "5a13e749d6ed66d9549750b941f1e18d552424be7a399da6b86a63f263241871",
+    "scripts/run_screen_text_experiment.py": "312bcf0fcfe67a78be5be2fdf7fe653ba1bfe039dd9c8a138695ea70acaf92d1",
+    "scripts/search_candidates_round4.py": "73c7c5fb5093c85ffdc13d332349b02c397671dc0498b85e7bcabd882dc7da5e",
+    "scripts/second_ocr_check.py": "8bdbfa4765b55610471286c9c4992d63345d25356f337f803cb035147190d718",
+    "scripts/step1_audio_ocr.py": "1534437db7711bd90f2cbe42526b3b1d70710bf2c6a2e64417eb68a060aa387e",
+    "scripts/step2b_asr_openai.py": "9dfb035266e9bca556bd0d5d922ce046007fef5d978e885931d9f0a513968ea9",
+    "scripts/step2c_asr_fw.py": "4c194010a1a130704d32276b4df8a5a4ba8d4ac3d2141962634124ceb4ee4478",
+    "scripts/step2d_asr_sarvam.py": "31295e5f21b3495b9f7a2183449ff8139191f55037a610cbf700f67661157e82",
+    "scripts/step2_asr.py": "4ebe9aa79fb0f109b01b2918fc2380abbc40989bd1515b0a85363978f840f9ed",
+    "scripts/step3b_screen_text_vlm.py": "7abe6b77d8ea594cf9ee3071d1f7ae8599426172edff26a10332f9d8ee4a5a24",
+    "scripts/step3_assemble.py": "5fe3c72a65a3ba97f2423ce9730aef8db9132f966363f481afa3deb513fe799e"
+  },
+  "supplemental_control": {
+    "original_e5_regenerated": true,
+    "comparison_rerun_exit_code": 0,
+    "log": "before_text_embedding_comparison_regenerated.log",
+    "reason": "Same installed encoder libraries for before and revised text features"
+  }
+}

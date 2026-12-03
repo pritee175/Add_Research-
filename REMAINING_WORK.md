@@ -1,5 +1,8 @@
 # What is done and what is remaining (as of 2026-11-28)
 
+> **Update 2026-12-01 (work paused).** Task 7 (correct the automatic text) is **started, not finished**, for screen text only. Still open from it: re-run evaluations, second OCR pass, human check of new rows, ads not yet read, and all of `speech.csv`. Tasks 1-5 are unchanged. (Independent labeler: the warning below still applies; do not open the linked file.) Full record, commands and remaining tasks: `RESUME_HERE.md`.
+
+
 Read this first. It is the current to-do list. Background and rules are in `PROJECT_STATUS.md`.
 
 **Warning for the person doing the independent label check (task 1):** stop here. Do not read the rest of this file, `PROJECT_STATUS.md`, `baselines/` or any CSV in `ad_dataset/` until you have finished labeling.

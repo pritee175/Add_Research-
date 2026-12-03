@@ -1,5 +1,8 @@
 # Text baselines (2026-11-20)
 
+> **Update 2026-12-01 (work paused).** `screen_text.csv` on branch `improve-screen-text` now has 783 rows (was 688). **No score in this file has been re-run on it**; all of them belong to the old text. Full record, commands and remaining tasks: `../RESUME_HERE.md`.
+
+
 Task: promotional vs preventive (binary; the single unclear_mixed ad is dropped). 101 ads: 63 promotional, 38 preventive.
 Model: TF-IDF (word 1-2 grams + char 2-5 grams) + logistic regression, class-balanced. Run `python baselines/text_baseline.py`.
 Never used as input: `main_label`, `final_reason`, `search_target`, `evidence.direction`, annotator fields.

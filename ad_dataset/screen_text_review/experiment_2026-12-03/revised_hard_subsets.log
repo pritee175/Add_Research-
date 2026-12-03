@@ -1,0 +1,7 @@
+subset                                   n                    text                   image              text+image
+surrogate promotional                   28        1.00 [1.00,1.00]        0.87 [0.75,0.96]        1.00 [1.00,1.00]
+direct promotional (control)            43        0.96 [0.92,0.99]        0.98 [0.93,1.00]        1.00 [1.00,1.00]
+preventive non-institutional            13        0.68 [0.46,0.88]        0.85 [0.65,1.00]        0.78 [0.57,0.97]
+preventive NGO/government (control)     28        0.96 [0.88,1.00]        0.93 [0.84,1.00]        0.97 [0.91,1.00]
+all                                    112        0.94 [0.90,0.97]        0.92 [0.87,0.97]        0.97 [0.94,0.99]
+hard ads wrong in most repeats: {'text': ['B_0028', 'B_0042', 'B_0044', 'B_0047', 'B_0048'], 'image': ['A_0017', 'A_0046', 'A_0072', 'A_0082', 'B_0004', 'B_0021'], 'text+image': ['B_0021', 'B_0044']}

@@ -1,5 +1,8 @@
 # Dataset Datasheet — Indian Addiction-Ad Dataset (v1, living document)
 
+> **Update 2026-12-01 (work paused).** 95 screen-text rows were added and 1 corrected, marked `ai_reread` (read by AI, not checked by a person); 89 of the added rows are in preventive ads. Coverage is partial. Full record, commands and remaining tasks: `../RESUME_HERE.md`.
+
+
 Fill each section as the dataset grows. Do not leave this for the end.
 
 ## 1. Motivation

@@ -1,0 +1,16 @@
+ad_id,start_second,end_second,original_text,text_type,language,correction_status
+A_0005,1.5,1.5,NO SMOKING,warning,English,ai_reread
+A_0009,13.0,13.0,गोवा पान मसाला,brand,Hindi,ai_reread
+A_0009,13.0,13.0,केसर युक्त,caption,Hindi,ai_reread
+A_0009,13.0,13.0,न्यू पैक... नये स्वाद के साथ,tagline,Hindi,ai_reread
+A_0010,58.0,59.0,0% तम्बाकू / NO ADDED MAGNESIUM CARBONATE,caption,Mixed,ai_reread
+A_0028,87.5,88.5,KINGFISHER PREMIUM Calendar,brand,English,ai_reread
+A_0028,87.5,87.5,#UNITEDBYKINGFISHER,tagline,English,ai_reread
+A_0028,88.5,88.5,GOOD TIMES PARTNER,tagline,English,ai_reread
+A_0065,56.0,56.0,केसर युक्त,caption,Hindi,ai_reread
+A_0065,35.0,35.0,GOA 1000 PAN MASALA,brand,English,ai_reread
+A_0068,29.0,29.0,24 कैरेट खरा,tagline,Hindi,ai_reread
+A_0068,40.5,40.5,GOA GUTKHA,brand,English,ai_reread
+A_0078,47.0,47.0,Apparel & Accessories available at select Club Stores,caption,English,ai_reread
+A_0082,170.0,170.0,10 PERFECT SHORT FILMS WILL BE SHOWCASED AT THE MUMBAI FILM FESTIVAL,caption,English,ai_reread
+B_0004,32.0,32.0,100% सुरक्षित / ५ पैड,caption,Hindi,ai_reread

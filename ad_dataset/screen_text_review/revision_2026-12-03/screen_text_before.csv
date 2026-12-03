@@ -1,0 +1,799 @@
+ad_id,start_second,end_second,original_text,text_type,language,correction_status
+A_0001,2.0,12.0,Rajnigandha Premium,brand,English,automatic
+A_0001,28.0,32.0,DS GROUP,brand,English,automatic
+A_0001,28.0,32.0,Rajnigandha FLAVOURED PAN MASALA Superb in Freshness and Taste!,brand,English,automatic
+A_0001,28.0,32.0,"KUCH KAR AISA, DUNIYA BANNA CHAHE TERE JAISA.",tagline,English,automatic
+A_0001,28.0,32.0,पान मसाला चबाना स्वास्थ्य के लिए हानिकारक है।,warning,Hindi,automatic
+A_0002,24.0,32.0,पान मसाला चबाना स्वास्थ्य के लिए हानिकारक है।,warning,Hindi,automatic
+A_0002,26.0,32.0,Rajnigandha FLAVOURED PAN MASALA Superb in Freshness and Taste!,brand,English,automatic
+A_0002,28.0,32.0,KUCH KAR AISA DUNIYA BANNA CHAHE TERE JAISA.,tagline,English,automatic
+A_0002,28.0,32.0,NO TOBACCO NO NICOTINE,other,English,automatic
+A_0003,20.0,24.0,केसर-युक्त विमल Elaichi,brand,Mixed,automatic
+A_0003,20.0,26.0,यह केसर का काल्पनिक / रचनात्मक चित्रण है।,disclaimer,Hindi,automatic
+A_0003,30.0,32.0,यह केसर का काल्पनिक / रचनात्मक चित्रण है।,disclaimer,Hindi,automatic
+A_0003,34.0,36.0,यह केसर का काल्पनिक / रचनात्मक चित्रण है।,disclaimer,Hindi,automatic
+A_0003,40.0,46.0,"*विज्ञापन में दिखाये उत्पाद में चीनी मिली है। केसर विमल इलायची की विभिन्न सामग्रियों में से एक है। *कैलोरी जागरूकों के लिए विमल इलायची दूसरे प्रकार में भी उपलब्ध है। जिसमें कृत्रिम मिठास सोडियम सैकरिन (INS 954), सुक्रेलोस (INS 955) व नियोटेम (INS 961) मिली हुई है। बच्चों के लिए प्रस्तावित नहीं।",disclaimer,Mixed,automatic
+A_0003,42.0,46.0,केसर-युक्त विमल Elaichi,brand,Mixed,automatic
+A_0003,44.0,46.0,बोलो जुबां केसरी,tagline,Hindi,automatic
+A_0004,4.0,6.0,RAJ NIWAS FLAVOURED PAN MASALA,brand,English,automatic
+A_0004,4.0,6.0,FINEST TOBACCO CO. SINCE 1946 TRDP,brand,English,automatic
+A_0004,4.0,6.0,पान मसाला चबाना स्वास्थ्य के लिए हानिकारक है. NOT FOR MINORS. 0% TOBACCO NO ADDED NICOTINE.,warning,Mixed,automatic
+A_0004,8.0,10.0,Premium RAJ NIWAS FLAVOURED PAN MASALA maharaja ki pasand,brand,English,automatic
+A_0004,24.0,26.0,Premium RAJ NIWAS FLAVOURED PAN MASALA,brand,English,automatic
+A_0004,28.0,32.0,RAJ NIWAS FLAVOURED PAN MASALA maharaja ki pasand,brand,English,automatic
+A_0004,28.0,32.0,FINEST TOBACCO CO. SINCE 1946 TRDP,brand,English,automatic
+A_0004,28.0,32.0,पान मसाला चबाना स्वास्थ्य के लिए हानिकारक है. NOT FOR MINORS. 0% TOBACCO NO ADDED NICOTINE.,warning,Mixed,automatic
+A_0005,0.0,16.0,CHEWING OF PAN MASALA IS INJURIOUS TO HEALTH NOT FOR MINORES,warning,English,automatic
+A_0005,12.0,16.0,दिलबाग रॉयल पान मसाला,brand,Hindi,automatic
+A_0006,18.0,21.0,अमन वर्मा डोनेट्स फॉर रूरल एनर्जी फाउंडेशन BREAKING NEWS,other,Mixed,automatic
+A_0006,57.0,60.0,Shikhar,brand,English,automatic
+A_0006,60.0,63.0,Shikhar PAN MASALA,brand,English,automatic
+A_0006,60.0,63.0,"जो दिल की सुनते हैं, वो शिखर पर रहते हैं",tagline,Hindi,automatic
+A_0006,60.0,63.0,Chewing of pan masala is injurious to health. 0% Tobacco & No Added Nicotine. Not for minors.,warning,English,automatic
+A_0007,0.0,4.0,GANESH 701 SCENTED SUPARI,brand,English,automatic
+A_0007,0.0,4.0,30 sec tamil 11.09.09,other,English,automatic
+A_0007,34.0,36.0,GANESH 701 SCENTED SUPARI,brand,English,automatic
+A_0008,0.0,2.0,दिलबाग,brand,Hindi,automatic
+A_0008,2.0,10.0,दिलबाग रॉयल पान मसाला,brand,Hindi,automatic
+A_0008,2.0,10.0,CHEWING OF PAN MASALA IS INJURIOUS TO HEALTH NOT FOR MINORES,warning,English,automatic
+A_0009,44.0,46.0,Oonchi Khushboo,tagline,English,automatic
+A_0009,44.0,46.0,Ooncha Swad,tagline,English,ai_reread
+A_0009,44.0,46.0,₹10,other,English,automatic
+A_0009,44.0,46.0,₹5,other,English,automatic
+A_0009,44.0,46.0,GOA PAN MASALA 0% Tobacco | 0% Nicotine,brand,English,automatic
+A_0010,3.0,6.0,PAN VILAS NAWAB 00006000 02062010,other,English,automatic
+A_0010,57.0,60.0,पान विलास पान मसाला,brand,Hindi,automatic
+A_0010,57.0,60.0,शौक़ बड़ी चीज़ है,tagline,Hindi,automatic
+A_0010,57.0,60.0,100% Veg. पान मसाले का सेवन स्वास्थ्य के लिए हानिकारक हो सकता है।,warning,Mixed,automatic
+A_0011,0.0,4.0,McDowell's No.1 PLATINUM Soda,brand,English,automatic
+A_0011,0.0,4.0,45 SECONDS 22 10 2013,other,English,automatic
+A_0011,46.0,52.0,McDowell's No.1 PLATINUM Soda,brand,English,automatic
+A_0011,50.0,52.0,THE No.1 SPIRIT OF LEADERSHIP,tagline,English,automatic
+A_0012,0.0,3.0,Ranveer Singh Royal Stag Advertisement,other,English,automatic
+A_0012,3.0,105.0,SEAGRAM'S ROYAL STAG MEGA MUSIC Music CDs,brand,English,automatic
+A_0012,39.0,45.0,IT'S YOUR LIFE. MAKE IT LARGE.,tagline,English,automatic
+A_0012,57.0,60.0,THE ENTERTAINMENT www.theentertainmentnews.com Published - Weekly Since 1980,other,English,automatic
+A_0012,57.0,60.0,BIZZARE FASHION,other,English,automatic
+A_0012,69.0,75.0,IT'S YOUR LIFE. MAKE IT LARGE.,tagline,English,automatic
+A_0012,99.0,105.0,IT'S YOUR LIFE. MAKE IT LARGE.,tagline,English,automatic
+A_0013,60.0,66.0,Tulsi mix,brand,English,automatic
+A_0013,60.0,66.0,Ab ayega asli mazaa!,tagline,English,automatic
+A_0013,60.0,66.0,असली मज़े की मस्त लहर,tagline,Hindi,automatic
+A_0014,18.0,20.0,कमला पसन्द पान मसाला,brand,Hindi,automatic
+A_0014,18.0,20.0,KAMLA PASAND PAN MASALA,brand,English,automatic
+A_0014,36.0,38.0,कमला पसन्द पान मसाला,brand,Hindi,automatic
+A_0014,36.0,38.0,KAMLA PASAND PAN MASALA,brand,English,automatic
+A_0014,36.0,38.0,स्वाद,tagline,Hindi,automatic
+A_0014,36.0,38.0,Statutory Warning : Chewing of pan masala may be injurious to health,warning,English,automatic
+A_0015,18.0,24.0,प्रीमियम राजश्री पान मसाला,brand,Hindi,automatic
+A_0015,18.0,24.0,NO TOBACCO! NO NICOTINE,other,English,automatic
+A_0015,60.0,63.0,प्रीमियम राजश्री पान मसाला,brand,Hindi,automatic
+A_0015,60.0,63.0,NO TOBACCO! NO NICOTINE,other,English,automatic
+A_0015,60.0,63.0,"पान मसाला चबाना स्वास्थ्य के लिए हानिकारक है, NOT FOR MINORS. 0% TOBACCO. NO ADDED NICOTINE",warning,Mixed,automatic
+A_0015,63.0,66.0,noob!,caption,English,automatic
+A_0015,105.0,108.0,प्रीमियम राजश्री पान मसाला,brand,Hindi,automatic
+A_0015,105.0,108.0,NO TOBACCO! NO NICOTINE,other,English,automatic
+A_0015,105.0,108.0,"पान मसाला चबाना स्वास्थ्य के लिए हानिकारक है, NOT FOR MINORS. 0% TOBACCO. NO ADDED NICOTINE",warning,Mixed,automatic
+A_0015,126.0,129.0,प्रीमियम राजश्री पान मसाला,brand,Hindi,automatic
+A_0015,126.0,129.0,NO TOBACCO! NO NICOTINE,other,English,automatic
+A_0015,126.0,129.0,"पान मसाला चबाना स्वास्थ्य के लिए हानिकारक है, NOT FOR MINORS. 0% TOBACCO. NO ADDED NICOTINE",warning,Mixed,automatic
+A_0015,129.0,135.0,@malavmemes,credit,English,automatic
+A_0016,2.0,4.0,Seagram's BLENDERS PRIDE MAGICAL NIGHTS,brand,English,automatic
+A_0016,34.0,36.0,Limited Edition,other,English,automatic
+A_0016,50.0,52.0,Seagram's BLENDERS PRIDE MAGICAL NIGHTS,brand,English,automatic
+A_0016,50.0,52.0,Music CDs,other,English,automatic
+A_0016,50.0,52.0,Speaks for itself,tagline,English,automatic
+A_0017,44.0,46.0,Officer's Choice BLUE,brand,English,automatic
+A_0017,44.0,46.0,Salute toh banta hai,tagline,English,automatic
+A_0017,44.0,46.0,SNACKS,other,English,automatic
+A_0017,46.0,48.0,ABD,brand,English,automatic
+A_0018,8.0,10.0,"SENSEX ▲ 30,000",other,English,automatic
+A_0018,28.0,30.0,PAN PARAG,brand,English,automatic
+A_0018,28.0,30.0,Young India,tagline,English,automatic
+A_0018,28.0,30.0,धूम मचा दे... रंग जमा दे!,tagline,Hindi,automatic
+A_0018,28.0,30.0,0% TOBACCO 0% NICOTINE,other,English,automatic
+A_0018,28.0,30.0,"STATUTORY WARNING: CHEWING OF PAN MASALA IS INJURIOUS TO HEALTH. NOT FOR MINOR NON NUTRITIVE PRODUCT""",warning,English,automatic
+A_0019,42.0,44.0,PAN BAHAR THE HERITAGE MOUTH FRESHENER,brand,English,automatic
+A_0019,54.0,60.0,www.panbahar.in,other,English,automatic
+A_0019,54.0,60.0,PAN BAHAR THE HERITAGE MOUTH FRESHENER,brand,English,automatic
+A_0019,54.0,60.0,NO TOBACCO NICOTINE,disclaimer,English,automatic
+A_0019,56.0,60.0,PAN BAHAR,brand,English,automatic
+A_0019,56.0,60.0,PEHCHAN KAMYABI KI,tagline,English,automatic
+A_0021,0.0,3.0,8PM Whisky TVC India,brand,English,automatic
+A_0021,0.0,3.0,Brand: Radico Khaitan / Year: 1999 / Duration: 90 Sec / Director: Ravi K. Chandran,credit,English,automatic
+A_0021,54.0,57.0,8 PM,brand,English,automatic
+A_0021,90.0,93.0,8 PM,brand,English,automatic
+A_0022,2.0,4.0,Haywards 5000 Soda / The Interview / 45 sec / Hindi / 270306,credit,English,automatic
+A_0022,36.0,38.0,HAYWARDS 5000,brand,English,automatic
+A_0022,36.0,38.0,Soda,other,English,automatic
+A_0022,48.0,52.0,HAYWARDS 5000 SUPER STRONG SODA,brand,English,automatic
+A_0022,48.0,52.0,SACH MUCH SOLID,tagline,Mixed,automatic
+A_0022,48.0,52.0,Soda,other,English,automatic
+A_0023,14.0,20.0,भूख हड़ताल,other,Hindi,automatic
+A_0023,36.0,40.0,PAN VILAS RAAG PREMIUM PAN MASALA,brand,English,automatic
+A_0023,38.0,40.0,Swad Mein Heera,tagline,Hindi,automatic
+A_0024,51.0,54.0,WILLS,brand,English,automatic
+A_0024,57.0,60.0,Made for each other,tagline,English,automatic
+A_0025,45.0,48.0,Seagram,brand,English,automatic
+A_0025,48.0,51.0,Seagram Every sip is pure music,tagline,English,automatic
+A_0025,54.0,57.0,Seagram's 100 PIPERS DE LUXE SCOTCH WHISKY,brand,English,automatic
+A_0026,39.0,42.0,RED & WHITE,brand,English,automatic
+A_0026,69.0,72.0,RED WHITE,brand,English,automatic
+A_0026,129.0,132.0,RED & WHITE,brand,English,automatic
+A_0026,147.0,150.0,हम रेड एण्ड व्हाइट पीने वालों की बात ही कुछ और है,tagline,Hindi,automatic
+A_0026,147.0,150.0,RED & WHITE,brand,English,automatic
+A_0027,3.0,6.0,Friday Night AT THE MOVIES,brand,English,automatic
+A_0027,6.0,78.0,Friday Night AT THE MOVIES,brand,English,automatic
+A_0027,78.0,84.0,"A cigarette so distinguished, it's by appointment to your majesty",tagline,English,automatic
+A_0027,84.0,90.0,Friday Night AT THE MOVIES,brand,English,automatic
+A_0028,87.0,90.0,DIVIDED BY TEAMS,tagline,English,automatic
+A_0029,12.0,14.0,TUBORG,brand,English,automatic
+A_0029,36.0,38.0,TUBORG,brand,English,automatic
+A_0029,38.0,40.0,TUBORG ZERO,brand,English,automatic
+A_0029,38.0,40.0,OPEN FOR FUN,tagline,English,automatic
+A_0029,38.0,40.0,Non Alcoholic Malt Beverage.,disclaimer,English,automatic
+A_0029,38.0,40.0,Facebook.com/TuborgIndia,other,English,automatic
+A_0030,87.0,93.0,SMIRNOFF VODKA,brand,English,automatic
+A_0032,38.0,40.0,CELEBRATING 25 YEARS OF VIMAL,tagline,English,automatic
+A_0032,38.0,42.0,पान मसाला चबाना स्वास्थ्य के लिए हानिकारक है. NOT FOR MINORS. 0% TOBACCO NO ADDED NICOTINE,warning,Mixed,automatic
+A_0032,40.0,42.0,केसर-युक्त विमल पान मसाला,brand,Hindi,automatic
+A_0033,4.0,6.0,STAY TRUE TO YOUR BEAT,tagline,English,automatic
+A_0033,8.0,12.0,LET YOUR SOUND BE SEEN,tagline,English,automatic
+A_0033,28.0,30.0,Be a King,tagline,English,automatic
+A_0033,30.0,32.0,Budweiser,brand,English,automatic
+A_0033,30.0,32.0,EXPERIENCES,other,English,automatic
+A_0034,99.0,102.0,BIRA 91,brand,English,automatic
+A_0034,99.0,102.0,MAKEPLAY,other,English,automatic
+A_0034,99.0,102.0,"DRINK RESPONSIBLY | B9 BEVERAGES INC. NEW YORK, NY",disclaimer,English,automatic
+A_0035,0.0,10.0,Stunts performed by professionals under controlled environment. Do not imitate. No Animals were harmed in making of this Film.,disclaimer,English,automatic
+A_0035,10.0,16.0,Chewing of Pan Masala is injurious to health. Not for Minors. 0% Tobacco & No Added Nicotine. No Animals were harmed in making of this Film.,warning,English,automatic
+A_0035,14.0,16.0,DB Siggnature Finest Pan Masala A Premium Product from Dilbagh,brand,English,automatic
+A_0036,90.0,93.0,What men want,tagline,English,automatic
+A_0036,90.0,93.0,CONTESSA APPLE JUICE,brand,English,automatic
+A_0036,90.0,93.0,Radico,brand,English,automatic
+A_0037,30.0,32.0,LP. Live it up!!!,tagline,English,automatic
+A_0037,30.0,32.0,LONDON PILSNER,brand,English,automatic
+B_0001,2.0,6.0,ओम प्रकाश,credit,Hindi,automatic
+B_0001,4.0,6.0,उम्र 38,credit,Hindi,automatic
+B_0001,8.0,10.0,सुनीता (पत्नी),credit,Hindi,automatic
+B_0001,8.0,10.0,उम्र 30,credit,Hindi,automatic
+B_0001,16.0,18.0,सर्जरी के दो सप्ताह बाद,caption,Hindi,automatic
+B_0001,28.0,30.0,तम्बाकू आज ही छोड़ें,tagline,Hindi,automatic
+B_0001,28.0,30.0,सहायता के लिए कॉल करें 1-800-11-2356 (टोल फ्री),helpline,Hindi,automatic
+B_0001,28.0,30.0,Issued in public interest by,disclaimer,English,automatic
+B_0001,28.0,30.0,Ministry of Health and Family Welfare Government of India,credit,English,automatic
+B_0001,28.0,30.0,National Health Mission,credit,English,automatic
+B_0001,28.0,30.0,National Tobacco Control Program,credit,English,automatic
+B_0002,0.0,2.0,Child SmokeFree Eng 30 sec,other,English,automatic
+B_0002,26.0,28.0,passive smoking kills too,tagline,English,automatic
+B_0002,34.0,36.0,Smoking Will Cost You,tagline,English,automatic
+B_0002,34.0,36.0,SMOKEFREE,brand,English,automatic
+B_0002,34.0,36.0,www.secondhandsmokekills.in,other,English,automatic
+B_0002,34.0,36.0,Issued in public interest by,disclaimer,English,automatic
+B_0002,34.0,36.0,National Tobacco Control Program,credit,English,automatic
+B_0002,34.0,36.0,Ministry of Health & Family Welfare Government of India,credit,English,automatic
+B_0003,28.0,30.0,तम्बाकू आज ही छोड़ें,tagline,Hindi,automatic
+B_0003,28.0,30.0,नोवल कोरोनावायरस (COVID-19) से लड़ने के लिए स्वस्थ रहें.,tagline,Mixed,automatic
+B_0003,28.0,30.0,सहायता के लिए कॉल करें 1-800-11-2356 (टोल फ्री),helpline,Hindi,automatic
+B_0003,28.0,30.0,या मिस्ड कॉल दें 011-22901701,helpline,Hindi,automatic
+B_0003,28.0,30.0,Vital Strategies,brand,English,automatic
+B_0004,0,3,BEEP,other,English,automatic
+B_0004,27,30,WARNING Smoking kills,warning,English,automatic
+B_0004,57,60,स्वच्छ सेनेटरी पैड,brand,Hindi,automatic
+B_0005,30,32,Tobacco Kills QUIT TODAY,tagline,English,automatic
+B_0005,30,32,Issued in public interest by,disclaimer,English,automatic
+B_0005,30,32,National Health Mission,credit,English,automatic
+B_0005,30,32,Ministry of Health and Family Welfare Government of India,credit,English,automatic
+B_0005,30,32,National Tobacco Control Program,credit,English,automatic
+B_0006,6,12,सुनिता 27 वर्ष : एक पत्नी और एक माँ,caption,Mixed,automatic
+B_0006,14,18,ऑप्रेशन,caption,Hindi,automatic
+B_0006,18,22,एक हफ्ते बाद,caption,Hindi,automatic
+B_0006,24,32,तम्बाकू जानलेवा है आज ही छोड़ो,tagline,Hindi,automatic
+B_0006,24,32,जनहित में जारीकर्ता,disclaimer,Hindi,automatic
+B_0006,24,32,Ministry of Health and Family Welfare Government of India,credit,English,automatic
+B_0006,24,32,National Tobacco Control Program,credit,English,automatic
+B_0007,0,2,SMOKELESS TOBACCO (MUKESH) TVC 30 Sec. HINDI 18 12 2010,other,English,automatic
+B_0007,4,6,डॉ. प्रशांत पवार कैंसर चिकित्सक,credit,Hindi,automatic
+B_0007,6,8,टाटा मेमोरियल अस्पताल,credit,Hindi,automatic
+B_0007,14,22,मुकेश हराने कैंसर पीड़ित,credit,Hindi,automatic
+B_0007,24,30,मुकेश हराने मृत्यु 27 अक्टूबर 2009,credit,Hindi,automatic
+B_0007,28,32,तम्बाकू जानलेवा है,tagline,Hindi,automatic
+B_0007,32,34,तम्बाकू जानलेवा है आज ही छोड़ो,tagline,Hindi,automatic
+B_0007,32,34,Issued in public interest by,disclaimer,English,automatic
+B_0007,32,34,Ministry of Health and Family Welfare Government of India,credit,English,automatic
+B_0007,32,34,National Tobacco Control Program,credit,English,automatic
+B_0008,26,28,QUIT TOBACCO FIGHT CORONAVIRUS,tagline,English,automatic
+B_0008,26,28,FOR HELP CALL 1-800-11-2356 (Toll Free),helpline,English,automatic
+B_0008,26,28,OR GIVE A MISSED CALL ON 011-22901701,helpline,English,automatic
+B_0008,26,28,Issued in public interest by,disclaimer,English,automatic
+B_0008,26,28,National Health Mission,credit,English,automatic
+B_0008,26,28,Ministry of Health and Family Welfare Government of India,credit,English,automatic
+B_0008,26,28,National Tobacco Control Program,credit,English,automatic
+B_0009,0,4,VITAL STRATEGIES ANTI SMOKING TVC (SICKENING) 30 SEC ENGLISH 01.03.17,other,English,automatic
+B_0009,30,32,TOBACCO KILLS QUIT TODAY!,tagline,English,automatic
+B_0009,30,32,National Health Mission,credit,English,automatic
+B_0009,30,32,Ministry of Health and Family Welfare Government of India,credit,English,automatic
+B_0009,30,32,Vital Strategies,brand,English,automatic
+B_0010,26,28,तम्बाकू जानलेवा है,tagline,Hindi,automatic
+B_0010,26,28,आज ही छोड़ो,tagline,Hindi,automatic
+B_0010,26,28,Issued in public interest by,disclaimer,English,automatic
+B_0010,26,28,Ministry of Health and Family Welfare Government of India,credit,English,automatic
+B_0010,26,28,National Tobacco Control Program,credit,English,automatic
+B_0011,0,2,I Don't Believe 30 Seconds Hindi 05.10.16,other,English,automatic
+B_0011,30,32,तम्बाकू जानलेवा है,warning,Hindi,automatic
+B_0011,30,32,इसे पढ़िए,warning,Hindi,automatic
+B_0011,30,32,Issued in public interest by,disclaimer,English,automatic
+B_0011,30,32,Ministry of Health and Family Welfare Government of India,credit,English,automatic
+B_0011,30,32,National Tobacco Control Program,credit,English,automatic
+B_0012,0,2,WHAT DAMAGE WILL THIS CIGARETTE DO HINDI 30 SEC 290518,other,English,automatic
+B_0012,10,14,स्ट्रोक,caption,Hindi,automatic
+B_0012,14,16,फेफड़ों का कैंसर,caption,Hindi,automatic
+B_0012,20,22,एम्फिसीमा,caption,Hindi,automatic
+B_0012,24,26,यह सिगरेट या बीड़ी पीने का क्या परिणाम होगा ?,caption,Hindi,automatic
+B_0012,26,34,तम्बाकू आज ही छोड़ें,tagline,Hindi,automatic
+B_0012,28,34,सहायता के लिए कॉल करें 1-800-11-2356 (टोल फ्री),helpline,Hindi,automatic
+B_0012,28,34,या मिस्ड कॉल दें 011-22901701,helpline,Hindi,automatic
+B_0012,32,34,Issued in public interest by,disclaimer,English,automatic
+B_0012,32,34,Ministry of Health and Family Welfare Government of India,credit,English,automatic
+B_0012,32,34,National Tobacco Control Program,credit,English,automatic
+B_0012,32,34,National Health Mission,credit,English,automatic
+B_0013,30,32,TOBACCO KILLS QUIT TODAY!,tagline,English,automatic
+B_0013,30,32,Ministry of Health and Family Welfare Government of India,credit,English,automatic
+B_0013,30,32,Vital Strategies,credit,English,automatic
+B_0013,30,32,National Health Mission,credit,English,automatic
+B_0014,174.0,177.0,BE A RESPONSIBLE FRIEND. CALL A CAB AFTER THE PARTY.,tagline,English,automatic
+B_0014,177.0,180.0,MUMBAI TRAFFIC POLICE MTP मुंबई वाहतूक पोलीस,brand,Mixed,automatic
+B_0015,3.0,6.0,INDIA IS A GOD-FEARING COUNTRY,caption,English,automatic
+B_0015,12.0,15.0,THE MOST FEARSOME ONE IS YAMA THE GOD OF DEATH WHO COMES FOR YOUR SOUL,caption,English,automatic
+B_0015,15.0,18.0,"THIS TIME,",caption,English,automatic
+B_0015,18.0,21.0,"THIS TIME, YAMA ARRIVED TO ADDRESS DRUNKEN DRIVING",caption,English,automatic
+B_0015,27.0,33.0,SPIRITED PATRONS USING THE VALET SERVICE WERE IN FOR A SURPRISE,caption,English,automatic
+B_0015,54.0,57.0,"YAMA,",caption,English,automatic
+B_0015,87.0,90.0,YOUR TIME HAS NOT YET COME. DRINK AND GET DRIVEN.,tagline,English,automatic
+B_0015,87.0,90.0,CALL 2345 8888 FOR A DRIVER,helpline,English,automatic
+B_0015,87.0,90.0,ISSUED IN YOUR INTEREST BY Zara The Tapas Bar & Restaurant CHENNAI TRAFFIC POLICE,credit,English,automatic
+B_0015,108.0,111.0,A REMINDER FROM THE GOD OF DEATH TO,caption,English,automatic
+B_0015,117.0,120.0,YOUR TIME HAS NOT YET COME. DRINK AND GET DRIVEN.,tagline,English,automatic
+B_0015,117.0,120.0,CALL 2345 8888 FOR A DRIVER,helpline,English,automatic
+B_0015,117.0,120.0,ISSUED IN YOUR INTEREST BY Zara The Tapas Bar & Restaurant CHENNAI TRAFFIC POLICE,credit,English,automatic
+B_0016,3.0,6.1,PROMOTE POSITIVE DRINKING,tagline,English,automatic
+B_0016,9.1,15.2,SPIRIT of PROGRESS SOCIETY 2030,brand,English,automatic
+B_0016,15.2,18.3,"Celebrating life, every day, everywhere",tagline,English,automatic
+B_0016,21.3,27.4,"Navdeep Singh Mehram HEAD CSR AND SUSTAINABILITY, DIAGEO INDIA",credit,English,automatic
+B_0016,30.5,36.6,CURBING UNDERAGE CONSUMPTION,other,English,automatic
+B_0016,33.5,36.6,CREATING AWARENESS ON ANTI-DRINK DRIVE,other,English,automatic
+B_0016,36.6,39.6,ACT SMART,brand,English,automatic
+B_0016,39.6,42.7,ACT SMART INDIA,brand,English,automatic
+B_0016,42.7,51.8,"Aristotle World School, Etawah, Uttar Pradesh",caption,English,automatic
+B_0016,57.9,60.9,What can happen if you drink alcohol underage? Follow the lives of three teenagers and explore the decisions they make. WHAT WOULD YOU DO DIFFERENTLY?,other,English,automatic
+B_0016,60.9,64.0,YOU HAVE ALREADY SUBMITTED YOUR ANSWERS. Please continue with the rest of Smashed Online.,other,English,automatic
+B_0016,64.0,67.0,DIAGEO India CSRBOX,brand,English,automatic
+B_0016,79.2,88.4,Maharashtra,other,English,automatic
+B_0016,82.3,88.4,West Bengal,other,English,automatic
+B_0016,82.3,88.4,Karnataka,other,English,automatic
+B_0016,85.3,88.4,Rest of India,other,English,automatic
+B_0016,88.4,94.5,140000 Young adults by 2023,other,English,automatic
+B_0016,94.5,100.6,ActSmart INDIA. No. of Young Adults. India Target (No. of Young Adults) 12000 45000 70000 140000 170000 200000. India Achievement / Plan (No. of Young Adults) 23811 69441 130446 175000 200000 250000 300000 300000 175000 150000,other,English,automatic
+B_0016,100.6,103.6,ACT SMART INDIA WEEK,brand,English,automatic
+B_0016,124.9,128.0,I am a sports person.,caption,English,automatic
+B_0016,124.9,131.0,"Surya Pratap Singh CLASS 9, ARISTOTLE WORLD SCHOOL, ETAWAH, UTTAR PRADESH",credit,English,automatic
+B_0016,128.0,131.0,I have come to know that underage driking is wrong,caption,English,automatic
+B_0016,134.1,140.2,"Ashika Jain Class 8, Aristotle world school",credit,English,automatic
+B_0016,134.1,140.2,I learned that underage drinking is very bad for mental health,caption,English,automatic
+B_0016,140.2,143.2,and that would affect my studies and I will never let that happen,caption,English,automatic
+B_0016,143.2,146.3,because i want to study and become a doctor.,caption,English,automatic
+B_0016,146.3,149.3,WRONG S OF THE RO,other,English,automatic
+B_0016,182.8,188.9,28 RTO Centres,other,English,automatic
+B_0016,195.0,198.1,yank Pathak,credit,English,automatic
+B_0016,207.2,210.3,सुरक्षितपणे चालवा,caption,Hindi,automatic
+B_0016,210.3,213.3,নিরাপদ চালনা ಸುರಕ್ಷಿತವಾಗಿ ಚಾಲನೆ ಮಾಡಿ सुरक्षित चलाएं జాగ్రత్త గా నడుపు DRIVE SAFE सुरक्षितपणे चालवा,tagline,Mixed,automatic
+B_0016,216.3,222.4,Wrong Side of the Road. No. of Consumers. India Target (No. of Consumers) 3000 80000 110000 130000 155000. India Achievement / Plan (No. of Consumers) 0 136246,other,English,automatic
+B_0016,222.4,228.5,I am quite happy that we are able to provide a lot of information,caption,English,automatic
+B_0016,225.5,228.5,"Vimal Pandey ASSISTANT REGIONAL TRANSPORT OFFICER (ADM) HALDWANI, UTTARAKHAND",credit,English,automatic
+B_0016,228.5,231.6,One should not drive after consuming alcohol.,caption,English,automatic
+B_0016,231.6,234.6,"I hope that by working together in this way,",caption,English,automatic
+B_0016,234.6,237.7,we will succeed in making our country's roads safer,caption,English,automatic
+B_0016,243.8,246.8,WWW.DRINKIQ.COM,other,English,automatic
+B_0016,243.8,246.8,CREATING AWARENESS ON ANTI-DRINK DRIVE,other,English,automatic
+B_0016,243.8,252.9,DRINKIQ Promoting Responsible Consumption,brand,English,automatic
+B_0016,246.8,252.9,"Make The Difference. It's good to think seriously about your relationship with alcohol. If you'd like to change it, whatever that means for you, why not start with the difference you want to make?",other,English,automatic
+B_0016,252.9,259.0,6 LAKH+ Indians by 2030,other,English,automatic
+B_0016,268.1,271.2,SPIRIT of PROGRESS SOCIETY 2030,brand,English,automatic
+B_0016,271.2,274.3,"DIAGEO Celebrating life, every day,",brand,English,automatic
+B_0017,0.0,6.0,Child SmokeFree Eng 30 sec,other,English,automatic
+B_0017,26.0,30.0,passive smoking kills too,tagline,English,automatic
+B_0017,32.0,34.0,Smoking Will Cost You,tagline,English,automatic
+B_0017,32.0,34.0,SMOKEFREE www.secondhandsmokekills.in,brand,English,automatic
+B_0017,32.0,34.0,Issued in public interest by National Tobacco Control Program Ministry of Health & Family Welfare Government of India,credit,English,automatic
+B_0018,0.0,1.0,Ministry of Health & Family Welfare Government of India,credit,English,automatic
+B_0018,0.0,1.0,CHOOSE LIFE NOT SMOKE,tagline,English,automatic
+B_0018,0.0,1.0,"To quit tobacco, call the Quitline number 1800-112-356",helpline,English,automatic
+B_0019,0.0,2.0,Dhuan / SmokeFree / Hindi / 30 sec,other,English,automatic
+B_0019,30.0,32.0,धूम्रमुक्त / राष्ट्रीय तम्बाकू नियंत्रण कार्यक्रम / स्वास्थ्य और परिवार कल्याण मंत्रालय भारत सरकार / द्वारा जनहित में जारी,brand,Hindi,automatic
+B_0020,18.0,21.0,Mouth Cancer; Throat Cancer; Lung Cancer; Stomach Cancer; Pancreatic Cancer; Kidney Diseases; Stroke; Blindness Cataract; Heart Disease; Asthma; Chronic Obstructive Pulmonary Disease (COPD); Impotency,other,English,automatic
+B_0020,93.0,102.0,National Tobacco Quitline Number 1800-11-2356,helpline,English,automatic
+B_0020,102.0,111.0,राष्ट्रीय तंबाखू नियंत्रण कार्यक्रम तंबाखू समुपदेशन केंद्र (Tobacco Cessation Center) हेल्प लाईन नंबर : 1800-11-2356,helpline,Mixed,automatic
+B_0020,138.0,141.0,Issued in public interest / MINISTRY OF HEALTH AND FAMILY WELFARE,credit,English,automatic
+B_0020,138.0,141.0,QUIT TOBACCO TODAY / FOR HELP CALL 1800-11-2356,helpline,English,automatic
+B_0021,48.0,50.0,CANCER PATIENTS AID ASSOCIATION,brand,English,automatic
+B_0022,3.1,9.4,MANUBHAI PATEL DENTAL COLLEGE / PRESENTS- SHORTFILM ON ANTI TOBACCO,brand,English,automatic
+B_0022,219.4,222.5,"Red/White Patches, Lumps/Bumps",caption,English,automatic
+B_0022,225.6,228.8,"Red/White Patches, Lumps/Bumps",caption,English,automatic
+B_0022,238.2,250.7,"Top, Bottom, Side to Side",caption,English,automatic
+B_0022,253.8,257.0,VISIT A DENTIST EVERY 6 MONTHS,tagline,English,automatic
+B_0022,272.6,275.8,THANK YOU,other,English,automatic
+B_0022,275.8,278.9,CREDITS / MADE BY - JEET SHAH,credit,English,automatic
+B_0022,278.9,282.0,GUIDED BY- DR.RASHMI GS PHULARI / DR.ARPAN SHAH / DR.DHARMESH SHAH / DR.DIPEN PATEL / AND DEPARTMENT OF ORAL PATHOLOGY AND MICROBIOLOGY,credit,English,automatic
+B_0023,0.0,2.0,SMOKELESS TOBACCO (MUKESH) TVC / 30 Sec. / ENGLISH / 18 12 2010,other,English,automatic
+B_0023,4.0,6.0,Dr. Prashant Pawar / Oral Cancer Surgeon,credit,English,automatic
+B_0023,6.0,8.0,TATA Memorial Hospital,credit,English,automatic
+B_0023,14.0,20.0,I am Mukesh. I chewed Gutka for only one year... / and now I am getting operated for oral cancer...,caption,English,automatic
+B_0023,14.0,22.0,Mukesh Harane / Oral cancer patient,credit,English,automatic
+B_0023,20.0,22.0,Maybe I won't be able to speak again.,caption,English,automatic
+B_0023,24.0,30.0,Mukesh Harane / Died 27th October 2009,credit,English,automatic
+B_0023,28.0,32.0,Tobacco Kills,tagline,English,automatic
+B_0023,32.0,34.0,Tobacco Kills / QUIT TODAY,tagline,English,automatic
+B_0023,32.0,34.0,"Issued in public interest by / Ministry of Health and Family Welfare, Government of India / National Tobacco Control Program",credit,English,automatic
+B_0025,0.0,198.0,स्वास्थ्य एवं परिवार कल्याण मंत्रालय MINISTRY OF HEALTH AND FAMILY WELFARE,brand,Mixed,automatic
+B_0025,0.0,198.0,WORLD NO TOBACCO DAY 31st May,tagline,English,automatic
+B_0025,9.0,18.0,"Shri Apurva Chandra, Union Health Secretary",credit,English,automatic
+B_0025,81.0,84.0,The,caption,English,automatic
+B_0025,84.0,87.0,decisive action,caption,English,automatic
+B_0025,87.0,90.0,"national,",caption,English,automatic
+B_0025,138.0,141.0,area for,caption,English,automatic
+B_0025,144.0,147.0,strict enforcement of,caption,English,automatic
+B_0025,147.0,150.0,"tobacco control law, COTPA 2003",caption,English,automatic
+B_0025,150.0,153.0,"tobacco control law, COTPA 2003 intensified",caption,English,automatic
+B_0025,153.0,156.0,increasing tobacco,caption,English,automatic
+B_0025,156.0,159.0,increasing tobacco free educational institutions and establishing,caption,English,automatic
+B_0025,180.0,183.0,safeguard both,caption,English,automatic
+B_0026,3.1,6.2,Tobacco Free advocacy Film / World Lung Foundation / Language : Hindi / Total Run Time : 04 Minutes 35 Seconds,other,English,automatic
+B_0026,25.1,31.3,Jeta Singh Rathore (54 years) / Patient (Throat Cancer) / Bidi Smoker,credit,English,automatic
+B_0026,47.0,53.2,Jaywanti Rathore / Jeta Singh's Wife,credit,English,automatic
+B_0026,94.0,97.1,Nilesh Akrekar (37 years) / Patient (Oral Cancer) / Tobacco Chewer,credit,English,automatic
+B_0026,106.5,109.6,Dr. Caleb Harr,credit,English,automatic
+B_0026,115.9,119.0,Rekha (27 years) / Patient (Oral Cancer) / Tobacco Chewer,credit,English,automatic
+B_0026,125.3,128.4,Dr. Pankaj Chaturvedi / Tata Memorial Hospital (Mumbai),credit,English,automatic
+B_0026,147.3,150.4,THERE ARE 27.5 CRORES TOBACCO USERS IN INDIA,other,English,automatic
+B_0026,150.4,156.6,35% ADULTS OF AGE 15+ USE SOME FORM OF TOBACCO,other,English,automatic
+B_0026,175.5,178.6,Sudden Infant Death / Asthma,other,English,automatic
+B_0026,178.6,181.7,Pneumonia / Lung diseases / Heart Attacks,other,English,automatic
+B_0026,181.7,184.8,Strokes / Cancer,other,English,automatic
+B_0026,188.0,191.1,Vinay Kumar Dixit (28 years) / Patient (Oral Cancer) / Tobacco Chewer,credit,English,automatic
+B_0026,203.7,206.8,MORE THEN 10 LAKH LIVES ARE LOST EACH YEAR,other,English,automatic
+B_0026,206.8,209.9,Sharmila Santosh Kalsekar (39 years) / Patient (Throat Cancer) / Tobacco Chewer,credit,English,automatic
+B_0026,209.9,216.2,"DENTAL CARE PRODUCTS CONTAINING TOBACCO / ( e.g., Masheri, Gul, Gadhaku ) / CAN CAUSE CANCER",other,English,automatic
+B_0026,219.3,222.4,1 IN 10 DEATHS IS CAUSED BY SMOKING,other,English,automatic
+B_0026,225.6,228.7,Deepak Kumar (63 years) / Patient (Throat Cancer) / Cigarette Smoker,credit,English,automatic
+B_0026,260.1,266.3,TOBACCO KILLS,tagline,English,automatic
+B_0026,260.1,266.3,Make India Tobacco Free,tagline,English,automatic
+B_0026,263.2,266.3,WORLD LUNG FOUNDATION,brand,English,automatic
+B_0026,266.3,269.4,Thanks to / The victims and the families who shared their stories.,credit,English,automatic
+B_0026,269.5,272.6,In Collaboration with / Voice of Tobacco Victims ( VOTV ) / Healis / ( a project by Healis - Sekshsaria Institute for Public Health ),credit,English,automatic
+B_0026,272.6,275.7,"We Gratefully Acknowldge / Tata Memorial Hospital, Mumbai / Special Thanks To : / Dr. Badwe / Dr. Pankaj Chaturvedi",credit,English,automatic
+B_0026,275.7,278.8,Acknowledgements / Bloomberg Philanthropies / Campaign for Tobacco Free Kids / The International Union Against Tuberculosis and Lung Disease / World Health Organization / Centers for Disease Control and Prevention / Framework Convention Alliance / Johns Hopkins University School of Public Health,credit,English,automatic
+B_0026,278.9,282.0,WORLD LUNG FOUNDATION / Vaishakhi Mallik / Sandra Mullin / Nandita Murukutla / Rebecca Perl / Tahir Turk,credit,English,automatic
+B_0027,0.0,19.3,HEALTH ADVISORY,other,English,automatic
+B_0027,0.0,19.3,SMOKING CAUSE CANCER - SMOKING KILLS! / புகை பிடிப்பது புற்று நோயை உண்டாக்கும் மற்றும் உயிரை கொல்லும்,warning,Mixed,automatic
+B_0027,0.0,19.3,LIQUOR DRINKING IS INJURIOUS TO HEALTH / மது அருந்துதல் உடல்நலத்திற்கு கேடுவிளைவிப்பதாகும்,warning,Mixed,automatic
+B_0027,19.3,25.8,MEDIA PARTNER,credit,English,automatic
+B_0027,19.3,25.8,BE LIKE DOC,brand,English,automatic
+B_0027,25.8,32.2,"GOVT, SIVAGANGAI MEDICAL COLLEGE & HOSPITAL",credit,English,automatic
+B_0027,32.2,38.7,MIDDLE BENCHERS,brand,English,automatic
+B_0027,58.0,64.4,06:30 PM,other,English,automatic
+B_0027,496.2,502.6,12:00 AM,other,English,automatic
+B_0027,515.5,522.0,Each cigarette reduces 11 minutes of your lifetime,tagline,English,automatic
+B_0027,515.5,522.0,Think before you smoke the next one.,tagline,English,automatic
+B_0027,541.3,547.7,STOP SMOKING,tagline,English,automatic
+B_0027,547.7,554.2,DR. JERALD MAJELLAH,credit,English,automatic
+B_0027,547.7,554.2,DEPT. OF GENERAL MEDICINE,credit,English,automatic
+B_0027,560.6,567.1,MARIRAJ,credit,English,automatic
+B_0027,560.6,567.1,AJITH KUMAR,credit,English,automatic
+B_0027,567.1,573.5,BE LIKE DOC,brand,English,automatic
+B_0028,3.3,6.6,It Hurts,tagline,English,automatic
+B_0028,13.1,16.4,DAY 1,other,English,automatic
+B_0028,98.3,101.6,DAY 5,other,English,automatic
+B_0028,104.8,108.1,DAY 6,other,English,automatic
+B_0028,108.1,111.4,DAY 7,other,English,automatic
+B_0028,291.6,294.9,SMOKING IS THE BEST WAY OF TELLING YOUR GIRL THAT YOU DONT WANT HER TO LOVE YOU.,tagline,English,automatic
+B_0029,4.3,8.7,NASHA NAHI NASH HAI / नशा नही नाश है,tagline,Mixed,automatic
+B_0029,320.6,324.9,BREAKING ON TIMES NOW | BIHAR TO BE A DRY STATE | BREAKING news | विदेशी शराब भी बंद | देसी और विदेशी शराब नहीं बिकेगी | BIHAR IS NOW OFFICIALLY A DRY STATE | CABINET BANS FOREIGN LIQUOR AFTER COUNTRY LIQUOR | 01:19 PM,other,Mixed,automatic
+B_0029,372.6,376.9,"बापू की राह पर चला बिहार, / आबाद हुआ उजड़ा परिवार ...",tagline,Hindi,automatic
+B_0029,377.0,381.3,"मघ निषेध, उत्पाद एवं निबंधन विभाग, बिहार सरकार / प्रस्तुति",credit,Hindi,automatic
+B_0029,381.3,385.6,साक्षी कम्युनिकेशन / कृति,credit,Hindi,automatic
+B_0029,385.6,389.9,THANKS,other,English,automatic
+B_0030,6.0,9.0,"His journey begins with the rays of the sun,",caption,English,automatic
+B_0030,12.0,15.0,no matter where the destination lies,caption,English,automatic
+B_0030,18.0,21.0,He covers the longest distances hour after hour,caption,English,automatic
+B_0030,27.0,30.0,without taking his eyes off the road,caption,English,automatic
+B_0030,30.0,39.0,*Statutory Warning: Smoking & Tobacco consumption is injurious to health,warning,English,automatic
+B_0030,33.0,39.0,When his feet stagger in those difficult moments,caption,English,automatic
+B_0030,39.0,42.0,He doesn’t reach out for a cigarette or tobacco,caption,English,automatic
+B_0030,42.0,45.0,but the comfort of our love instead,caption,English,automatic
+B_0030,57.0,60.0,Happiness arrives as he does,caption,English,automatic
+B_0030,60.0,63.0,and our children’s faces light up at his sight,caption,English,automatic
+B_0030,66.0,69.0,but with the support of loved ones,caption,English,automatic
+B_0030,69.0,72.0,every hardship turns into a win,caption,English,automatic
+B_0030,72.0,75.0,A good father,caption,English,automatic
+B_0030,75.0,78.0,and a good human being,caption,English,automatic
+B_0030,81.0,84.0,"At Ashok Leyland’s Drivers Training Institute,",caption,English,automatic
+B_0030,84.0,87.0,we not only teach them how to drive,caption,English,automatic
+B_0030,87.0,90.0,but also show them the right path in life,caption,English,automatic
+B_0030,90.0,99.0,"At Ashok Leyland’s Drivers Training Institute, we have shown over 10,30,000 drivers the right path in life",tagline,English,automatic
+B_0030,90.0,108.0,ASHOK LEYLAND,brand,English,automatic
+B_0030,90.0,108.0,Aapki Jeet. Hamari Jeet.,tagline,English,automatic
+B_0030,90.0,108.0,HINDUJA GROUP,brand,English,automatic
+B_0030,99.0,105.0,Issued in public interest on World No Tobacco Day,disclaimer,English,automatic
+B_0031,2.0,32.0,राष्ट्रीय तंबाखू नियंत्रण कार्यक्रम,brand,Hindi,automatic
+B_0031,2.0,32.0,(NTCP) NATIONAL TOBACCO CONTROL PROGRAMME,brand,English,automatic
+B_0031,2.0,32.0,तंबाखू- तोंडाचा कॅन्सर..,tagline,Hindi,automatic
+B_0031,2.0,32.0,AUDIO,other,English,automatic
+B_0031,2.0,40.0,/MahaArogyaIECBureau @MahaHealthIEC /mahahealthiec /MahaHealthIEC,credit,English,automatic
+B_0031,2.0,40.0,"राज्य आरोग्य शिक्षण व संपर्क विभाग, पुणे",credit,Hindi,automatic
+B_0031,32.0,40.0,संकल्प निरोगी महाराष्ट्राचा,tagline,Hindi,automatic
+B_0031,32.0,40.0,"सार्वजनिक आरोग्य विभाग, महाराष्ट्र शासन",brand,Hindi,automatic
+B_0032,2.0,4.0,"आइए, दीवार बनकर तंबाकू का सामना करें",tagline,Hindi,automatic
+B_0032,8.0,12.0,राहुल द्रविड : भारत की भरोसेमंद दीवार,other,Hindi,automatic
+B_0032,12.0,16.0,राहुल द्रविड तंबाकू नियंत्रण अभियान के ब्रांड एंबेसडर नियुक्त,other,Hindi,automatic
+B_0032,22.0,24.0,200 पर नाबाद और अमर,other,Hindi,automatic
+B_0032,32.0,36.0,ज़िन्दगी में लम्बी पारी खेलना चाहते हैं?,tagline,Hindi,automatic
+B_0032,32.0,36.0,तंबाकू सेवन से दूर रहें: तंबाकू जानलेवा है!,warning,Hindi,automatic
+B_0032,32.0,36.0,NO MORE TOBACCO21C,brand,English,automatic
+B_0032,32.0,36.0,21 वीं सदी को तंबाकू मुक्त बनाने के लिए युवाओं का आगे आना ज़रूरी है।,tagline,Hindi,automatic
+B_0032,32.0,36.0,"श्री राहुल द्राविड़ तंबाकू नियंत्रण प्रतिनिधि, स्वास्थ्य एवम् परिवार कल्याण मंत्रालय, भारत सरकार",credit,Hindi,automatic
+B_0032,32.0,36.0,जन स्वास्थ्य के हित में पब्लिक हैल्थ फाउंडेशन ऑफ इंडिया और हृदय ने इस अभियान में योगदान दिया है।,credit,Hindi,automatic
+B_0032,32.0,36.0,World Health Organization India; PUBLIC HEALTH FOUNDATION OF INDIA; HRIDAY,credit,English,automatic
+B_0032,36.0,40.0,सत्यमेव जयते स्वास्थ्य एवं परिवार कल्याण मंत्रालय भारत सरकार,brand,Hindi,automatic
+B_0032,36.0,40.0,ज़िंदगी चुनो तम्बाकू नहीं राष्ट्रीय तम्बाकू नियंत्रण कार्यक्रम,brand,Hindi,automatic
+B_0032,36.0,40.0,द्वारा जनहित में जारी,disclaimer,Hindi,automatic
+B_0033,2.0,8.0,Dr. Sagar S. Vaishampayan Head & Neck Oncosurgeon Tata Memorial Hospital - Mumbai,credit,English,automatic
+B_0033,8.0,10.0,Rekha – 43 years old Tongue and lower jaw removed,credit,English,automatic
+B_0033,10.0,14.0,Rekha's Son – Shankar,credit,English,automatic
+B_0033,18.0,26.0,The total cost of treating tobacco-related diseases in India is approximately ₹ 1 lakh crore/ $ 22.4 billion.,other,English,automatic
+B_0033,18.0,32.0,"Source: Economic burden of tobacco related diseases in India, MoHFW, Govt. of India (2011)",disclaimer,English,automatic
+B_0033,26.0,32.0,This was 12% more than the combined Central and State Government expenditure on health in 2011-12.,other,English,automatic
+B_0033,32.0,36.0,Tobacco is injurious to health and it's now visible much larger on the pack.,warning,English,automatic
+B_0033,32.0,36.0,WARNING Tobacco causes mouth cancer,warning,English,automatic
+B_0033,34.0,36.0,See it. Believe it.,tagline,English,automatic
+A_0031,0.0,512.0,M·Dowell's / No.1 CELEBRATION / MATURED XXX RUM,brand,English,automatic
+A_0038,0.0,4.0,GOLD FLAKE INDIE MINT / W.D.&H.O.WILLS HONEY DEW,brand,English,automatic
+A_0038,2.0,4.0,NEW,other,English,automatic
+A_0038,8.0,10.0,FRESH FLO FILTER,other,English,automatic
+A_0038,10.0,12.0,INDIE MINT,brand,English,automatic
+A_0038,14.0,18.0,पेश है / भारत का पहला / 2-इन-1 / मिन्ट + ट्यूब / फ़िल्टर,tagline,Hindi,automatic
+A_0038,20.0,22.0,GOLD FLAKE INDIE MINT / W.D.&H.O.WILLS HONEY DEW,brand,English,automatic
+A_0041,15.0,18.0,HAYWARDS,brand,English,automatic
+A_0041,42.0,45.0,HAYWARDS 5000,brand,English,automatic
+A_0041,57.0,60.0,5000,brand,English,automatic
+A_0041,60.0,63.0,HAYWARDS 2000 / HAYWARDS 5000,brand,English,automatic
+A_0041,60.0,63.0,INDIA'S LARGEST SELLING STRONG BEERS.,tagline,English,automatic
+A_0042,0.0,2.0,JOHNNIE WALKER,brand,English,automatic
+A_0042,2.0,4.0,What happens when the game changes,caption,English,automatic
+A_0042,2.0,18.0,JOHNNIE WALKER / LUXE BLENDED WATER,brand,English,automatic
+A_0042,4.0,6.0,You keep moving,caption,English,automatic
+A_0042,6.0,8.0,You keep slaying,caption,English,automatic
+A_0042,12.0,14.0,KEEP WALKING,tagline,English,automatic
+A_0042,16.0,18.0,Because no matter how far you've come,caption,English,automatic
+A_0042,18.0,20.0,JOHNNIE WALKER / LUXE BLENDED WATER / KEEP WALKING,brand,English,automatic
+A_0043,46.0,50.0,Seagram's IMPERIAL BLUE,brand,English,automatic
+A_0043,46.0,50.0,men will be men,tagline,English,automatic
+A_0044,0.0,18.0,IMPERIAL BLUE / PACKAGED DRINKING WATER,brand,English,automatic
+A_0044,18.0,20.0,IMPERIAL BLUE / PACKAGED DRINKING WATER,brand,English,automatic
+A_0044,18.0,20.0,"BECAUSE, MEN WILL BE MEN.",tagline,English,automatic
+A_0045,2.0,4.0,IMPERIAL BLUE / PACKAGED DRINKING WATER / PRESENTS / Bae,brand,English,automatic
+A_0045,4.0,6.0,WITH ISHAAN / SID,credit,English,automatic
+A_0045,6.0,26.0,IMPERIAL BLUE / PACKAGED DRINKING WATER,brand,English,automatic
+A_0045,26.0,30.0,HAPPY VALENTINE'S DAY,caption,English,automatic
+A_0045,30.0,32.0,HAPPY VALENTINE'S DAY / #BecauseMenWillBeMen / IMPERIAL BLUE PACKAGED DRINKING WATER,tagline,English,automatic
+A_0046,2.0,16.0,IMPERIAL BLUE / Music CDs,brand,English,automatic
+A_0046,16.0,18.0,Music CDs,other,English,automatic
+A_0046,18.0,22.0,SEAGRAM'S / IMPERIAL BLUE / SUPERHITS / MEN WILL BE MEN,brand,English,automatic
+A_0046,18.0,22.0,MEN WILL BE MEN,tagline,English,automatic
+A_0047,0.0,2.0,Standard serve 30ml. / Drink Responsibly.,disclaimer,English,automatic
+A_0047,0.0,20.0,Antiquity BLUE,brand,English,automatic
+A_0047,0.0,20.0,"If not relevant, click on 'sponsored' to opt-out.",other,English,automatic
+A_0047,2.0,20.0,Drink Responsibly.,disclaimer,English,automatic
+A_0047,4.0,6.0,The RICHNESS of the aroma.,caption,English,automatic
+A_0047,6.0,8.0,The SMOOTHNESS of the blend.,caption,English,automatic
+A_0047,8.0,10.0,The intense FLAVOURS,caption,English,automatic
+A_0047,10.0,14.0,And the VIBRANT hues.,caption,English,automatic
+A_0047,14.0,16.0,There's plenty about the / ANTIQUITY EXPERIENCE,caption,English,automatic
+A_0047,16.0,18.0,For CREATIVE EXPRESSION,caption,English,automatic
+A_0047,18.0,20.0,ANTIQUITY BLUE PRESENTS / THE ARTIST'S EDITION / #INTHEMAKING,tagline,English,automatic
+A_0048,0.0,2.0,IN THE MAKING / WITH / ROHAN,caption,English,automatic
+A_0048,0.0,38.0,Drink Responsibly.,disclaimer,English,automatic
+A_0048,0.0,38.0,Communication only for those above 25.,disclaimer,English,automatic
+A_0048,20.0,22.0,2 HOURS AGO,caption,English,automatic
+A_0049,0.0,2.0,IN THE MAKING / WITH / AAHANA,other,English,automatic
+A_0049,0.0,40.0,Drink Responsibly.,warning,English,automatic
+A_0049,0.0,40.0,Communication only for those above 25.,disclaimer,English,automatic
+A_0050,0.0,2.0,"SEAGRAM'S IMPERIAL BLUE Superhits / "" ANNIVERSARY "" / 45 sec / 02 08 11",credit,English,automatic
+A_0050,48.0,52.0,SEAGRAM'S IMPERIAL BLUE Superhits / Men will be men,tagline,English,automatic
+A_0050,50.0,52.0,MUSIC CDs,disclaimer,English,automatic
+A_0051,15.0,18.0,BAGPIPER,brand,English,automatic
+A_0051,24.0,27.0,BAGPIPER,brand,English,automatic
+A_0051,78.0,81.0,BAGPIPER,brand,English,automatic
+A_0052,0.0,2.0,BAGPIPER / खूब जमेगा रंग... / bagpiper soda / final audio / opt 1 / 22/12/05,brand,Mixed,automatic
+A_0052,42.0,44.0,BAGPIPER / CLUB SODA / खूब जमेगा रंग...,brand,Mixed,automatic
+A_0053,8.0,12.0,केसर-युक्त विमल Elaichi,brand,Mixed,automatic
+A_0053,8.0,56.0,यह केसर का काल्पनिक / रचनात्मक चित्रण है।,disclaimer,Hindi,automatic
+A_0053,56.0,60.0,*विज्ञापन में दिखाये उत्पाद में चीनी मिली है। केसर विमल इलायची की विभिन्न सामग्रियों में से एक है। / *कैलोरी जागरूकों के लिए विमल इलायची दूसरे प्रकार में भी उपलब्ध है।,disclaimer,Hindi,automatic
+A_0053,58.0,60.0,केसर-युक्त विमल Elaichi,brand,Mixed,automatic
+A_0054,6.0,9.0,रु.1/- / केसर-युक्त / विमल / पान मसाला,brand,Hindi,automatic
+A_0054,57.0,63.0,पान मसाला खाना स्वास्थ्य के लिए हानिकारक है।,warning,Hindi,automatic
+A_0054,57.0,63.0,Daane Daane mein / kesar ka Dum,tagline,English,automatic
+A_0054,60.0,63.0,Re 1/- / केसर-युक्त / विमल / पान मसाला,brand,Hindi,automatic
+A_0055,56.0,60.0,"चांदी के वर्क वाली इलायची, चीनी मिली... केसर विमल इलायची की विभिन्न सामग्रियों में से एक है।",disclaimer,Hindi,automatic
+A_0055,58.0,60.0,Bolo Zubaan KESARI,tagline,Mixed,automatic
+A_0055,58.0,60.0,केसर युक्त विमल / Elaichi / Daane Daane mein kesar ka dum,brand,Mixed,automatic
+A_0056,6.0,10.0,"ये दृश्य एक्सपर्ट की देखरेख में फिल्माये गए हैं, कृपया इन्हें दोहराएं नहीं, खासकर बच्चे।",disclaimer,Hindi,automatic
+A_0056,12.0,16.0,"ये दृश्य एक्सपर्ट की देखरेख में फिल्माये गए हैं, कृपया इन्हें दोहराएं नहीं, खासकर बच्चे।",disclaimer,Hindi,automatic
+A_0056,22.0,24.0,"ये दृश्य एक्सपर्ट की देखरेख में फिल्माये गए हैं, कृपया इन्हें दोहराएं नहीं, खासकर बच्चे।",disclaimer,Hindi,automatic
+A_0056,44.0,48.0,यह केसर का काल्पनिक / रचनात्मक चित्रण है।,disclaimer,Hindi,automatic
+A_0056,52.0,60.0,"*विज्ञापन में दिखाये उत्पाद में केसर मिली है। केसर विमल इलायची की विभिन्न सामग्रियों में से एक है। / *कैलोरी जागरूकों के लिए विमल इलायची दूसरे प्रकार में भी उपलब्ध है। जिसमें कृत्रिम मिठास सोडियम सैकरीन (INS 954), सुक्रालोस (INS 955) व निओटेम (INS 961) मिली हुई है। बच्चों के लिए प्रस्तावित नहीं।",disclaimer,Hindi,automatic
+A_0056,58.0,60.0,बोलो जुबां केसरी,tagline,Hindi,automatic
+A_0056,58.0,60.0,केसर युक्त विमल Elaichi,brand,Mixed,automatic
+A_0058,3.0,93.0,EQUINOX,credit,English,automatic
+A_0058,90.0,93.0,KAMLA PASAND / FLAVOURS ELAICHI / Anokha Swad,brand,Mixed,automatic
+A_0058,93.0,96.0,Client & Brand - KP GROUP / Production Co & City - EQUINOX FILMS PVT LTD. MUMBAI / Director - NITIN PARMAR Executive Producer - MANOJ SHROFF / UKRAINE CREW / MARTINI SHOT / POST PRODUCTION / PRIME FOCUS LTD,credit,English,automatic
+A_0059,2.0,4.0,KAMLA PASAND / Celebrating 60 YEARS,brand,English,automatic
+A_0059,4.0,8.0,KAMLA PASAND / Celebrating 60,brand,English,automatic
+A_0059,10.0,12.0,कमला पसन्द / अनोखा स्वाद,brand,Hindi,automatic
+A_0059,14.0,16.0,कमला पसन्द,brand,Hindi,automatic
+A_0059,26.0,28.0,कमला पसन्द,brand,Hindi,automatic
+A_0059,28.0,30.0,Celebrating 60 YEARS of Anokha Swad,tagline,Mixed,automatic
+A_0059,28.0,30.0,KAMLA PASAND,brand,English,automatic
+A_0059,28.0,30.0,Chewing of Pan Masala is injurious to health. 0% Tobacco & no added Nicotine. Not for minors.,warning,English,automatic
+A_0060,84.0,93.0,KAMLA PASAND / PAN MASALA,brand,English,automatic
+A_0060,84.0,93.0,पान मसाला खाना स्वास्थ्य के लिए हानिकारक है। NOT FOR MINORS. 0% TOBACCO NO ADDED NICOTINE,warning,Mixed,automatic
+A_0060,87.0,93.0,Anokha Swad,tagline,English,automatic
+A_0060,93.0,96.0,"CLIENT / KP GROUP / BRAND / KAMLA PASAND / AGENCY / BUBNA ADVERTISING, DELHI / PRODUCTION HOUSE / EQUINOX FILMS PVT LTD, MUMBAI",credit,English,automatic
+A_0060,96.0,102.0,DIRECTOR / NITIN PARMAR / EXECUTIVE PRODUCER / MANOJ SHROFF / PRODUCER / SIA BHUYAN / DIRECTOR OF PHOTOGRAPHY / PABLO HERNANDEZ / DIRECTOT'S CHIEF ASSISTANT / ANNUM WARIS / WARDROBE STYLING (RAJNIESH) / RASHI GOEL / ACCOUNTS / VILAS SHELKE / TRAVEL BOOKINGS / NEXUS TRAVELS,credit,English,automatic
+A_0060,99.0,108.0,ISTANBUL CREW / PRODUCTION HOUSE / ISTANBULDOGZ / PRODUCER / DERYA TUZLUCA / JUNIOR PRODUCER / PELIN ULGEN / ART DIRECTOR / TURKER ISCI / LINE PRODUCER / AKSEL KAMBER / CHIEF AD / KORHAN KUTLU / PRODUCTION MANAGER / TOLGA DUNDAR / PRODUCTION ASSISTANT / ERKAN GULTEKIN / 2ND AD / SERDAR TAC / 3RD AD / ULAS OZDAG / ART DIRECTOR ASSISTANT / GOKSEL DEMIR / FOCUS PULLER / ORCUN OZKILINC / CAMERA ASSIATANT / ALI ACAR / GAFFER / FERAMUZ TUNA / CLAPPER/LOADER / ZEYNEP SECIL / MAKEUP / ELIF YOKUS / HAIR / HAKKI TEZEL,credit,English,automatic
+A_0060,108.0,114.0,"WARDROBE / ESRA BAYRAM / CASTING DIRECTOR / AYSEGUL PIYALE / LOCATION MANAGER / MUTLU YILMAZ / LOCATION ASSISTANT / GOKHAN DURAK / POST PRODUCTION SUPERVISOR / HEMANT HAZARE & VIBHAV JOSHI / EDITOR / KHUSHBOO AGARWAL & NITIN PARMAR / ONLINE EDITORS / AMIT CHITNIS, KEVIN MATHEW, DEEPAK PIAS, RAKESH MENON & BHANU TEJA (AFTER STUDIO)",credit,English,automatic
+A_0060,111.0,120.0,MUSIC & MUSIC PUBLISHER / VISHAL KHURANA / SINGER / VIJAY PRAKASH / SOUND RECORDIST / NEVILE DUBASH & SASHWAT (PLUGGIN STUDIOS) / ASSISTANT RECORDIST / AVDESH JHA / GUITAR / KALYAN BARUAH / PERCUSSIONS / NIKHIL KPOARDE / BASS GUITAR / SONU SANGAMESHWARAN / SCRATCH TRACK RECORDING / MELVIN SALANDAH (OCTAVIOUS STUDIOS) / LYRICIST / SHASHANK KUNWAR & VISHAL KHURANA / VOICE OVER / GAURAV CHOPRA,credit,English,automatic
+A_0060,114.0,123.0,"GRAPHICS / MITHIL DALVI (MINT STUDIO) / VFX AND GRAPHICS / MINT STUDIO, MUMBAI / POST PRODUCTION / AFTER STUDIO, MUMBAI / SOUND PRODUCTION / PLUGGIN STUDIO, MUMBAI / SPECIAL THANKS T0 / RAM MADHVANI / MUNNA DHIMAN / SALIM ARIF / PLUZZ STUDIO",credit,English,automatic
+A_0061,18.0,20.0,कमला पसन्द / सिल्वर कोटेड इलायची / अनोखा स्वाद,brand,Hindi,automatic
+A_0061,18.0,20.0,"विज्ञापन में दिखाए गए उत्पाद में सोडियम सैकरीन (INS 954), सुक्रालोज (INS 955) व नियोटेम (INS 961) मिली हुई है। बच्चों के लिए उचित नहीं। उत्पाद में चीनी नहीं मिलाई गई है।",disclaimer,Hindi,automatic
+A_0062,18.0,22.0,TULSI,brand,English,automatic
+A_0062,22.0,24.0,4 / 33-A / 2 / 01.04.09.23 / LA JAWAB / AJAB GUL / SULEMAN RAZZAQ,other,English,automatic
+A_0064,3.0,6.0,STATUTORY WARNING / CHEWING OF TOBACCO IS INJURIOUS TO HEALTH,warning,English,automatic
+A_0064,18.0,24.0,तुलसी (neon sign),brand,Hindi,automatic
+A_0064,57.0,66.0,तुलसी (neon sign),brand,Hindi,automatic
+A_0065,57.0,60.0,J. M. GROUP OF COMPANIES / Present,credit,English,automatic
+A_0065,57.0,63.0,गोवा 1000 पान मसाला,brand,Hindi,automatic
+A_0065,60.0,63.0,सिर्फ १ रुपया,tagline,Hindi,automatic
+A_0065,60.0,63.0,Statutory Warning : Chewing of PAN MASALA may be injurious to health,warning,English,automatic
+A_0066,42.0,45.0,गोवा 1000,brand,Hindi,automatic
+A_0066,57.0,63.0,गोवा / 1000 / पान मसाला,brand,Hindi,automatic
+A_0066,60.0,63.0,ऊंची खुशबू / ऊंचा स्वाद,tagline,Hindi,automatic
+A_0066,60.0,63.0,STATUTORY WARNING : CHEWING OF PAN MASALA MAY BE INJURIOUS TO HEALTH,warning,English,automatic
+A_0067,0.0,4.0,"GOA PAN MASALA / ""Rs 2"" / Ver. 1 / 30 sec (Hindi) / 08.02.11",credit,English,automatic
+A_0067,0.0,4.0,गोवा 1000 पान मसाला,brand,Hindi,automatic
+A_0067,26.0,28.0,गोवा 1000 पान मसाला,brand,Hindi,automatic
+A_0067,28.0,30.0,गोवा 1000 पान मसाला / अब २ रुपये में / ₹3/- ₹4/- ₹1/-,tagline,Hindi,automatic
+A_0067,28.0,34.0,Statutory Warning: Chewing Pan Masala is injurious to health. NOT FOR MINORS,warning,English,automatic
+A_0068,57.0,63.0,गोवा 1000 पान मसाला / GOA PAN MASALA,brand,Mixed,automatic
+A_0068,60.0,63.0,ऊंची खुशबु ऊंचा स्वाद,tagline,Hindi,automatic
+A_0068,60.0,63.0,STATUTORY WARNING: CHEWING OF TOBACCO & SUPARI IS INJURIOUS TO HEALTH,warning,English,automatic
+A_0069,2.0,4.0,"GOA PAN MASALA / ""Rs 2.5"" / Ver. 2 / 40 sec / 05.02.11",other,English,automatic
+A_0069,2.0,4.0,गोवा 1000 पान मसाला,brand,Hindi,automatic
+A_0069,40.0,48.0,Statutory Warning: Chewing Pan Masala is injurious to health.,warning,English,automatic
+A_0069,42.0,48.0,गोवा 1000 पान मसाला / 33% Extra / अब 2.50 रुपये में,brand,Hindi,automatic
+A_0072,0.0,28.0,SEAGRAM'S IMPERIAL BLUE Music CDs,brand,English,automatic
+A_0072,0.0,30.0,#MenWillBeMen,tagline,English,automatic
+A_0072,28.0,30.0,SEAGRAM'S IMPERIAL BLUE SUPERHITS MUSIC CDs,brand,English,automatic
+A_0072,28.0,30.0,MEN WILL BE MEN,tagline,English,automatic
+A_0072,28.0,30.0,www.facebook.com/IBMenWillBeMen,other,English,automatic
+B_0035,0.0,3.0,Sponge / Hindi– 30 Sec,other,English,automatic
+B_0035,34.0,36.0,तम्बाकू छोड़ो,tagline,Hindi,automatic
+B_0035,34.0,36.0,स्वास्थ्य और परिवार कल्याण मंत्रालय / भारत सरकार / राष्ट्रीय तम्बाकू नियंत्रण कार्यक्रम / द्वारा जनहित में जारी,credit,Hindi,automatic
+B_0037,28.0,30.0,धूम्रपान आपके लिए घातक है।,caption,Hindi,automatic
+B_0037,30.0,32.0,एक का धूम्रपान दूसरों के लिए भी घातक है।,caption,Hindi,automatic
+B_0037,36.0,38.0,Smoking Will Cost You / SMOKEFREE / www.secondhandsmokekills.in / Issued in public interest by / National Tobacco Control Program / Ministry of Health & Family Welfare Government of India / National Rural Health Mission,credit,English,automatic
+B_0038,0.0,2.0,Dhuan / SmokeFree / Eng / 30 sec,other,English,automatic
+B_0038,16.0,18.0,SMOKEFREE,other,English,automatic
+B_0038,22.0,24.0,No Smoking Area / Smoking here is an offence,other,English,automatic
+B_0038,28.0,30.0,No Smoking Area / Smoking here is an offence,other,English,automatic
+B_0038,32.0,36.0,SMOKEFREE / www.secondhandsmokekills.in,brand,English,automatic
+B_0038,32.0,36.0,Issued in public interest by / National Tobacco Control Program / Ministry of Health & Family Welfare / Government of India,credit,English,automatic
+B_0038,34.0,36.0,Smoking Will Cost You,tagline,English,automatic
+B_0039,0.0,4.0,SPEED CREATION / PRESENTS / A FILM BY / ABHINAV KURANE,credit,English,automatic
+B_0039,4.0,6.0,LATE,other,English,automatic
+B_0039,46.0,48.0,who is there?,caption,English,automatic
+B_0039,58.0,60.0,Quit before it's too / 'LATE' / -Abhinav Kurane,tagline,English,automatic
+B_0040,4.0,6.0,"""Let us raise The Wall against tobacco""",tagline,English,automatic
+B_0040,8.0,12.0,RAHUL DRAVID — THE GREAT WALL OF INDIA,caption,English,automatic
+B_0040,12.0,16.0,RAHUL DRAVID CHOSEN AS THE BRAND AMBASSADOR TO LEAD TOBACCO CONTROL CAMPAIGN,caption,English,automatic
+B_0040,18.0,20.0,WORLDWIDE KILLER ON THE LOOSE,caption,English,automatic
+B_0040,22.0,28.0,UNBEATEN AND IMMORTAL AT 200,caption,English,automatic
+B_0040,30.0,34.0,WANT TO PLAY A LONG INNINGS IN LIFE? / STAY AWAY FROM TOBACCO: TOBACCO KILLS!,warning,English,automatic
+B_0040,30.0,34.0,NO MORE TOBACCO21C,tagline,English,automatic
+B_0040,30.0,34.0,"Young people must take the lead in eliminating Tobacco in 21st Century / Mr Rahul Dravid / Tobacco Control Brand Ambassador for Ministry of Health and Family Welfare, Government Of India",caption,English,automatic
+B_0040,32.0,34.0,CAMPAIGN FACILITATED BY PUBLIC HEALTH FOUNDATION OF INDIA AND HRIDAY IN THE INTEREST OF PUBLIC HEALTH.,credit,English,automatic
+B_0040,34.0,36.0,"ISSUED IN PUBLIC INTEREST BY / Ministry of Health & Family Welfare Government of India / Choose LIFE, Not Tobacco. NATIONAL TOBACCO CONTROL PROGRAMME",credit,English,automatic
+B_0041,2.0,4.0,Om Prakash,caption,English,automatic
+B_0041,4.0,6.0,Om Prakash / Age 38,caption,English,automatic
+B_0041,8.0,10.0,Sunita (Wife) / Age 30,caption,English,automatic
+B_0041,16.0,18.0,2 weeks after surgery,caption,English,automatic
+B_0041,28.0,30.0,QUIT TOBACCO TODAY,tagline,English,automatic
+B_0041,28.0,30.0,FOR HELP CALL 1-800-11-2356 (TOLL FREE),helpline,English,automatic
+B_0041,28.0,30.0,Issued in public interest by / Ministry of Health and Family Welfare / Government of India / National Tobacco Control Program,credit,English,automatic
+B_0042,51.0,57.0,धूम्रपान के कारण ... १ मौत हर ४० सेकेंड में !,caption,Hindi,automatic
+B_0042,57.0,66.0,समझदार बनो... शुरुवात ही मत करो !,tagline,Hindi,automatic
+B_0042,69.0,72.0,INDIAN CANCER SOCIETY / हर सिगरेट कर्क रोग की ओर एक कदम है !,tagline,Mixed,automatic
+B_0043,32.0,36.0,Do not drink and drive,tagline,English,automatic
+B_0043,36.0,38.0,Please,tagline,English,automatic
+B_0044,0.0,30.0,शराब पीना सेहत के लिए हानिकारक है,warning,Hindi,automatic
+B_0044,2.0,4.0,""" आखरी सफर """,caption,Hindi,automatic
+B_0044,32.0,34.0,वाहन चलाते समय ...,caption,Hindi,automatic
+B_0044,34.0,36.0,"नशे से दूरी, है जरु",caption,Hindi,automatic
+B_0044,36.0,38.0,""" सड़क सुरक्षा",caption,Hindi,automatic
+B_0044,38.0,44.0,"मध्य प्रदेश पुलिस / पुलिस कमिश्नरेट इंदौर / हमारा तद्य सुगम, सुरक्षित, सुखद यातायात",brand,Hindi,automatic
+B_0045,0.0,2.0,Title: Drinking Drive / Duration: 30 Sec. / Language: Hindi,other,English,automatic
+B_0045,8.0,10.0,10 मिनट बाद,caption,Hindi,automatic
+B_0045,12.0,14.0,30 मिनट बाद,caption,Hindi,automatic
+B_0045,22.0,24.0,1 घंटे बाद,caption,Hindi,automatic
+B_0045,24.0,30.0,अल्कोहल का असर :,caption,Hindi,automatic
+B_0045,26.0,30.0,सोचने की क्षमता घटाता है / प्रतिक्रिया करने का समय बढ़ा देता है / सतर्कता में कमी लाता है,warning,Hindi,automatic
+B_0045,30.0,34.0,शराब पीकर गाड़ी चलाना / यानि मौत को दावत,tagline,Hindi,automatic
+B_0045,34.0,36.0,सड़क परिवहन और राजमार्ग मंत्रालय / भारत सरकार / द्वारा जनहित में जारी,credit,Hindi,automatic
+B_0046,69.0,75.0,Dont drink & drive,tagline,English,automatic
+B_0046,75.0,78.0,Actor's / Shekhar Malhotra / Abhishek Singh / Piyush Gautam / Gaurav Rathi,credit,English,automatic
+B_0046,78.0,81.0,"Story, Screenplay / Vishal Malhotra / Director of Photography / Abhijeet Randhave / Asst. D.O.P / Prateek jain",credit,English,automatic
+B_0046,81.0,84.0,Editor's / Vishal Malhotra / Kshitiz Kumar,credit,English,automatic
+B_0046,84.0,87.0,Directed By / Vishal Malhotra,credit,English,automatic
+B_0047,18,22,"No..it's second hand. Can't you see, I'm coming straight from the showroom",caption,English,automatic
+B_0047,24,26,Looks like top model,caption,English,automatic
+B_0047,30,33,I don't even consider anything below top model. Plus it's got ABS,caption,English,automatic
+B_0047,36,38,"ABS, what's that?",caption,English,automatic
+B_0047,48,51,Ok. Suppose car is at top speed and suddenly you have to brake then what happens?,caption,English,automatic
+B_0047,66,69,"My car has ABS, which means full control on brakes",caption,English,automatic
+B_0047,105,111,#BeTheBetterGuy,tagline,English,automatic
+B_0048,32,38,कृपया शराब पीकर गाड़ी न चलाएं,tagline,Hindi,automatic
+B_0048,38,40,Issued in public interest by,credit,English,automatic
+B_0048,38,40,MARUTI SUZUKI,brand,English,automatic
+B_0048,38,40,#SafeRoadsWithMaruti,tagline,English,automatic
+B_0049,6,10,"you have to hold on to the grass,",caption,English,automatic
+B_0049,24,26,and after that,caption,English,automatic
+B_0049,108,114,#Someoneiswaiting,tagline,English,automatic
+B_0050,3,8,Antony D'cruz,caption,English,automatic
+B_0050,75,77,ISSUED IN PUBLIC INTEREST BY CYBERABAD TRAFFIC POLICE,credit,English,automatic
+B_0050,75,77,ప్రజాహితార్థం సైబరాబాద్ ట్రాఫిక్ పోలీస్ వారిచే జారీ,credit,Telugu,automatic
+B_0050,75,77,CYBERABAD TRAFFIC POLICE,brand,English,automatic
+B_0051,26,28,மது,caption,Tamil,automatic
+B_0051,28,31,மதுவின் பயணம் மரணத்தின் வாசல்,tagline,Tamil,automatic
+B_0051,28,31,தினமலர்,brand,Tamil,automatic
+B_0051,28,31,மக்கள் பணியில் தினமலர் உண்மையின் உரைகல்,tagline,Tamil,automatic
+A_0074,6,12,FOUR SQUARE,brand,English,automatic
+A_0074,18,24,FOUR SQUARE,brand,English,automatic
+A_0074,20,24,Batting for India,tagline,English,automatic
+A_0075,57,59,FOUR SQUARE CRICKET GEAR,brand,English,automatic
+A_0075,60,62,You never know what you can become !,tagline,English,automatic
+A_0075,60,62,"For further information write to P.O. Box No. 222, New Delhi - 110 001",other,English,automatic
+A_0076,10,12,WILLS,brand,English,automatic
+A_0076,26,28,WILLS SPORT,brand,English,automatic
+A_0076,28,30,Wills Sport proudly supports the WILLS INDIAN TEAM,tagline,English,automatic
+A_0076,30,31,Apparel & Accessories available at select Club Stores,other,English,automatic
+A_0077,78,80,CHARMS,brand,English,automatic
+A_0078,44,48,WILLS SPORT proudly supports the WILLS INDIAN TEAM,tagline,English,automatic
+A_0078,44,48,WILLS SPORT,brand,English,automatic
+A_0079,44,46,WILLS KINGS,brand,English,automatic
+A_0079,44,46,YOURS.,tagline,English,automatic
+A_0079,40,44,JAZBA,other,English,automatic
+A_0080,0,3,WILLS MUSIC VIDEO 14-4-99,other,English,automatic
+A_0082,159,162,YOU'LL NEVER BE THE SAME AGAIN,tagline,English,automatic
+A_0082,165,168,SOME FILMS HAVE THE POWER TO CHANGE YOU,tagline,English,automatic
+A_0082,177,184,PRESENTING SEAGRAM'S ROYAL STAG BARREL SELECT LARGE SHORT FILMS CATEGORY,brand,English,automatic
+A_0082,177,184,19th MUMBAI FILM FESTIVAL (MAMI) Jio Star,credit,English,automatic
+A_0082,177,184,#MAKEITPERFECT,tagline,English,automatic
+B_0049,0.5,2.0,Drunk,caption,English,ai_reread
+B_0049,2.0,3.0,as described by the urban dictionary,caption,English,ai_reread
+B_0049,3.0,4.5,refers to a state,caption,English,ai_reread
+B_0049,4.5,7.0,"where in,",caption,English,ai_reread
+B_0049,7.0,8.5,to keep from falling of the earth,caption,English,ai_reread
+B_0049,8.5,10.0,sounds hilarious,caption,English,ai_reread
+B_0049,10.0,10.5,doesn't it?,caption,English,ai_reread
+B_0049,10.5,11.0,it's equally fun,caption,English,ai_reread
+B_0049,11.0,13.0,to be drunk too,caption,English,ai_reread
+B_0049,13.0,13.5,"try it,",caption,English,ai_reread
+B_0049,13.5,15.0,drink,caption,English,ai_reread
+B_0049,15.0,16.0,feel your body,caption,English,ai_reread
+B_0049,16.0,17.0,from your nose,caption,English,ai_reread
+B_0049,17.0,19.0,to your toes,caption,English,ai_reread
+B_0049,19.0,20.0,like a whirlpool,caption,English,ai_reread
+B_0049,20.0,21.5,of colours and laughter,caption,English,ai_reread
+B_0049,21.5,23.0,go on,caption,English,ai_reread
+B_0049,23.0,25.0,drink!,caption,English,ai_reread
+B_0049,25.0,26.0,one great session,caption,English,ai_reread
+B_0049,26.0,27.0,with your buddies,caption,English,ai_reread
+B_0049,27.0,28.0,take a few more shots,caption,English,ai_reread
+B_0049,28.0,29.5,before picking up your car keys,caption,English,ai_reread
+B_0049,29.5,31.0,yes,caption,English,ai_reread
+B_0049,31.0,32.0,do so,caption,English,ai_reread
+B_0049,32.0,33.0,why not?,caption,English,ai_reread
+B_0049,33.0,34.0,"we are young and wild and free,",caption,English,ai_reread
+B_0049,34.0,35.0,right?,caption,English,ai_reread
+B_0049,35.0,37.0,get into that driver's seat,caption,English,ai_reread
+B_0049,37.0,37.5,and rear up the engine,caption,English,ai_reread
+B_0049,37.5,39.0,pump up the music,caption,English,ai_reread
+B_0049,39.0,40.0,and add to the high,caption,English,ai_reread
+B_0049,40.0,42.0,roll down those windows,caption,English,ai_reread
+B_0049,42.0,43.0,"and just live,",caption,English,ai_reread
+B_0049,43.0,44.0,live,caption,English,ai_reread
+B_0049,44.0,45.0,and breathe,caption,English,ai_reread
+B_0049,45.0,45.5,that moment,caption,English,ai_reread
+B_0049,45.5,47.0,that one moment,caption,English,ai_reread
+B_0049,47.0,49.0,of perfection and true meaning,caption,English,ai_reread
+B_0049,49.0,50.0,and while you are,caption,English,ai_reread
+B_0049,50.0,51.5,truly living,caption,English,ai_reread
+B_0049,51.5,53.0,watch your car,caption,English,ai_reread
+B_0049,53.0,55.0,go out of control,caption,English,ai_reread
+B_0049,55.0,56.0,let the bellowing screams,caption,English,ai_reread
+B_0049,56.0,58.0,of your passengers,caption,English,ai_reread
+B_0049,58.0,59.0,blow out all the noises,caption,English,ai_reread
+B_0049,59.0,59.5,from your head,caption,English,ai_reread
+B_0049,59.5,61.0,fall into a pool,caption,English,ai_reread
+B_0049,61.0,61.5,of nothingness,caption,English,ai_reread
+B_0049,61.5,64.0,see a brief glimps,caption,English,ai_reread
+B_0049,64.0,65.0,of your mother's face flicker,caption,English,ai_reread
+B_0049,65.0,66.0,just like those lights,caption,English,ai_reread
+B_0049,66.0,68.0,that fascinated you,caption,English,ai_reread
+B_0049,68.0,69.0,"realise,",caption,English,ai_reread
+B_0049,69.0,70.0,in that one split second,caption,English,ai_reread
+B_0049,70.0,73.0,that you've given all you had,caption,English,ai_reread
+B_0049,73.0,75.0,one night,caption,English,ai_reread
+B_0049,75.0,76.0,remember,caption,English,ai_reread
+B_0049,76.0,77.0,how you will never see,caption,English,ai_reread
+B_0049,77.0,79.0,your girlfriend smile again,caption,English,ai_reread
+B_0049,79.0,80.0,how your brother,caption,English,ai_reread
+B_0049,80.0,81.0,is going to secretly,caption,English,ai_reread
+B_0049,81.0,82.0,lie awake,caption,English,ai_reread
+B_0049,82.0,83.5,under his blanket,caption,English,ai_reread
+B_0049,83.5,85.0,waiting for you,caption,English,ai_reread
+B_0049,85.0,86.0,how your parents,caption,English,ai_reread
+B_0049,86.0,87.0,are going to hate,caption,English,ai_reread
+B_0049,87.0,88.0,having to lose,caption,English,ai_reread
+B_0049,88.0,89.0,the most precious sign,caption,English,ai_reread
+B_0049,89.0,91.0,of their love,caption,English,ai_reread
+B_0049,91.0,92.0,and your dreams of,caption,English,ai_reread
+B_0049,92.0,93.0,a big job and good education,caption,English,ai_reread
+B_0049,93.0,95.0,are all going to drown,caption,English,ai_reread
+B_0049,95.0,96.0,just as you yourself,caption,English,ai_reread
+B_0049,96.0,97.5,are struggling to breath,caption,English,ai_reread
+B_0049,97.5,100.5,close our eyes,caption,English,ai_reread
+B_0049,101.0,102.0,and think twice,caption,English,ai_reread
+B_0049,102.0,105.0,before picking up those car keys,caption,English,ai_reread
+B_0049,105.0,106.0,trust your better judgment,caption,English,ai_reread
+B_0004,60.5,62.0,ज़िन्दगी चुनिए मौत नहीं,tagline,Hindi,ai_reread
+B_0004,60.5,62.0,Issued in public interest by,disclaimer,English,ai_reread
+B_0004,60.5,62.0,स्वास्थ्य एवं परिवार कल्याण मंत्रालय,credit,Hindi,ai_reread
+B_0004,60.5,62.0,National Health Mission,credit,English,ai_reread
+B_0004,60.5,62.0,National Tobacco Control Program,credit,English,ai_reread
+B_0019,15.0,16.0,SMOKEFREE,caption,English,ai_reread
+B_0019,24.5,25.0,Second-hand smoke kills,warning,English,ai_reread
+B_0019,24.5,25.0,Smoking is banned at all public places / Penalties apply,caption,English,ai_reread
+B_0019,20.5,29.0,No Smoking Area / Smoking here is an offence,caption,English,ai_reread
+B_0019,31.5,35.0,www.secondhandsmokekills.in,other,English,ai_reread
+B_0019,31.5,35.0,धूम्रपान पड़ेगा महंगा,tagline,Hindi,ai_reread
+A_0051,81.5,82.5,BAGPIPER CLUB SODA,brand,English,ai_reread
+A_0051,81.5,82.5,खूब जमेगा रंग...,tagline,Hindi,ai_reread
+A_0041,44.0,44.5,SUPER STRONG BEER,other,English,ai_reread
+A_0041,56.5,57.0,EXTRA STRONG BEER,other,English,ai_reread
+A_0064,9.5,10.5,Tulsi mix,brand,English,ai_reread
+A_0082,174.0,176.0,SUBMIT ENTRIES AT LARGESHORTFILMS.COM,other,English,ai_reread
+A_0005,1.5,1.5,NO SMOKING,warning,English,ai_reread
+A_0009,13.0,13.0,गोवा पान मसाला,brand,Hindi,ai_reread
+A_0009,13.0,13.0,केसर युक्त,caption,Hindi,ai_reread
+A_0009,13.0,13.0,न्यू पैक... नये स्वाद के साथ,tagline,Hindi,ai_reread
+A_0010,58.0,59.0,0% तम्बाकू / NO ADDED MAGNESIUM CARBONATE,caption,Mixed,ai_reread
+A_0028,87.5,88.5,KINGFISHER PREMIUM Calendar,brand,English,ai_reread
+A_0028,87.5,87.5,#UNITEDBYKINGFISHER,tagline,English,ai_reread
+A_0028,88.5,88.5,GOOD TIMES PARTNER,tagline,English,ai_reread
+A_0065,56.0,56.0,केसर युक्त,caption,Hindi,ai_reread
+A_0065,35.0,35.0,GOA 1000 PAN MASALA,brand,English,ai_reread
+A_0068,29.0,29.0,24 कैरेट खरा,tagline,Hindi,ai_reread
+A_0068,40.5,40.5,GOA GUTKHA,brand,English,ai_reread
+A_0078,47.0,47.0,Apparel & Accessories available at select Club Stores,caption,English,ai_reread
+A_0082,170.0,170.0,10 PERFECT SHORT FILMS WILL BE SHOWCASED AT THE MUMBAI FILM FESTIVAL,caption,English,ai_reread
+B_0004,32.0,32.0,100% सुरक्षित / ५ पैड,caption,Hindi,ai_reread

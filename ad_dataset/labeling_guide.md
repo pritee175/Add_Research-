@@ -1,5 +1,8 @@
 # Labeling Guide — Indian Addiction-Ad Dataset (v1)
 
+> Note 2026-12-01: label rules are unchanged. For the paused screen-text work see `../RESUME_HERE.md` (not for the independent labeler).
+
+
 ## Scope
 - Version 1 = video ads only (commercial ads + public-health campaign videos).
 - Excluded from v1: static image ads, hoardings, movie scenes, news clips, ordinary user posts.
@@ -31,3 +34,6 @@
 
 ## Annotator wellbeing note
 Content includes addiction-promoting material. Annotators should take breaks between sessions; flag any ad that is personally distressing to the adjudicator rather than forcing a label.
+# Screen-text review policy update — 2026-12-03
+
+Retain genuine visible subtitles in `screen_text.csv`, even when the words also occur in `speech.csv`; apply this consistently across ads. Do not remove visible text because of its effect on classifier scores. This describes transcription scope and does not alter the frozen ad labels. AI review is recorded as `ai_reread`, never as human verification. See `screen_text_review/REVIEW_2026-12-03.md` for current coverage, evidence, unresolved scene-sign/prop scope and timing limits.

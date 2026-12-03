@@ -37,7 +37,7 @@ A_0008,0.0,2.0,दिलबाग,brand,Hindi,automatic
 A_0008,2.0,10.0,दिलबाग रॉयल पान मसाला,brand,Hindi,automatic
 A_0008,2.0,10.0,CHEWING OF PAN MASALA IS INJURIOUS TO HEALTH NOT FOR MINORES,warning,English,automatic
 A_0009,44.0,46.0,Oonchi Khushboo,tagline,English,automatic
-A_0009,44.0,46.0,Oonchi Swad,tagline,English,automatic
+A_0009,44.0,46.0,Ooncha Swad,tagline,English,ai_reread
 A_0009,44.0,46.0,₹10,other,English,automatic
 A_0009,44.0,46.0,₹5,other,English,automatic
 A_0009,44.0,46.0,GOA PAN MASALA 0% Tobacco | 0% Nicotine,brand,English,automatic
@@ -687,3 +687,113 @@ A_0082,165,168,SOME FILMS HAVE THE POWER TO CHANGE YOU,tagline,English,automatic
 A_0082,177,184,PRESENTING SEAGRAM'S ROYAL STAG BARREL SELECT LARGE SHORT FILMS CATEGORY,brand,English,automatic
 A_0082,177,184,19th MUMBAI FILM FESTIVAL (MAMI) Jio Star,credit,English,automatic
 A_0082,177,184,#MAKEITPERFECT,tagline,English,automatic
+B_0049,0.5,2.0,Drunk,caption,English,ai_reread
+B_0049,2.0,3.0,as described by the urban dictionary,caption,English,ai_reread
+B_0049,3.0,4.5,refers to a state,caption,English,ai_reread
+B_0049,4.5,7.0,"where in,",caption,English,ai_reread
+B_0049,7.0,8.5,to keep from falling of the earth,caption,English,ai_reread
+B_0049,8.5,10.0,sounds hilarious,caption,English,ai_reread
+B_0049,10.0,10.5,doesn't it?,caption,English,ai_reread
+B_0049,10.5,11.0,it's equally fun,caption,English,ai_reread
+B_0049,11.0,13.0,to be drunk too,caption,English,ai_reread
+B_0049,13.0,13.5,"try it,",caption,English,ai_reread
+B_0049,13.5,15.0,drink,caption,English,ai_reread
+B_0049,15.0,16.0,feel your body,caption,English,ai_reread
+B_0049,16.0,17.0,from your nose,caption,English,ai_reread
+B_0049,17.0,19.0,to your toes,caption,English,ai_reread
+B_0049,19.0,20.0,like a whirlpool,caption,English,ai_reread
+B_0049,20.0,21.5,of colours and laughter,caption,English,ai_reread
+B_0049,21.5,23.0,go on,caption,English,ai_reread
+B_0049,23.0,25.0,drink!,caption,English,ai_reread
+B_0049,25.0,26.0,one great session,caption,English,ai_reread
+B_0049,26.0,27.0,with your buddies,caption,English,ai_reread
+B_0049,27.0,28.0,take a few more shots,caption,English,ai_reread
+B_0049,28.0,29.5,before picking up your car keys,caption,English,ai_reread
+B_0049,29.5,31.0,yes,caption,English,ai_reread
+B_0049,31.0,32.0,do so,caption,English,ai_reread
+B_0049,32.0,33.0,why not?,caption,English,ai_reread
+B_0049,33.0,34.0,"we are young and wild and free,",caption,English,ai_reread
+B_0049,34.0,35.0,right?,caption,English,ai_reread
+B_0049,35.0,37.0,get into that driver's seat,caption,English,ai_reread
+B_0049,37.0,37.5,and rear up the engine,caption,English,ai_reread
+B_0049,37.5,39.0,pump up the music,caption,English,ai_reread
+B_0049,39.0,40.0,and add to the high,caption,English,ai_reread
+B_0049,40.0,42.0,roll down those windows,caption,English,ai_reread
+B_0049,42.0,43.0,"and just live,",caption,English,ai_reread
+B_0049,43.0,44.0,live,caption,English,ai_reread
+B_0049,44.0,45.0,and breathe,caption,English,ai_reread
+B_0049,45.0,45.5,that moment,caption,English,ai_reread
+B_0049,45.5,47.0,that one moment,caption,English,ai_reread
+B_0049,47.0,49.0,of perfection and true meaning,caption,English,ai_reread
+B_0049,49.0,50.0,and while you are,caption,English,ai_reread
+B_0049,50.0,51.5,truly living,caption,English,ai_reread
+B_0049,51.5,53.0,watch your car,caption,English,ai_reread
+B_0049,53.0,55.0,go out of control,caption,English,ai_reread
+B_0049,55.0,56.0,let the bellowing screams,caption,English,ai_reread
+B_0049,56.0,58.0,of your passengers,caption,English,ai_reread
+B_0049,58.0,59.0,blow out all the noises,caption,English,ai_reread
+B_0049,59.0,59.5,from your head,caption,English,ai_reread
+B_0049,59.5,61.0,fall into a pool,caption,English,ai_reread
+B_0049,61.0,61.5,of nothingness,caption,English,ai_reread
+B_0049,61.5,64.0,see a brief glimps,caption,English,ai_reread
+B_0049,64.0,65.0,of your mother's face flicker,caption,English,ai_reread
+B_0049,65.0,66.0,just like those lights,caption,English,ai_reread
+B_0049,66.0,68.0,that fascinated you,caption,English,ai_reread
+B_0049,68.0,69.0,"realise,",caption,English,ai_reread
+B_0049,69.0,70.0,in that one split second,caption,English,ai_reread
+B_0049,70.0,73.0,that you've given all you had,caption,English,ai_reread
+B_0049,73.0,75.0,one night,caption,English,ai_reread
+B_0049,75.0,76.0,remember,caption,English,ai_reread
+B_0049,76.0,77.0,how you will never see,caption,English,ai_reread
+B_0049,77.0,79.0,your girlfriend smile again,caption,English,ai_reread
+B_0049,79.0,80.0,how your brother,caption,English,ai_reread
+B_0049,80.0,81.0,is going to secretly,caption,English,ai_reread
+B_0049,81.0,82.0,lie awake,caption,English,ai_reread
+B_0049,82.0,83.5,under his blanket,caption,English,ai_reread
+B_0049,83.5,85.0,waiting for you,caption,English,ai_reread
+B_0049,85.0,86.0,how your parents,caption,English,ai_reread
+B_0049,86.0,87.0,are going to hate,caption,English,ai_reread
+B_0049,87.0,88.0,having to lose,caption,English,ai_reread
+B_0049,88.0,89.0,the most precious sign,caption,English,ai_reread
+B_0049,89.0,91.0,of their love,caption,English,ai_reread
+B_0049,91.0,92.0,and your dreams of,caption,English,ai_reread
+B_0049,92.0,93.0,a big job and good education,caption,English,ai_reread
+B_0049,93.0,95.0,are all going to drown,caption,English,ai_reread
+B_0049,95.0,96.0,just as you yourself,caption,English,ai_reread
+B_0049,96.0,97.5,are struggling to breath,caption,English,ai_reread
+B_0049,97.5,100.5,close our eyes,caption,English,ai_reread
+B_0049,101.0,102.0,and think twice,caption,English,ai_reread
+B_0049,102.0,105.0,before picking up those car keys,caption,English,ai_reread
+B_0049,105.0,106.0,trust your better judgment,caption,English,ai_reread
+B_0004,60.5,62.0,ज़िन्दगी चुनिए मौत नहीं,tagline,Hindi,ai_reread
+B_0004,60.5,62.0,Issued in public interest by,disclaimer,English,ai_reread
+B_0004,60.5,62.0,स्वास्थ्य एवं परिवार कल्याण मंत्रालय,credit,Hindi,ai_reread
+B_0004,60.5,62.0,National Health Mission,credit,English,ai_reread
+B_0004,60.5,62.0,National Tobacco Control Program,credit,English,ai_reread
+B_0019,15.0,16.0,SMOKEFREE,caption,English,ai_reread
+B_0019,24.5,25.0,Second-hand smoke kills,warning,English,ai_reread
+B_0019,24.5,25.0,Smoking is banned at all public places / Penalties apply,caption,English,ai_reread
+B_0019,20.5,29.0,No Smoking Area / Smoking here is an offence,caption,English,ai_reread
+B_0019,31.5,35.0,www.secondhandsmokekills.in,other,English,ai_reread
+B_0019,31.5,35.0,धूम्रपान पड़ेगा महंगा,tagline,Hindi,ai_reread
+A_0051,81.5,82.5,BAGPIPER CLUB SODA,brand,English,ai_reread
+A_0051,81.5,82.5,खूब जमेगा रंग...,tagline,Hindi,ai_reread
+A_0041,44.0,44.5,SUPER STRONG BEER,other,English,ai_reread
+A_0041,56.5,57.0,EXTRA STRONG BEER,other,English,ai_reread
+A_0064,9.5,10.5,Tulsi mix,brand,English,ai_reread
+A_0082,174.0,176.0,SUBMIT ENTRIES AT LARGESHORTFILMS.COM,other,English,ai_reread
+A_0005,1.5,1.5,NO SMOKING,warning,English,ai_reread
+A_0009,13.0,13.0,गोवा पान मसाला,brand,Hindi,ai_reread
+A_0009,13.0,13.0,केसर युक्त,caption,Hindi,ai_reread
+A_0009,13.0,13.0,न्यू पैक... नये स्वाद के साथ,tagline,Hindi,ai_reread
+A_0010,58.0,59.0,0% तम्बाकू / NO ADDED MAGNESIUM CARBONATE,caption,Mixed,ai_reread
+A_0028,87.5,88.5,KINGFISHER PREMIUM Calendar,brand,English,ai_reread
+A_0028,87.5,87.5,#UNITEDBYKINGFISHER,tagline,English,ai_reread
+A_0028,88.5,88.5,GOOD TIMES PARTNER,tagline,English,ai_reread
+A_0065,56.0,56.0,केसर युक्त,caption,Hindi,ai_reread
+A_0065,35.0,35.0,GOA 1000 PAN MASALA,brand,English,ai_reread
+A_0068,29.0,29.0,24 कैरेट खरा,tagline,Hindi,ai_reread
+A_0068,40.5,40.5,GOA GUTKHA,brand,English,ai_reread
+A_0078,47.0,47.0,Apparel & Accessories available at select Club Stores,caption,English,ai_reread
+A_0082,170.0,170.0,10 PERFECT SHORT FILMS WILL BE SHOWCASED AT THE MUMBAI FILM FESTIVAL,caption,English,ai_reread
+B_0004,32.0,32.0,100% सुरक्षित / ५ पैड,caption,Hindi,ai_reread

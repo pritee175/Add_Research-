@@ -21,7 +21,7 @@ for a in ids:
         ty = o["text_type"] if o["text_type"] in TYPES else "other"
         if ty != "helpline" and WARN_RE.search(t):
             ty = "warning"
-        lang = o["language"] if o["language"] in ("Hindi", "English", "Mixed") else "English"
+        lang = (o.get("language") or "").strip() or "unknown"  # keep Tamil, Bengali, Marathi etc.; never assume English
         rows.append([a, o["start"], max(o["end"], o["start"]), t, ty, lang, "automatic"])
 rows.sort(key=lambda r: (r[0], r[1], r[2]))
 with open(os.path.join(ANN, "screen_text.csv"), "w", encoding="utf-8", newline="") as fh:

@@ -1,0 +1,46 @@
+embeddings: text_multilingual-e5-base.npz   ads: 112   folds: 25
+
+method             test acc  val F1           CV F1  CV acc       paired dF1 vs tfidf
+tfidf                  0.93    1.00  0.923±0.082   0.934   +0.000 (better 0/worse 0/same 25)
+embed                  0.93    1.00  0.941±0.061   0.949   +0.018 (better 9/worse 7/same 9)
+clip                   1.00    0.87  0.915±0.067   0.927   -0.008 (better 9/worse 13/same 3)
+tfidf+clip             1.00    0.93  0.958±0.074   0.967   +0.035 (better 13/worse 3/same 9)
+embed+clip             1.00    1.00  0.993±0.018   0.995   +0.071 (better 16/worse 0/same 9)
+tfidf+embed            0.93    1.00  0.954±0.072   0.962   +0.031 (better 11/worse 0/same 14)
+tfidf+embed+clip       1.00    1.00  0.970±0.057   0.976   +0.048 (better 14/worse 0/same 11)
+
+sanity check (re-run of existing models vs saved results_image_fusion.json): {'tfidf': {'rerun': 0.9225, 'saved': 0.9225, 'match': True}, 'clip': {'rerun': 0.9146, 'saved': 0.9146, 'match': True}, 'tfidf+clip': {'rerun': 0.958, 'saved': 0.958, 'match': True}}
+
+subsets (out-of-fold accuracy):
+subset                                   n             tfidf             embed              clip        tfidf+clip        embed+clip
+surrogate promotional                   28              0.99              1.00              0.87              1.00              1.00
+direct promotional (control)            43              0.96              0.98              0.98              1.00              1.00
+preventive non-institutional            13              0.68              0.72              0.85              0.77              0.95
+preventive NGO/government (control)     28              0.96              0.96              0.93              0.98              1.00
+all                                    112              0.93              0.95              0.92              0.97              0.99
+
+ads wrong most often:
+  tfidf             ['B_0014', 'B_0028', 'B_0044', 'A_0048', 'B_0048', 'B_0042']
+  embed             ['B_0015', 'B_0014', 'B_0029', 'A_0064', 'B_0044', 'B_0047', 'B_0049']
+  clip              ['A_0005', 'A_0017', 'B_0021', 'A_0046', 'B_0035', 'B_0037', 'A_0082', 'B_0004']
+  tfidf+clip        ['B_0021', 'B_0044', 'B_0014']
+  embed+clip        []
+  tfidf+embed       ['B_0014', 'B_0044', 'B_0048']
+  tfidf+embed+clip  ['B_0044', 'B_0014']
+
+fixed relative to tfidf (wrong for tfidf, right for the method):
+  embed             ['B_0028', 'A_0048', 'B_0042', 'B_0048']
+  clip              ['B_0014', 'B_0028', 'A_0048', 'B_0042', 'B_0044', 'B_0048']
+  tfidf+clip        ['B_0028', 'A_0048', 'B_0042', 'B_0048']
+  embed+clip        ['B_0014', 'B_0028', 'A_0048', 'B_0042', 'B_0044', 'B_0048']
+  tfidf+embed       ['B_0028', 'A_0048', 'B_0042']
+  tfidf+embed+clip  ['B_0028', 'A_0048', 'B_0042', 'B_0048']
+broken relative to tfidf (right for tfidf, wrong for the method):
+  embed             ['B_0015', 'B_0029', 'A_0064', 'B_0047', 'B_0049']
+  clip              ['B_0004', 'A_0005', 'A_0017', 'B_0021', 'A_0046', 'A_0072', 'B_0035', 'B_0037', 'A_0082']
+  tfidf+clip        ['B_0021']
+  embed+clip        []
+  tfidf+embed       []
+  tfidf+embed+clip  []
+
+saved C:\Users\tanvi\OneDrive\Desktop\FINAL_PROJECT_INTERNSHIP\Add_Research-\.tmp\experiments\screen_text_2026-12-03\before\baselines\results_text_embeddings_multilingual-e5-base.json

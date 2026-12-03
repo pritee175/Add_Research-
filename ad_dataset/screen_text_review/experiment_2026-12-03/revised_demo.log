@@ -1,0 +1,18 @@
+ad      true         predicted    P(promo)   title
+A_0004  promotional  promotional  0.90       unknown
+A_0012  promotional  promotional  0.72       Ranveer Singh Motivational Video | Royal Stag Mu
+A_0015  promotional  promotional  0.71       Rajshree Pan Masala Ad - Annu Kapoor
+A_0016  promotional  promotional  0.85       Blenders Pride
+A_0018  promotional  promotional  0.72       Pan Parag Pan Masala
+A_0024  promotional  promotional  0.78       Wills Cigarettes TV commercial from 1980's India
+B_0025  preventive   preventive   0.14       Union Health Secretary's Message on World No Tob
+B_0026  preventive   preventive   0.07       Short Film on Tobacco (Hindi)
+B_0027  preventive   preventive   0.23       Aaraam Viral | Smoking Awareness Short Film | Mi
+B_0028  preventive   preventive   0.44       It hurts (award-winning short film on smoking)
+B_0029  preventive   preventive   0.21       NASHA NAHI NAASH HAI (Short Film on Liquor Consu
+A_0033  promotional  promotional  0.67       Budweiser - Let your sound be seen. #BeAKing
+A_0034  promotional  promotional  0.77       Bira 91: #MakePlay (full ad)
+B_0031  preventive   preventive   0.26       तंबाखूला नाही म्हणा | National Tobacco Control P
+A_0038  promotional  promotional  0.68       GOLD FLAKE 
+
+15/15 correct on the held-out test ads (model trained on train+val only). 15 ads is small: 95% interval about 80-100%.

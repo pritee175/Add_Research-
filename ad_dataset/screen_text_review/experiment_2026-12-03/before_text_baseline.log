@@ -1,0 +1,5 @@
+majority       test acc 0.60 F1 0.38 | val F1 0.38 | CV F1 0.38±0.04 acc 0.62 | wrong often: ['B_0003', 'B_0013', 'B_0015', 'B_0018', 'B_0020', 'B_0026']
+speech         test acc 0.87 F1 0.86 | val F1 0.56 | CV F1 0.75±0.09 acc 0.77 | wrong often: ['B_0015', 'B_0018', 'B_0042', 'A_0035', 'A_0037', 'B_0044']
+screen         test acc 0.93 F1 0.93 | val F1 0.87 | CV F1 0.90±0.08 acc 0.91 | wrong often: ['B_0047', 'B_0021', 'B_0004', 'A_0003', 'A_0056', 'A_0027']
+screen_no_cues test acc 0.80 F1 0.80 | val F1 0.81 | CV F1 0.85±0.10 acc 0.86 | wrong often: ['B_0018', 'A_0007', 'A_0026', 'A_0003', 'A_0033', 'A_0047']
+speech+screen  test acc 0.93 F1 0.93 | val F1 1.00 | CV F1 0.92±0.08 acc 0.93 | wrong often: ['B_0044', 'B_0014', 'B_0028', 'B_0048', 'A_0048', 'B_0042']

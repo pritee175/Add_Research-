@@ -1,5 +1,10 @@
 # Project Status and Handover - Indian Addiction-Ad Dataset (v1)
 
+> **Latest experiment 2026-12-03:** revised text features, all baseline comparisons, separate TF-IDF+CLIP models and demo data rebuilt in isolation. Original baseline artifacts/code preserved. Screen-only CV F1 0.8951 → 0.9094, TF-IDF+CLIP 0.9580 → 0.9592, e5+CLIP 0.9932 → 0.9916; image-only unchanged. New fused model/demo: 15/15 on the familiar frozen test (regression check). Current report: `ad_dataset/screen_text_review/experiment_2026-12-03/README.md`. Earlier “not rerun” statements describe the preserved main-baseline state.
+
+> **Update 2026-12-03.** Done: CSV checks, denser frame sampling, language fix, and AI review of all 2,799 saved v2 frames for 30 flagged ads. December 1 added 95 rows and corrected 1; December 3 appended 15 more, preserving existing bytes (798 screen-text rows now). Pending: fine print, timing and source-artifact review, human checks, evaluations, optional second OCR, commit. The counts and scores below describe the data before these changes. Full record: `RESUME_HERE.md` and `ad_dataset/screen_text_review/REVIEW_2026-12-03.md`.
+
+
 Status as of 2026-11-28 (Round 4 added). Sections 0 and 5 are current; other sections keep the v1 history.
 
 ## 0. START HERE (teammates and AI agents)

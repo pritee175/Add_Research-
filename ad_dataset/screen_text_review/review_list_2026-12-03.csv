@@ -1,0 +1,60 @@
+priority,ad_id,label,duration_seconds,rows,problems
+1,A_0010,promotional,69,5,long ad (69s) with only 5 rows
+1,A_0051,promotional,85,5,long ad (85s) with only 5 rows
+1,A_0054,promotional,63,4,long ad (63s) with only 4 rows
+1,A_0058,promotional,101,3,long ad (101s) with only 3 rows
+1,A_0064,promotional,66,4,long ad (66s) with only 4 rows
+1,A_0066,promotional,61,4,long ad (61s) with only 4 rows
+1,A_0068,promotional,61,5,long ad (61s) with only 5 rows
+1,A_0075,promotional,62,3,long ad (62s) with only 3 rows
+1,A_0077,promotional,81,1,long ad (81s) with only 1 rows
+1,A_0080,promotional,140,1,long ad (140s) with only 1 rows
+1,B_0042,preventive,77,3,long ad (77s) with only 3 rows
+2,A_0004,promotional,22,8,text time past video length (x4)
+2,A_0009,promotional,42,8,text time past video length (x5)
+2,A_0024,promotional,unknown,2,"only 2 rows; duration unknown, times not checked against length"
+2,A_0030,promotional,unknown,1,"only 1 rows; duration unknown, times not checked against length"
+2,A_0037,promotional,unknown,2,"only 2 rows; duration unknown, times not checked against length"
+2,A_0043,promotional,54,2,only 2 rows
+2,A_0052,promotional,46,2,only 2 rows
+2,A_0061,promotional,20,2,only 2 rows
+2,B_0014,preventive,unknown,2,"only 2 rows; duration unknown, times not checked against length"
+2,B_0021,preventive,unknown,1,"only 1 rows; duration unknown, times not checked against length"
+4,A_0011,promotional,unknown,4,"duration unknown, times not checked against length"
+4,A_0012,promotional,unknown,7,"duration unknown, times not checked against length"
+4,A_0013,promotional,unknown,3,"duration unknown, times not checked against length"
+4,A_0014,promotional,unknown,6,"duration unknown, times not checked against length"
+4,A_0015,promotional,unknown,13,"duration unknown, times not checked against length"
+4,A_0016,promotional,unknown,5,"duration unknown, times not checked against length"
+4,A_0017,promotional,unknown,4,"duration unknown, times not checked against length"
+4,A_0018,promotional,unknown,6,"duration unknown, times not checked against length"
+4,A_0019,promotional,unknown,6,"duration unknown, times not checked against length"
+4,A_0021,promotional,unknown,4,"duration unknown, times not checked against length"
+4,A_0022,promotional,unknown,6,"duration unknown, times not checked against length"
+4,A_0023,promotional,unknown,3,"duration unknown, times not checked against length"
+4,A_0025,promotional,unknown,3,"duration unknown, times not checked against length"
+4,A_0026,promotional,unknown,5,"duration unknown, times not checked against length"
+4,A_0027,promotional,unknown,4,"duration unknown, times not checked against length"
+4,A_0028,promotional,unknown,4,"duration unknown, times not checked against length"
+4,A_0029,promotional,unknown,6,"duration unknown, times not checked against length"
+4,A_0032,promotional,unknown,3,"duration unknown, times not checked against length"
+4,A_0033,promotional,unknown,5,"duration unknown, times not checked against length"
+4,A_0034,promotional,unknown,3,"duration unknown, times not checked against length"
+4,A_0035,promotional,unknown,3,"duration unknown, times not checked against length"
+4,A_0036,promotional,unknown,3,"duration unknown, times not checked against length"
+4,B_0015,preventive,unknown,13,"duration unknown, times not checked against length"
+4,B_0016,unclear_mixed,unknown,44,"duration unknown, times not checked against length"
+4,B_0018,preventive,unknown,3,"duration unknown, times not checked against length"
+4,B_0019,preventive,unknown,8,"duration unknown, times not checked against length"
+4,B_0020,preventive,unknown,5,"duration unknown, times not checked against length"
+4,B_0022,preventive,unknown,8,"duration unknown, times not checked against length"
+4,B_0023,preventive,unknown,10,"duration unknown, times not checked against length"
+4,B_0025,preventive,unknown,13,"duration unknown, times not checked against length"
+4,B_0026,preventive,unknown,26,"duration unknown, times not checked against length"
+4,B_0027,preventive,unknown,17,"duration unknown, times not checked against length"
+4,B_0028,preventive,unknown,6,"duration unknown, times not checked against length"
+4,B_0029,preventive,unknown,6,"duration unknown, times not checked against length"
+4,B_0030,preventive,unknown,22,"duration unknown, times not checked against length"
+4,B_0031,preventive,unknown,8,"duration unknown, times not checked against length"
+4,B_0032,preventive,unknown,14,"duration unknown, times not checked against length"
+4,B_0033,preventive,unknown,9,"duration unknown, times not checked against length"

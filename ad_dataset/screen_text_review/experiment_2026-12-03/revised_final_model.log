@@ -1,0 +1,4 @@
+fused  test 15/15 = 1.00  Wilson95% [0.796, 1.0]  macro-F1 1.00  confusion(prev,promo) [[6, 0], [0, 9]]
+text   test 14/15 = 0.93  Wilson95% [0.702, 0.988]  macro-F1 0.93  confusion(prev,promo) [[5, 1], [0, 9]]
+image  test 15/15 = 1.00  Wilson95% [0.796, 1.0]  macro-F1 1.00  confusion(prev,promo) [[6, 0], [0, 9]]
+wrong on test: []
