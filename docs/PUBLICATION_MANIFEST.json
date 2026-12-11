@@ -1,0 +1,188 @@
+[
+  {
+    "path": "docs/papers/00-original-undated/ORIGINAL_DRAFT.pdf",
+    "source": "ieee_paper_submission (1).pdf",
+    "sha256": "93915a7892472deecb801c606423a460df2433cdd3f23ad0460c52b547eb1943",
+    "portable_path_redaction": false
+  },
+  {
+    "path": "docs/papers/2026-12-06/REVISED_MANUSCRIPT.md",
+    "source": "research_audit\\publication_review\\REVISED_MANUSCRIPT.md",
+    "sha256": "79ca940de7696779dae6f18de285278ec10079bae883702e1e73d9ec4de37740",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/papers/2026-12-08/RESEARCH_PAPER.pdf",
+    "source": "research_audit\\final_internship_20261208\\RESEARCH_PAPER.pdf",
+    "sha256": "e5b71838fd8757c9801b346a063890760fb4c296ded712fbf0f3332dd25af5c4",
+    "portable_path_redaction": false
+  },
+  {
+    "path": "docs/papers/2026-12-08/RESEARCH_PAPER.tex",
+    "source": "research_audit\\final_internship_20261208\\RESEARCH_PAPER.tex",
+    "sha256": "cd0e1f679aa3a05596a26855420e5d2840566a00661b578fe97aeedb7e35cedd",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/papers/2026-12-08/RESEARCH_PAPER.md",
+    "source": "research_audit\\final_internship_20261208\\RESEARCH_PAPER.md",
+    "sha256": "9d48da77c4f56a5def9e5ce326e3e3bf6e7aacf1e02ada78e7255bb84fd41089",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/papers/2026-12-08/architecture.pdf",
+    "source": "research_audit\\final_internship_20261208\\architecture.pdf",
+    "sha256": "50fa82b3a3fcfccb548cab3d02b3007b9d7257457703261ed7ab8bfd349308cf",
+    "portable_path_redaction": false
+  },
+  {
+    "path": "docs/papers/2026-12-08/architecture.svg",
+    "source": "research_audit\\final_internship_20261208\\architecture.svg",
+    "sha256": "7ed5650468c0a94829c71f38e169ec03128a9f570356f9df1a8c3b4822009781",
+    "portable_path_redaction": false
+  },
+  {
+    "path": "docs/reports/2026-12-08/PROJECT_REPORT.pdf",
+    "source": "research_audit\\final_internship_20261208\\PROJECT_REPORT.pdf",
+    "sha256": "3c0e4db36afca10062816b3730197c817d7978a9f1e8b2632f47f85644fe67ee",
+    "portable_path_redaction": false
+  },
+  {
+    "path": "docs/reports/2026-12-08/PROJECT_REPORT.md",
+    "source": "research_audit\\final_internship_20261208\\PROJECT_REPORT.md",
+    "sha256": "0f26add564e36acf3bed1b9a88357e1b91cfa1c7a2caffbd60c372242dda5178",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/evaluation/verified_results.csv",
+    "source": "research_audit\\final_internship_20261208\\verified_results.csv",
+    "sha256": "e9abdfceceae6ae03e154561983709fbc76fe8a66fe0365f5b900fcf36cbeed6",
+    "portable_path_redaction": false
+  },
+  {
+    "path": "docs/research/PAPER_CLAIM_VERIFICATION.md",
+    "source": "research_audit\\publication_review\\PAPER_CLAIM_VERIFICATION.md",
+    "sha256": "4cb48304992383e4fbf1e7b3fc1c8a4cab8599ffc42466f5543af2434b423b19",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/research/STATISTICAL_ANALYSIS_PLAN.md",
+    "source": "research_audit\\publication_review\\STATISTICAL_ANALYSIS_PLAN.md",
+    "sha256": "b60574f9e1ea560ab165d61ccb007f44bb0eee4eed211e0197f037e2f0712d84",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/evaluation/figures/architecture.pdf",
+    "source": "research_audit\\publication_review\\architecture.pdf",
+    "sha256": "f20caf6079a01edb55bb382f84b40334cd409fcbf661bbde2cc35e3d05fd8b02",
+    "portable_path_redaction": false
+  },
+  {
+    "path": "docs/evaluation/figures/architecture.svg",
+    "source": "research_audit\\publication_review\\architecture.svg",
+    "sha256": "2cdd5486c2cc2f4067f00a3557eaaca7f445c99eda34efd3f90d6d87e34ce538",
+    "portable_path_redaction": false
+  },
+  {
+    "path": "docs/evaluation/figures/dataset_distribution.pdf",
+    "source": "research_audit\\publication_review\\dataset_distribution.pdf",
+    "sha256": "84378471b41c4c35c6e0e4d3579733d9fb40283c2ea618f96c1e47e1c08dd6bf",
+    "portable_path_redaction": false
+  },
+  {
+    "path": "docs/evaluation/figures/dataset_distribution.svg",
+    "source": "research_audit\\publication_review\\dataset_distribution.svg",
+    "sha256": "92de096323603a489fbffd03ea7148365ce42f49f012b57b52e3de8f4765a02b",
+    "portable_path_redaction": false
+  },
+  {
+    "path": "docs/evaluation/figures/results_comparison.pdf",
+    "source": "research_audit\\publication_review\\results_comparison.pdf",
+    "sha256": "9af26eda71880ef4026459fc24f0f77e11e2a343b85f6a3004fbb86b98c80e96",
+    "portable_path_redaction": false
+  },
+  {
+    "path": "docs/evaluation/figures/results_comparison.svg",
+    "source": "research_audit\\publication_review\\results_comparison.svg",
+    "sha256": "55de87c2966139bdd3be31e084de376fcb331405d4c66c8da9ac337373a9953a",
+    "portable_path_redaction": false
+  },
+  {
+    "path": "docs/testing/historical/test_results.txt",
+    "source": "research_audit\\test_results.txt",
+    "sha256": "46aceb7979825631658ae362ad2f76e74192effadecf6bd02a3c4e0f7e4adc82",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/testing/historical/demo_test_results.txt",
+    "source": "research_audit\\demo_test_results.txt",
+    "sha256": "e45b2a25df9dce46b05211ab185550e58ed1169222669356da1a074b811e1dc0",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/testing/2026-12-06/regression_tests.txt",
+    "source": "research_audit\\publication_review\\regression_tests.txt",
+    "sha256": "8eb54df1b41d79c6f5528fe3a1f61dd2fda95edeca6ceb88b2bc9d3f62f70c13",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/testing/2026-12-06/video_tests.txt",
+    "source": "research_audit\\publication_review\\video_tests.txt",
+    "sha256": "11386fe9643363247bc2e1614bf4a9e7f8b5205e396718ce9052cd378c8dca76",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/testing/2026-12-06/video_demo_tests.txt",
+    "source": "research_audit\\publication_review\\video_demo_tests.txt",
+    "sha256": "e26d4e0d08b63e495220846f8d66aeaf6e3267937e0c0dd75ee2994e811cc65e",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/testing/2026-12-08/FINAL_CHECKS.json",
+    "source": "research_audit\\final_internship_20261208\\FINAL_CHECKS.json",
+    "sha256": "edb0da4705870713354925058ecbdb45333ed8b534989af8f3d5200b2e3bc064",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/evaluation/provenance/historical_v2_config.public.json",
+    "source": "research_audit\\runs\\historical_v2\\config.json",
+    "sha256": "ac0c9f2595c49833d735fa1491b0126bcf8b9b995bb40957f9edad6fdb7a7724",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/evaluation/provenance/corrected_v1_config.public.json",
+    "source": "research_audit\\runs\\corrected_v1\\config.json",
+    "sha256": "816253b6a5bacd4e2fc6309a31d252b9a320a713f45ad79bcb29b2b0a1ec5a01",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/research/PROTOCOL.md",
+    "source": "research_audit\\PROTOCOL.md",
+    "sha256": "3c7f79590ea8e9c4523f7bbf650342e82c198b6061ad9931fa8d77dfce8a8f46",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/research/RESULTS.md",
+    "source": "research_audit\\RESULTS.md",
+    "sha256": "7e0a485551729451e6ecf1ec01d6ff2089fdb4f14fed83da6c0f82f03c5e3a26",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/research/DEMO_GUIDE.md",
+    "source": "research_audit\\DEMO_GUIDE.md",
+    "sha256": "98307c7e76efadf0885c0304441c3cbf0c96a193b9d12898cba2a82e73c76952",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/research/HUMAN_VALIDATION_PROTOCOL.md",
+    "source": "research_audit\\HUMAN_VALIDATION_PROTOCOL.md",
+    "sha256": "7cd14a7b8600907562fa68211e71307d45aa4ecd5a7937289dd51d47e6e60dc1",
+    "portable_path_redaction": true
+  },
+  {
+    "path": "docs/research/PRESENTATION_FACTS.md",
+    "source": "research_audit\\PRESENTATION_FACTS.md",
+    "sha256": "3eafb780f9603ab80c00bcc57d8431d03d045e44cc3ea4ec4a8f6eabcc098874",
+    "portable_path_redaction": true
+  }
+]

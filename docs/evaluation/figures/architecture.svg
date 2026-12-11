@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="740" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 740 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="740" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="20" y="405" style="font-family: Helvetica; font-size: 16px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,810) scale(1,-1)">Video-level late fusion: existing main classifier</text>
+			<rect x="230" y="330" width="280" height="45" style="stroke: rgb(15%,39%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="242" y="353" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,706) scale(1,-1)">Video advertisement (unit of prediction)</text>
+			<rect x="20" y="200" width="320" height="95" style="stroke: rgb(15%,39%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="32" y="273" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,546) scale(1,-1)">Historical ASR + VLM screen text</text>
+			<text x="32" y="256" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,512) scale(1,-1)">TF-IDF: word 1-2, char_wb 2-5</text>
+			<text x="32" y="239" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,478) scale(1,-1)">Training-fold-only vocabulary/IDF</text>
+			<text x="32" y="222" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,444) scale(1,-1)">Balanced logistic regression, C=10</text>
+			<rect x="390" y="200" width="330" height="95" style="stroke: rgb(15%,39%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="402" y="273" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,546) scale(1,-1)">Sampled frames -&gt; frozen CLIP ViT-L/14</text>
+			<text x="402" y="256" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,512) scale(1,-1)">768-D frame projection, L2 normalize</text>
+			<text x="402" y="239" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,478) scale(1,-1)">Mean pool -&gt; L2 normalize</text>
+			<text x="402" y="222" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,444) scale(1,-1)">Balanced logistic regression, C=10</text>
+			<path d="M 300,330 L 180,295 Z" style="stroke: rgb(15%,39%,54%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 440,330 L 550,295 Z" style="stroke: rgb(15%,39%,54%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 180,200 L 300,160 Z" style="stroke: rgb(15%,39%,54%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 550,200 L 440,160 Z" style="stroke: rgb(15%,39%,54%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<rect x="190" y="110" width="365" height="50" style="stroke: rgb(15%,39%,54%); stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,95%,96%); fill-rule: evenodd;"/>
+			<text x="202" y="138" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,276) scale(1,-1)">p = (p_text + p_image) / 2</text>
+			<text x="202" y="121" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,242) scale(1,-1)">Promotional if p &gt; 0.5; preventive otherwise</text>
+			<text x="20" y="76" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,152) scale(1,-1)">Comparison: frozen multilingual E5 replaces TF-IDF; no encoder fine-tuning.</text>
+			<text x="20" y="55" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,110) scale(1,-1)">Live demo: user-supplied text; no automatic ASR/OCR. Empty text -&gt; image only.</text>
+			<text x="20" y="34" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,68) scale(1,-1)">Historical JPEG/timestamp sampling differs from live fractional RGB sampling.</text>
+			<text x="20" y="13" style="font-family: Helvetica; font-size: 11px;fill: rgb(8%,14%,21%); stroke:none;" transform="translate(0,26) scale(1,-1)">Product/source metadata and label reasons are not classifier inputs.</text>
+		</g>
+	</g>
+</svg>

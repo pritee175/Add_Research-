@@ -18,4 +18,5 @@ x = embed(a.video); txt = (a.transcript + ' ||| ' + a.screen) if (a.transcript.s
 lab, p, parts = mod.predict(txt, x); pos, neg = mod.top_words(txt) if txt else ([], [])
 s = X @ x; order = np.argsort(-s)[:3]
 print(json.dumps(dict(pred=lab, p=round(p, 3), parts={k: round(v, 3) for k, v in parts.items()}, pos=pos, neg=neg, image_only=txt is None,
+                      prediction_mode='live video', text_source='User-supplied transcript/screen text; no automatic ASR/OCR' if txt else 'No text supplied; image-only',
                       neighbours=[dict(id=ids[i], label=ads[ids[i]]['main_label'], sim=round(float(s[i]), 2), title=ads[ids[i]]['video_title'][:70]) for i in order]), ensure_ascii=False))

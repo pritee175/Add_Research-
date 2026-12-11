@@ -1,102 +1,76 @@
-# Indian Video Advertisements Related to Addiction-Causing Products
+# Indian Addiction-Related Video Advertisement Classification
 
-A research dataset of Indian video advertisements and a set of baseline classifiers that predict whether an ad is **promotional** (makes the product or brand attractive) or **preventive** (warns against use). Surrogate advertising, where a brand name is used to push another product, is included as a hard case.
+Research internship project distinguishing **promotional** and **preventive** messages using text, sampled images and late fusion. The application and verified internal evaluation are ready for team/mentor review. Independent generalization and publication acceptance are not claimed.
 
-## Dataset
+**Team review:** [Pull request #1](https://github.com/pritee175/Add_Research-/pull/1) targets `main` from `codex/research-validation`. No merge or force push has been performed.
 
-| | Count |
+## Latest deliverables
+
+| Deliverable | Link |
 |---|---|
-| Videos collected | 134 |
-| Usable | 113 |
-| Used for the binary task | 112 (71 promotional, 41 preventive) |
-| Unclear or mixed | 1 |
+| Final IEEE-style paper, 8 December 2026 | [PDF](docs/papers/2026-12-08/RESEARCH_PAPER.pdf), [LaTeX](docs/papers/2026-12-08/RESEARCH_PAPER.tex), [editable text](docs/papers/2026-12-08/RESEARCH_PAPER.md) |
+| Final project report | [PDF](docs/reports/2026-12-08/PROJECT_REPORT.pdf), [text](docs/reports/2026-12-08/PROJECT_REPORT.md) |
+| Previous manuscripts | [Chronological archive](docs/papers/README.md) |
+| Architecture | [SVG](docs/papers/2026-12-08/architecture.svg), [PDF](docs/papers/2026-12-08/architecture.pdf) |
+| Experiments and comparison tables | [Exact results](docs/evaluation/verified_results.csv), [methodology and evidence](docs/evaluation/README.md) |
+| Application and handover | [Demonstration](docs/handover/DEMONSTRATION.md), [handover](docs/handover/README.md), [excluded materials](docs/handover/EXCLUSIONS.md) |
+| Test evidence and progress | [Testing](docs/testing/README.md), [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md) |
 
-Products (usable ads): tobacco 44, alcohol 37, pan masala 29, elaichi 3. Languages are mainly Hindi and English, with a few Tamil, Bengali and Marathi ads.
+The paper is for mentor review. Author details, disclosures and venue-specific formatting need approval. Its PDF is an inspected IEEE-style rendering; the editable IEEEtran source was not compiled during finalization.
 
-For each ad the repository holds the source link, labels, speech transcript, on-screen text and sampled frames. Video files are not distributed. Labels are AI-assisted and reviewed by team members. See [the datasheet](ad_dataset/dataset_datasheet.md) and [the labeling guide](ad_dataset/labeling_guide.md).
+## Dataset and methodology
 
-## Method
+The register has 134 candidate entries; 112 binary-labeled ads are analyzed: 71 promotional and 41 preventive. Retained product counts: tobacco44, alcohol36, pan masala29, elaichi3. The team reported manually verifying all112 initially AI-assisted labels without corrections. Individual independent reviewer records were unavailable; **no agreement score is claimed**.
 
-- **Text:** TF-IDF (word and character n-grams) or frozen multilingual E5 embeddings, from speech and on-screen text.
-- **Image:** frozen CLIP ViT-L/14 embeddings of sampled frames.
-- **Classifier:** logistic regression for each branch; fusion averages the two probabilities.
-- **Evaluation:** 5x5 grouped cross-validation, grouped by campaign or brand.
+The main model uses word/character TF-IDF and frozen CLIP ViT-L/14 features, balanced logistic-regression heads and equal probability averaging. Frozen multilingual E5 is a comparison representation. Product/source metadata are diagnostic inputs only.
 
-## Results
+Corrected evaluation uses71 connected groups, five repetitions of five folds, both classes in every test fold and zero overlap of known related groups. Unknown semantic relationships can remain.
 
-Cross-validation on 112 ads:
+| Method | Historical macro-F1 | Corrected macro-F1 | Corrected accuracy |
+|---|---:|---:|---:|
+| TF-IDF | 0.9225 | 0.9487 | 0.9549 |
+| CLIP | 0.9146 | 0.9216 | 0.9270 |
+| TF-IDF + CLIP, main | 0.9580 | 0.9735 | 0.9766 |
+| E5 + CLIP, comparison | 0.9932 | 0.9900 | 0.9910 |
+| Product-only diagnostic | — | 0.8191 | 0.8300 |
+| Source-only diagnostic | — | 0.8622 | 0.8841 |
 
-| Model | Macro-F1 (mean +/- SD) |
+These are dependent repeated-CV summaries, not independent test accuracy. Original Round4 fusion remains12/14; post-result filtered11/11 is selective. Historical fixed-test15/15 does not establish perfect generalization. Unsupported CNN comparison numbers are excluded from the final paper.
+
+## Run the application
+
+On the existing project computer with preserved packages:
+
+```powershell
+.\Start-Demo.ps1
+# Or supply an existing Python 3.12 interpreter:
+.\Start-Demo.ps1 -PythonPath 'C:/path/to/python.exe'
+```
+
+Open http://127.0.0.1:8765. `-CpuOnly` selects stored-results/live-text operation. The launcher installs nothing, downloads no models and retrains nothing. See the [demo guide](docs/handover/DEMONSTRATION.md) for fresh CPU setup and required local assets.
+
+Stored cards reveal historical outputs; live text runs actual inference. Live video needs local CLIP weights and permitted videos. Fusion requires manually supplied transcript/screen text; automatic ASR/OCR is not integrated. CPU inference can take several minutes. The [offline fallback](research_audit/offline_demo.html) is explicitly stored-only.
+
+## Limitations and future work
+
+Small size, product/source confounding, incomplete independent annotation evidence, language imbalance, post-result exclusions and historical/live frame-sampling differences limit the findings. Independent unseen evaluation, duplicate adjudication and validated automatic speech/screen-text extraction remain future work. Acquisition and new experiments have stopped for this internship handover.
+
+## Contributors
+
+| Member | Documented contribution |
 |---|---|
-| Majority class | 0.38 +/- 0.04 |
-| Speech transcript only | 0.75 +/- 0.09 |
-| On-screen text only | 0.90 +/- 0.08 |
-| TF-IDF text | 0.92 +/- 0.08 |
-| CLIP image | 0.91 +/- 0.07 |
-| TF-IDF text + CLIP image | 0.96 +/- 0.07 |
-| E5 text | 0.94 +/- 0.06 |
-| E5 text + CLIP image | 0.99 +/- 0.02 |
+| **Ankita Narsing Lomte** ([AnkitaLomte26](https://github.com/AnkitaLomte26)) | Directed the documented validation and finalization workflow: evaluation corrections, application verification, evidence-preserving documentation, manuscript/handover preparation and this GitHub handover, with disclosed AI assistance. New commits use her identity; prior work is not reattributed. |
+| **Pritee Karpe** ([pritee175](https://github.com/pritee175)) | Team repository maintainer. Existing history records her account's dataset, baseline/evaluation and documentation contributions. Those commits and authorship are preserved. |
+| **Tanvi Mulik** | Named project collaborator and manuscript coauthor in the original documents. Available records do not establish a separate individual task allocation; none is invented. |
 
-- **Fixed test set (15 ads):** TF-IDF + CLIP is correct on 15. This is too few to be a main result.
-- **Later ads (Round 4), model trained before they were added:** correct on 12 of 14. After three Tamil and Telugu ads were excluded, a decision made after seeing these results, it is correct on 11 of 11.
-- **Weakest case:** preventive ads that are not in an official NGO or government style (13 ads, accuracy 0.77 for TF-IDF + CLIP).
+All three are credited in the original manuscript. Label verification was reported collectively, without individual reviewer-response attribution. This is not a finalized journal contribution statement.
 
-Full tables are in [baselines/README.md](baselines/README.md).
+**Mentor:** Rashmi Apte is separately acknowledged as the project guide/mentor in the original manuscript. Publication authorship remains for author/mentor approval.
 
-## Limitations
+AI assistance supported implementation, verification, documents and this handover. The team remains responsible for review and disclosure.
 
-- Small dataset; no preventive pan masala ads were found.
-- No independent human-human agreement score.
-- Labels were set partly from the same text the text models read.
-- Preventive and promotional ads usually differ in visual style, so high scores may partly reflect style rather than message.
-- Speech, on-screen text and several metadata fields are automatic and not fully verified.
-- "Surrogate" is a content-based research label, not a legal finding.
+## Sharing and preservation
 
-## Running the project
+The user approved public sharing of the curated papers, reports, code and documentation on11December2026. This handover adds no videos/audio, private reviewer records, credentials, new model weights or bulk archives. Existing upstream content/history is preserved; no teammate artifacts are silently removed or reattributed. See [exclusions](docs/handover/EXCLUSIONS.md).
 
-Requires Python 3.10 or later. Run commands from the repository root.
-
-```
-pip install -r requirements.txt
-python baselines/web_demo.py          # web demo at http://127.0.0.1:8765
-python baselines/demo.py --test-set   # predictions for the 15 test ads
-```
-
-To reproduce the results:
-
-```
-python baselines/extract_clip_features.py
-python baselines/extract_text_embeddings.py
-python baselines/text_baseline.py
-python baselines/image_fusion_baseline.py
-python baselines/final_model.py
-python baselines/hard_subsets.py
-python baselines/text_embedding_comparison.py
-python baselines/build_demo_data.py
-```
-
-The first two steps download the pretrained models. Features are already included, so they can be skipped.
-
-## Repository layout
-
-| Path | Contents |
-|---|---|
-| `ad_dataset/annotations/` | Ads, labels, speech, on-screen text, frame and evidence tables |
-| `ad_dataset/audio/`, `ad_dataset/frames/` | Extracted audio and sampled frames |
-| `ad_dataset/round4/` | Round 4 ads as first collected |
-| `ad_dataset/candidates/` | Candidate videos considered |
-| `ad_dataset/tools/` | Annotation sheet, label merging and split tools |
-| `baselines/` | Models, features, results and web demo |
-| `scripts/` | Data collection and processing pipeline |
-| `research_notes/` | Background research |
-
-## Future work
-
-1. More ads, especially preventive alcohol and pan masala.
-2. A public release of labels and links with a license.
-
-## Working rules
-
-- Never use label, annotator or search-target columns as model input.
-- Keep the train, validation and test splits frozen; do not re-run `make_splits.py` or `step3_assemble.py` on the existing data.
-- Do not commit videos or secrets. Edit CSV files with Python or a text editor, not Excel.
+Do not overwrite historical outputs, tune against reported scores or describe prepared validation scripts as completed independent evaluation. Public papers do not grant redistribution rights to third-party media.

@@ -4,6 +4,8 @@
 
 # environments and caches
 .venv/
+.venv-cpu/
+.venv-video/
 .venv_media/
 .venv-text/
 .hf_cache/
@@ -19,7 +21,51 @@ __pycache__/
 
 # videos exceed GitHub 100MB file limit
 ad_dataset/videos/
+/videos/
 
 # local drafts and working folders
 paper/
 ad_dataset/round4/*/
+
+# Local research provenance and private human-validation material
+research_context/
+research_audit/archive/
+research_audit/annotations/
+research_audit/unseen/
+
+# Explicit allowlist for public handover evidence.
+research_audit/*
+!research_audit/runs/
+research_audit/runs/*
+!research_audit/runs/historical_v2/
+!research_audit/runs/corrected_v1/
+research_audit/runs/**/config.json
+!research_audit/folds/
+research_audit/folds/*
+!research_audit/folds/corrected_v1/
+!research_audit/tables/
+!research_audit/offline_demo.html
+!research_audit/archive/
+research_audit/archive/*
+!research_audit/archive/manifest.json
+!research_audit/holdout_preparation/
+!research_audit/coordinator_review/
+research_audit/coordinator_review/*
+!research_audit/coordinator_review/interactive.html
+!research_audit/coordinator_review/decisions_template.csv
+*.zip
+*.mp4
+*.wav
+*.mp3
+*.joblib
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.pem
+*.key
+.env.*
+credentials*.json
+stored_tokens
+token
+/ieee_paper_submission*.pdf

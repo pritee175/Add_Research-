@@ -1,0 +1,31 @@
+test_blank_templates_cannot_generate_agreement (test_annotation.AnnotationTests.test_blank_templates_cannot_generate_agreement) ... ok
+test_known_agreement_examples (test_annotation.AnnotationTests.test_known_agreement_examples) ... ok
+test_packets_do_not_expose_original_ids_or_answers (test_annotation.AnnotationTests.test_packets_do_not_expose_original_ids_or_answers) ... ok
+test_invalid_and_missing_input (test_demo.DemoTests.test_invalid_and_missing_input) ... ok
+test_live_text_matches_actual_existing_model (test_demo.DemoTests.test_live_text_matches_actual_existing_model) ... ok
+test_portable_script_syntax_and_no_drive_literal (test_demo.DemoTests.test_portable_script_syntax_and_no_drive_literal) ... ok
+test_range_and_runtime_video_detection (test_demo.DemoTests.test_range_and_runtime_video_detection) ... ok
+test_real_stored_predictions_and_corrected_summary (test_demo.DemoTests.test_real_stored_predictions_and_corrected_summary) ... ok
+test_real_groups_separation_coverage_and_determinism (test_validation.CorrectedTests.test_real_groups_separation_coverage_and_determinism) ... ok
+test_transitive_alias_campaign_duplicate_and_unknown (test_validation.CorrectedTests.test_transitive_alias_campaign_duplicate_and_unknown) ... ok
+test_upstream_shuffle_regression_100_seeds (test_validation.CorrectedTests.test_upstream_shuffle_regression_100_seeds) ... ok
+test_youtube_id_case_sensitive (test_validation.CorrectedTests.test_youtube_id_case_sensitive) ... ok
+test_changed_inputs_and_overlap_rejected (test_validation.HistoricalTests.test_changed_inputs_and_overlap_rejected) ... ok
+test_historical_folds_and_majority (test_validation.HistoricalTests.test_historical_folds_and_majority) ... ok
+test_metrics_known_confusion (test_validation.HistoricalTests.test_metrics_known_confusion) ... ok
+test_original_inputs_exact (test_validation.HistoricalTests.test_original_inputs_exact) ... <repository-root>\baselines\image_fusion_baseline.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='<repository-root>\\ad_dataset\\annotations\\ads.csv' mode='r' encoding='utf-8'>
+  rd = lambda f: list(csv.DictReader(open(R / f, encoding='utf-8')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<repository-root>\baselines\image_fusion_baseline.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='<repository-root>\\ad_dataset\\annotations\\speech.csv' mode='r' encoding='utf-8'>
+  rd = lambda f: list(csv.DictReader(open(R / f, encoding='utf-8')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+<repository-root>\baselines\image_fusion_baseline.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='<repository-root>\\ad_dataset\\annotations\\screen_text.csv' mode='r' encoding='utf-8'>
+  rd = lambda f: list(csv.DictReader(open(R / f, encoding='utf-8')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_protected_artifacts_unchanged (test_validation.HistoricalTests.test_protected_artifacts_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 32.996s
+
+OK

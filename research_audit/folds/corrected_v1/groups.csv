@@ -1,0 +1,113 @@
+ad_id,group,brand,campaign_id,label
+B_0001,GROUP_B_0001,not_applicable,CAMP_SUNITA,preventive
+B_0002,GROUP_B_0002,not_applicable,CAMP_PASSIVE_SMOKE,preventive
+B_0003,GROUP_B_0003,not_applicable,CAMP_WHEN_YOU_QUIT,preventive
+B_0004,GROUP_B_0004,not_applicable,CAMP_FILM_DISCLAIMER,preventive
+B_0005,GROUP_B_0005,not_applicable,CAMP_SHADOW,preventive
+B_0006,GROUP_B_0001,not_applicable,CAMP_SUNITA,preventive
+B_0007,GROUP_B_0007,not_applicable,CAMP_MUKESH,preventive
+A_0001,GROUP_A_0001,Rajnigandha,,promotional
+A_0002,GROUP_A_0001,Rajnigandha,,promotional
+A_0003,GROUP_A_0003,Vimal,,promotional
+A_0004,GROUP_A_0004,Raj Niwas,,promotional
+A_0005,GROUP_A_0005,Dilbagh,,promotional
+A_0006,GROUP_A_0006,Shikhar,,promotional
+A_0007,GROUP_A_0007,Ganesh,,promotional
+A_0008,GROUP_A_0005,Dilbagh,,promotional
+A_0009,GROUP_A_0009,Goa,,promotional
+A_0010,GROUP_A_0010,Pan Vilas,,promotional
+B_0008,GROUP_B_0008,not_applicable,CAMP_I_DONT_BELIEVE,preventive
+B_0009,GROUP_B_0009,not_applicable,CAMP_SICKENING,preventive
+B_0010,GROUP_B_0010,not_applicable,CAMP_ARTERY,preventive
+B_0011,GROUP_B_0008,not_applicable,CAMP_I_DONT_BELIEVE,preventive
+B_0012,GROUP_B_0012,not_applicable,CAMP_CIGARETTE_BIDI_DAMAGE,preventive
+B_0013,GROUP_B_0003,not_applicable,CAMP_WHEN_YOU_QUIT,preventive
+B_0014,GROUP_B_0014,not_applicable,CAMP_GUILT_MTP,preventive
+B_0015,GROUP_B_0015,not_applicable,CAMP_YAMARAJ,preventive
+A_0011,GROUP_A_0011,McDowell's No.1,,promotional
+A_0012,GROUP_A_0012,Royal Stag,,promotional
+B_0018,GROUP_B_0018,not_applicable,CAMP_MOHFW_QUITLINE,preventive
+B_0019,GROUP_B_0019,not_applicable,CAMP_DHUAN,preventive
+B_0020,GROUP_B_0020,not_applicable,CAMP_BENEFITS_OF_QUITTING,preventive
+A_0013,GROUP_A_0013,Tulsi,,promotional
+A_0014,GROUP_A_0014,Kamla Pasand,,promotional
+A_0015,GROUP_A_0015,Rajshree,,promotional
+A_0016,GROUP_A_0016,Blenders Pride,,promotional
+A_0017,GROUP_A_0017,Officer's Choice,,promotional
+A_0018,GROUP_A_0018,Pan Parag,,promotional
+A_0019,GROUP_A_0019,Pan Bahar,,promotional
+A_0021,GROUP_A_0021,8PM,,promotional
+A_0022,GROUP_A_0022,Haywards 5000,,promotional
+A_0023,GROUP_A_0023,Raag,,promotional
+A_0024,GROUP_A_0024,Wills,,promotional
+A_0025,GROUP_A_0025,100 Pipers,,promotional
+B_0021,GROUP_B_0021,not_applicable,,preventive
+B_0022,GROUP_B_0022,not_applicable,,preventive
+B_0023,GROUP_B_0007,not_applicable,CAMP_MUKESH,preventive
+B_0025,GROUP_B_0025,not_applicable,CAMP_WNTD_MESSAGE,preventive
+A_0026,GROUP_A_0026,Red & White,,promotional
+A_0027,GROUP_A_0027,Chancellor,,promotional
+B_0026,GROUP_B_0026,not_applicable,,preventive
+B_0027,GROUP_B_0027,not_applicable,,preventive
+B_0028,GROUP_B_0028,not_applicable,,preventive
+A_0028,GROUP_A_0028,Kingfisher,,promotional
+A_0029,GROUP_A_0029,Tuborg,,promotional
+A_0030,GROUP_A_0030,Smirnoff,,promotional
+B_0029,GROUP_B_0029,not_applicable,,preventive
+A_0032,GROUP_A_0003,Vimal,,promotional
+A_0033,GROUP_A_0033,Budweiser,,promotional
+A_0034,GROUP_A_0034,Bira 91,,promotional
+A_0035,GROUP_A_0005,DB Siggnature (Dilbagh),,promotional
+A_0036,GROUP_A_0036,Contessa,,promotional
+A_0037,GROUP_A_0037,London Pilsner,,promotional
+B_0030,GROUP_B_0030,not_applicable,CAMP_WNTD_ASHOK_LEYLAND,preventive
+B_0031,GROUP_B_0031,not_applicable,CAMP_NTCP_MAHARASHTRA,preventive
+B_0032,GROUP_B_0032,not_applicable,CAMP_PHFI_DRAVID,preventive
+B_0033,GROUP_B_0033,not_applicable,CAMP_TEARS_YOU_APART,preventive
+A_0038,GROUP_A_0038,Gold Flake,,promotional
+A_0041,GROUP_A_0022,Haywards 5000,,promotional
+A_0042,GROUP_A_0042,Johnnie Walker,,promotional
+A_0043,GROUP_A_0043,Imperial Blue,,promotional
+A_0044,GROUP_A_0043,Imperial Blue,,promotional
+A_0045,GROUP_A_0043,Imperial Blue,,promotional
+A_0046,GROUP_A_0043,Imperial Blue,,promotional
+A_0047,GROUP_A_0047,Antiquity Blue,,promotional
+A_0048,GROUP_A_0047,Antiquity Blue,,promotional
+A_0049,GROUP_A_0047,Antiquity Blue,,promotional
+A_0050,GROUP_A_0043,Imperial Blue,,promotional
+A_0051,GROUP_A_0051,Bagpiper,,promotional
+A_0052,GROUP_A_0051,Bagpiper,,promotional
+A_0053,GROUP_A_0003,Vimal,,promotional
+A_0054,GROUP_A_0003,Vimal,,promotional
+A_0055,GROUP_A_0003,Vimal,,promotional
+A_0056,GROUP_A_0003,Vimal,,promotional
+A_0058,GROUP_A_0014,Kamla Pasand,,promotional
+A_0059,GROUP_A_0014,Kamla Pasand,,promotional
+A_0060,GROUP_A_0014,Kamla Pasand,,promotional
+A_0061,GROUP_A_0014,Kamla Pasand,,promotional
+A_0064,GROUP_A_0013,Tulsi,,promotional
+A_0065,GROUP_A_0009,Goa,,promotional
+A_0066,GROUP_A_0009,Goa,,promotional
+A_0067,GROUP_A_0009,Goa,,promotional
+A_0068,GROUP_A_0009,Goa,,promotional
+A_0069,GROUP_A_0009,Goa,,promotional
+A_0072,GROUP_A_0043,Imperial Blue,,promotional
+B_0035,GROUP_B_0035,not_applicable,CAMP_SPONGE,preventive
+B_0037,GROUP_B_0002,not_applicable,CAMP_PASSIVE_SMOKE,preventive
+B_0038,GROUP_B_0019,not_applicable,CAMP_DHUAN,preventive
+B_0040,GROUP_B_0032,not_applicable,CAMP_PHFI_DRAVID,preventive
+B_0041,GROUP_B_0001,not_applicable,CAMP_SUNITA,preventive
+B_0042,GROUP_B_0042,not_applicable,CAMP_ICS_ORAL,preventive
+B_0044,GROUP_B_0044,not_applicable,CAMP_TRAFFIC_AWARE_DD,preventive
+B_0045,GROUP_B_0045,not_applicable,CAMP_MORTH_DD,preventive
+B_0047,GROUP_B_0047,not_applicable,CAMP_HYUNDAI_BTBG,preventive
+B_0048,GROUP_B_0048,not_applicable,CAMP_MARUTI_DD,preventive
+B_0049,GROUP_B_0049,not_applicable,,preventive
+A_0074,GROUP_A_0074,Four Square,CAMP_FOURSQUARE,promotional
+A_0075,GROUP_A_0074,Four Square,CAMP_FOURSQUARE,promotional
+A_0076,GROUP_A_0024,Wills,CAMP_WILLS_TEAM,promotional
+A_0077,GROUP_A_0077,Charms,,promotional
+A_0078,GROUP_A_0024,Wills,CAMP_WILLS_TEAM,promotional
+A_0079,GROUP_A_0024,Wills,,promotional
+A_0080,GROUP_A_0024,Wills,CAMP_WILLS_TEAM,promotional
+A_0082,GROUP_A_0012,Royal Stag,,promotional

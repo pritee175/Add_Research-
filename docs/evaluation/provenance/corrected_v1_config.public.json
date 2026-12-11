@@ -1,0 +1,46 @@
+{
+  "protocol": "corrected",
+  "python": "3.12.16",
+  "threshold": 0.5,
+  "comparison_tolerance": 1e-06,
+  "command": [
+    "<repository-root>\\research_validation\\evaluate.py",
+    "--protocol",
+    "corrected",
+    "--folds",
+    "research_audit/folds/corrected_v1/folds.json",
+    "--out",
+    "research_audit/runs/corrected_v1"
+  ],
+  "input_sha256": {
+    "ad_dataset/annotations/ads.csv": "41f96d4789f92aac084f2f1a787a027820ef52e292cb799558341cdad47e48eb",
+    "ad_dataset/annotations/speech.csv": "be0eef0f7e7e1fb922dc26c595cb63e33da34de430003792e96d4624a273492c",
+    "ad_dataset/annotations/screen_text.csv": "57c5b7c71a13a8c269cd0ade96d27c67765d7aee811a5a005043d3c9d2869eff",
+    "ad_dataset/annotations/frames.csv": "a7d59c04311be2b163b790c2772026f35721f42a135ea464d47691a138beecc6",
+    "baselines/features/clip_vitl14_frames.npz": "8ea48316e2234ba97694c18c99e32e122708c7ee87099d2240559563bacaaace",
+    "baselines/features/text_multilingual-e5-base.npz": "d174e619e7972344d21f8ca3bbed2ac0d1f660e8a4178703b7174ef9ef0e70e0"
+  },
+  "folds_sha256": "6f7a29502484dc9f03b2a561ed94b84d96eaeea7048a84de2a770e1ab742e9f6",
+  "source_sha256": {
+    "research_validation\\data.py": "d5f632309c8cd8fc72871ef49cd9dab122ec7c870ee9492d1ec41959dc1ce644",
+    "research_validation\\evaluate.py": "fc0de272ed7638bb1311f378be539f87ec3d9e553aadc4e150f79e80141a593b",
+    "research_validation\\groups.py": "271175c4360f6c67196a0a85af33288834ef0061926dd073a06c0807633e3ac9",
+    "research_validation\\group_rules.json": "bdd405201c37ad5ec868bae121a47cad8b84bf11e194c7d9f786dc3742f710d1",
+    "research_validation\\__init__.py": "55c0c72c9dfe3db486728a54d2952528ea3922dcdeed89b30dde2e7145d12fed"
+  },
+  "methods": [
+    "tfidf",
+    "clip",
+    "embed",
+    "tfidf+clip",
+    "embed+clip",
+    "tfidf+embed",
+    "tfidf+embed+clip",
+    "majority",
+    "speech",
+    "screen",
+    "screen_no_cues",
+    "product_only",
+    "source_only"
+  ]
+}

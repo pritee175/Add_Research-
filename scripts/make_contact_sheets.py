@@ -1,7 +1,8 @@
 """Tile extracted keyframes (.tmp/vlm_frames/<ad>/<t>.jpg) into labelled 2x2 contact sheets in .tmp/vlm_sheets/<ad>/NN.jpg."""
 import cv2, os, sys, glob
 import numpy as np
-SRC = "E:/Research_FF/.tmp/vlm_frames"; OUT = "E:/Research_FF/.tmp/vlm_sheets"; W = 720
+from project_paths import ROOT
+SRC = ROOT + "/.tmp/vlm_frames"; OUT = ROOT + "/.tmp/vlm_sheets"; W = 720
 for ad in sys.argv[1:]:
     fs = sorted(glob.glob(f"{SRC}/{ad}/*.jpg"))
     os.makedirs(f"{OUT}/{ad}", exist_ok=True)

@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Coordinator duplicate decisions</title>
+<style>body{font:17px system-ui;max-width:1200px;margin:30px auto;padding:16px;background:#f4f6f8;color:#182536}section{background:white;padding:20px;margin:20px 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}video{width:100%;max-height:330px;background:black}textarea{width:95%;height:90px}input,button,select{padding:10px;margin:8px}label{display:block}small{display:block} @media(max-width:700px){.pair{grid-template-columns:1fr}}</style>
+<h1>Coordinator-only duplicate decisions</h1><p>Watch both complete clips with audio. Align edits using independent player controls. This page contains no model predictions or label answers. Do not distribute to blind annotators. Decisions do not change datasets or frozen groups.</p>
+<p>Save uses this browser's local storage. Export CSV after each session and keep backups; changing browser/profile/origin does not transfer progress.</p>
+<label>Reviewer name <input id="reviewer" autocomplete="off"></label><button id="export">Export saved decisions CSV</button><p id="status"></p><main id="pairs"></main>
+<script>
+const pairs=[['B_0002','B_0017'],['B_0003','B_0036'],['B_0007','B_0023'],['B_0019','B_0034'],['B_0043','B_0048']];
+const key='coordinator_duplicate_review_v1', saved=JSON.parse(localStorage.getItem(key)||'{}');
+const decisions=['','same_content_or_edit','same_campaign_different_creative','unrelated','uncertain'];
+for(const [a,b] of pairs){
+ const id=a+'_'+b,s=saved[id]||{},section=document.createElement('section');
+ section.innerHTML=`<h2>${a} / ${b}</h2><div class="pair"><div>${a}<video controls preload="metadata" src="../../ad_dataset/videos/${a}.mp4"></video></div><div>${b}<video controls preload="metadata" src="../../ad_dataset/videos/${b}.mp4"></video></div></div><label>Decision <select></select></label><label>Matching/differing time ranges and reasoning<textarea></textarea></label><button>Save this pair</button><small></small>`;
+ const select=section.querySelector('select'),reason=section.querySelector('textarea'),msg=section.querySelector('small');
+ for(const choice of decisions){const option=document.createElement('option');option.value=choice;option.textContent=choice||'Choose after reviewing';select.append(option);}
+ select.value=s.decision||'';reason.value=s.reason||'';msg.textContent=s.reviewed_at_utc?'Saved '+s.reviewed_at_utc:'';
+ section.querySelector('button').onclick=()=>{const reviewer=document.getElementById('reviewer').value.trim();if(!reviewer||!select.value||!reason.value.trim()){msg.textContent='Reviewer, decision and evidence are required.';return;}
+ saved[id]={ad_a:a,ad_b:b,decision:select.value,reviewer,reason:reason.value.trim(),reviewed_at_utc:new Date().toISOString()};localStorage.setItem(key,JSON.stringify(saved));msg.textContent='Saved locally. Export CSV to keep a backup.';document.getElementById('status').textContent=Object.keys(saved).length+' / 5 pairs saved';};
+ document.getElementById('pairs').append(section);
+}
+document.getElementById('status').textContent=Object.keys(saved).length+' / 5 pairs saved';
+document.getElementById('export').onclick=()=>{const fields=['ad_a','ad_b','decision','reviewer','reason','reviewed_at_utc'];const quote=x=>'"'+String(x??'').replaceAll('"','""')+'"';const rows=[fields,...pairs.map(([a,b])=>saved[a+'_'+b]).filter(Boolean).map(r=>fields.map(f=>r[f]))];const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([rows.map(r=>r.map(quote).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.download='coordinator_duplicate_decisions.csv';a.click();};
+</script></html>

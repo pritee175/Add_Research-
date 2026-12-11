@@ -1,0 +1,10 @@
+test_invalid_and_missing_input (test_demo.DemoTests.test_invalid_and_missing_input) ... ok
+test_live_text_matches_actual_existing_model (test_demo.DemoTests.test_live_text_matches_actual_existing_model) ... ok
+test_portable_script_syntax_and_no_drive_literal (test_demo.DemoTests.test_portable_script_syntax_and_no_drive_literal) ... ok
+test_range_and_runtime_video_detection (test_demo.DemoTests.test_range_and_runtime_video_detection) ... ok
+test_real_stored_predictions_and_corrected_summary (test_demo.DemoTests.test_real_stored_predictions_and_corrected_summary) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 12.064s
+
+OK

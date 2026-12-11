@@ -1,13 +1,14 @@
 """Extract deduplicated keyframes (one candidate every STEP s) for VLM screen-text reading."""
 import cv2, os, sys
 import numpy as np
+from project_paths import ROOT
 
 STEP = 2.0
 LONG_STEP = 3.0
-OUT = "E:/Research_FF/.tmp/vlm_frames"
+OUT = ROOT + "/.tmp/vlm_frames"
 
 def run(ad_id, max_frames=90):
-    cap = cv2.VideoCapture(f"E:/Research_FF/ad_dataset/videos/{ad_id}.mp4")
+    cap = cv2.VideoCapture(f"{ROOT}/ad_dataset/videos/{ad_id}.mp4")
     fps = cap.get(cv2.CAP_PROP_FPS) or 25
     dur = cap.get(cv2.CAP_PROP_FRAME_COUNT) / fps
     step = STEP if dur <= 60 else max(LONG_STEP, dur / max_frames)
