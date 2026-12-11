@@ -16,6 +16,8 @@ Excluded: newly supplied media, new model weights, environments/caches, credenti
 
 Validation commands: `git fetch origin`; `git diff --cached --check`; staged-file privacy/size/syntax gate; `git diff --name-only <base> HEAD -- baselines/models ad_dataset/annotations baselines/features baselines/results_round4.json` (empty); explicit Git push of codex/research-validation. Prior research/application test results are retained as dated evidence, not claimed rerun. README links target the curated final deliverables; remote tree/blob and final-author checks are the delivery gate. Reviewer acceptance and merging remain with the team.
 
+Remote verification caught Git's initial index retaining LF-normalized evidence after attributes were added: local summaries/predictions still matched their original COMPLETE fingerprints, but uploaded bytes differed only in CRLF handling. Explicitly restaged the unchanged evidence with `git add --renormalize` under `-text` attributes and added a separate preservation commit. No result value, experiment output file on disk or previous commit was rewritten. All five delivery commits use the same verified AnkitaLomte26 identity.
+
 This public progress copy removes workstation user paths. The full original local progress record is preserved privately. Earlier instructions and pending acquisition items below are historical and do not authorize restarting research.
 
 ## Current final scope — 8 December 2026
