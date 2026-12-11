@@ -1,0 +1,8 @@
+test_blank_frames_are_not_duplicate_evidence (test_media.MediaRegressionTests.test_blank_frames_are_not_duplicate_evidence) ... ok
+test_frame_hash_is_stable (test_media.MediaRegressionTests.test_frame_hash_is_stable) ... ok
+test_unknown_duration_metadata_does_not_mark_corruption (test_media.MediaRegressionTests.test_unknown_duration_metadata_does_not_mark_corruption) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.019s
+
+OK

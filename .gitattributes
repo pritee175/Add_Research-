@@ -4,3 +4,4 @@ research_audit/folds/** -text whitespace=cr-at-eol
 research_audit/tables/** -text whitespace=cr-at-eol
 research_audit/archive/manifest.json -text whitespace=cr-at-eol
 docs/** -text whitespace=cr-at-eol
+*.pdf binary

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-08",
+  "original_protected_hashes_passed": 35,
+  "expanded_protected_hashes_passed": 59,
+  "previous_manuscripts_unchanged": true,
+  "offline_fallback_unchanged": true,
+  "exact_result_rows_checked": 13,
+  "application_regression_tests": {
+    "passed": 5,
+    "failed": 0,
+    "seconds": 13.057,
+    "command": "Python 3.12 scripts/run_preserved_env.py --env video -m unittest discover -s tests -p test_demo.py -v"
+  },
+  "browser_current": {
+    "server_8765": true,
+    "launcher_8767": true,
+    "corrected_results_displayed": true,
+    "live_text_smoke_result": "preventive",
+    "live_text_displayed_p_promotional": 0.41,
+    "stored_video_duration_seconds": 30.58068,
+    "stored_video_ready_state": 4,
+    "stored_reveal": true,
+    "offline_page": true,
+    "updated_team_verification_wording": true
+  },
+  "live_video_evidence": "Previously verified: research_audit/media_restore_v1/browser_live_check.json; image-only/fused evidence retained without rerunning costly inference",
+  "paper_pages": 5,
+  "report_pages": 3,
+  "pdf_visual_review": "All 5 paper and 3 report pages inspected; readable tables, architecture and references; no clipping/overlap observed",
+  "tex_compilation": "Not executed; PDF is independently rendered IEEE-style review copy",
+  "failed_research_tests": 0,
+  "build_issue_resolved": "Reused ReportLab Drawing carried pagination state; fixed by per-document deep copy",
+  "render_warnings": "Poppler missing display-font warnings for Symbol/ArialUnicode; inspected pages showed no missing glyphs",
+  "dataset_acquisition_stopped": true,
+  "experiments_rerun": false,
+  "retrained": false,
+  "new_human_responses": false,
+  "new_holdout_predictions": false
+}
