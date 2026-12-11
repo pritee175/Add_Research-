@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "policy": "Connected components of normalized brand, campaign, YouTube ID, and explicitly documented duplicate links. Generic unknown/not-applicable values never connect ads. No label or prediction determines grouping.",
+  "brand_aliases": {"db siggnature dilbagh": "dilbagh"},
+  "alias_evidence": {"db siggnature dilbagh": "The existing ads.csv brand explicitly names Dilbagh in parentheses. Conservatively link this brand extension to Dilbagh; human brand-family review remains pending."},
+  "duplicate_pairs": [["B_0002", "B_0017"], ["B_0019", "B_0034"], ["B_0003", "B_0036"]],
+  "duplicate_evidence": "Existing ads.csv exclude_reason records these three duplicates; excluded rows remain excluded. No new content-duplicate assertions are made from embedding similarity or shared black frames.",
+  "wills": "All Wills rows connect through the brand even when CAMP_WILLS_TEAM is present. Campaign no longer overrides brand.",
+  "limits": "Known metadata relationships only. Raw-video duplicate/campaign audit and unrecorded brand aliases require team review. No unobserved corporate-parent ownership inferred."
+}

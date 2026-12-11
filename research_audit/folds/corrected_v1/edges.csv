@@ -1,0 +1,48 @@
+ad_id_1,ad_id_2,relationship,value
+B_0006,B_0001,campaign_id,camp sunita
+A_0002,A_0001,brand,rajnigandha
+A_0008,A_0005,brand,dilbagh
+B_0011,B_0008,campaign_id,camp i dont believe
+B_0013,B_0003,campaign_id,camp when you quit
+B_0023,B_0007,campaign_id,camp mukesh
+A_0032,A_0003,brand,vimal
+A_0035,A_0005,brand,dilbagh
+A_0041,A_0022,brand,haywards 5000
+A_0044,A_0043,brand,imperial blue
+A_0045,A_0043,brand,imperial blue
+A_0046,A_0043,brand,imperial blue
+A_0048,A_0047,brand,antiquity blue
+A_0049,A_0047,brand,antiquity blue
+A_0050,A_0043,brand,imperial blue
+A_0052,A_0051,brand,bagpiper
+A_0053,A_0003,brand,vimal
+A_0054,A_0003,brand,vimal
+A_0055,A_0003,brand,vimal
+A_0056,A_0003,brand,vimal
+A_0058,A_0014,brand,kamla pasand
+A_0059,A_0014,brand,kamla pasand
+A_0060,A_0014,brand,kamla pasand
+A_0061,A_0014,brand,kamla pasand
+A_0064,A_0013,brand,tulsi
+A_0065,A_0009,brand,goa
+A_0066,A_0009,brand,goa
+A_0067,A_0009,brand,goa
+A_0068,A_0009,brand,goa
+A_0069,A_0009,brand,goa
+A_0072,A_0043,brand,imperial blue
+B_0037,B_0002,campaign_id,camp passive smoke
+B_0038,B_0019,campaign_id,camp dhuan
+B_0040,B_0032,campaign_id,camp phfi dravid
+B_0041,B_0001,campaign_id,camp sunita
+A_0075,A_0074,brand,four square
+A_0075,A_0074,campaign_id,camp foursquare
+A_0076,A_0024,brand,wills
+A_0078,A_0024,brand,wills
+A_0078,A_0076,campaign_id,camp wills team
+A_0079,A_0024,brand,wills
+A_0080,A_0024,brand,wills
+A_0080,A_0076,campaign_id,camp wills team
+A_0082,A_0012,brand,royal stag
+B_0002,B_0017,documented_duplicate,
+B_0019,B_0034,documented_duplicate,
+B_0003,B_0036,documented_duplicate,

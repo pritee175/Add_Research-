@@ -1,0 +1,30 @@
+{
+  "coordinator": "",
+  "mentor": "",
+  "label_reviewers": [],
+  "human_labels_complete": false,
+  "group_disjoint_review_complete": false,
+  "group_review_record": "group_review.csv",
+  "agreement_report": "agreement.json",
+  "threshold": 0.5,
+  "frozen_at_utc": "",
+  "model_path": "baselines/models/model_all.joblib",
+  "model_sha256": "",
+  "files": {
+    "manifest.csv": "",
+    "labels.csv": "",
+    "exclusions.csv": "",
+    "group_review.csv": "",
+    "agreement.json": "",
+    "preprocessing.json": "",
+    "rater_1.csv": "",
+    "rater_2.csv": "",
+    "rater_3.csv": ""
+  },
+  "preprocessing_record": "preprocessing.json",
+  "raw_annotation_files": [
+    "rater_1.csv",
+    "rater_2.csv",
+    "rater_3.csv"
+  ]
+}
