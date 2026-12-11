@@ -2,7 +2,8 @@
 Ads with more than 30 kept frames use every 2nd frame (about 6 s spacing) to keep the number of sheets manageable."""
 import cv2, os, sys, glob
 import numpy as np
-SRC = "E:/Research_FF/.tmp/vlm_frames"; OUT = "E:/Research_FF/.tmp/r4_sheets"; W = 560
+from project_paths import ROOT
+SRC = ROOT + "/.tmp/vlm_frames"; OUT = ROOT + "/.tmp/r4_sheets"; W = 560
 for ad in sys.argv[1:]:
     fs = sorted(glob.glob(f"{SRC}/{ad}/*.jpg"), key=lambda f: float(os.path.basename(f)[:-4]))
     if len(fs) > 30: fs = fs[::2]

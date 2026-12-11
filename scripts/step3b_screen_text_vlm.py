@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Step 3b: build annotations/screen_text.csv from VLM-read keyframes (.tmp/vlm_out/<ad_id>.json). status = automatic."""
 import csv, json, os, re
-ROOT = r"E:\Research_FF"
+from project_paths import ROOT, ffmpeg, output_dir
 ANN = os.path.join(ROOT, "ad_dataset", "annotations")
 SRC = os.path.join(ROOT, ".tmp", "vlm_out")
 TYPES = {"brand", "warning", "helpline", "disclaimer", "tagline", "caption", "credit", "other"}
@@ -24,7 +24,8 @@ for a in ids:
         lang = o["language"] if o["language"] in ("Hindi", "English", "Mixed") else "English"
         rows.append([a, o["start"], max(o["end"], o["start"]), t, ty, lang, "automatic"])
 rows.sort(key=lambda r: (r[0], r[1], r[2]))
-with open(os.path.join(ANN, "screen_text.csv"), "w", encoding="utf-8", newline="") as fh:
+if not rows: raise SystemExit("No VLM text cache found; nothing written")
+with open(os.path.join(output_dir("vlm_text"), "screen_text.csv"), "w", encoding="utf-8", newline="") as fh:
     w = csv.writer(fh)
     w.writerow(["ad_id", "start_second", "end_second", "original_text", "text_type", "language", "correction_status"])
     w.writerows(rows)

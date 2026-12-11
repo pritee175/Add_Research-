@@ -4,7 +4,8 @@ Labels here are AI labels (ai_ann2-style: transcript + on-screen text + frames w
 Speech comes from the Sarvam cache (.scratch/asr_ocr_cache/*.asr_sarvam.json); on-screen text was read by the model from contact sheets
 (first and last sheets of each ad for the long ones, so it is PARTIAL, see README).  Usage: python scripts/round4_build.py"""
 import csv, json, os
-ROOT = 'E:/Research_FF'; OUT = ROOT + '/ad_dataset/round4'; os.makedirs(OUT, exist_ok=True)
+from project_paths import ROOT, ffmpeg, output_dir
+OUT = output_dir('round4_regenerated')
 INFO = json.load(open(ROOT + '/.tmp/round4_info.json'))
 ADS_COLS = list(csv.DictReader(open(ROOT + '/ad_dataset/annotations/ads.csv', encoding='utf-8')).__next__().keys())
 NOTE = 'Third-party YouTube upload ({ch}); round 4 candidate ({tg}), screened as keep on 2026-11-22; metadata AI-filled and unverified.'

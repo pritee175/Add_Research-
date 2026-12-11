@@ -3,7 +3,8 @@ extract 16 kHz mono audio, and cut keyframes (same settings as extract_keyframes
 Does not touch any existing annotation file. Usage: python scripts/round4_ingest.py"""
 import csv, os, shutil, subprocess, sys, json
 import cv2
-ROOT = 'E:/Research_FF'; FF = ROOT + '/.tmp/bin/ffmpeg.exe'
+from project_paths import ROOT, ffmpeg, output_dir
+FF = ffmpeg()
 # new id -> youtube id. A_ = promotional-targeted, B_ = preventive-targeted (project convention)
 MAP = {'B_0047': 'q9CGd9qMcjQ', 'B_0048': 'B3GMFO9B_iU', 'B_0049': '57HwsYBwJaE', 'B_0050': '-GdRAJpuEl4', 'B_0051': 'dazqdI-etLY', 'B_0052': 'tdTryL4ELoI',
        'A_0074': 'wIKA6pAewpg', 'A_0075': '1DGSaLVJby0', 'A_0076': 'XPQj5_5nF4o', 'A_0077': 'kfjNCbNJRqs', 'A_0078': 'k0tELT5NVWY',

@@ -8,9 +8,9 @@ usage: step2d_asr_sarvam.py [ad_id ...]   (run with .venv_media python; needs `r
 import glob, json, os, subprocess, sys, tempfile, time
 import requests
 
-ROOT = r"E:\Research_FF"
+from project_paths import ROOT, ffmpeg, output_dir
 CACHE = os.path.join(ROOT, ".scratch", "asr_ocr_cache")
-FFMPEG = os.path.join(ROOT, ".tmp", "bin", "ffmpeg.exe")
+FFMPEG = ffmpeg()
 URL = "https://api.sarvam.ai/speech-to-text"
 CHUNK_S = 25
 MIN_S = 10

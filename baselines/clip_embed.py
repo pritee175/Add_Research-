@@ -1,7 +1,8 @@
 """Embed a video as the mean of CLIP ViT-L/14 image embeddings of 5 evenly spaced frames.
 Same model and revision as extract_clip_features.py (openai/clip-vit-large-patch14 @ 32bd642), but low-memory:
 only the image tower is read from the safetensors file (plain file reads, no memory map) and kept in float16 (~0.6 GB),
-so it also runs on a laptop with little free RAM. Embeddings match the stored float32 ones to cosine >= 0.999 (checked in README)."""
+so it also runs on a laptop with little free RAM. Live fractional frame sampling can
+differ from historical manifest/JPEG sampling; compare them separately."""
 import os, sys, json, pathlib
 os.environ.setdefault('HF_HOME', str(pathlib.Path(__file__).resolve().parents[1] / '.hf_cache'))
 import numpy as np
@@ -37,9 +38,12 @@ def embed(path):
     if 'm' not in _C: _load()
     clip, proc = _C['m']
     cap = cv2.VideoCapture(str(path)); n = cap.get(cv2.CAP_PROP_FRAME_COUNT); ims = []
-    for f in (.1, .3, .5, .7, .9):
-        cap.set(cv2.CAP_PROP_POS_FRAMES, int(n * f)); ok, fr = cap.read()
-        if ok: ims.append(Image.fromarray(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)))
+    try:
+        for f in (.1, .3, .5, .7, .9):
+            cap.set(cv2.CAP_PROP_POS_FRAMES, int(n * f)); ok, fr = cap.read()
+            if ok: ims.append(Image.fromarray(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)))
+    finally:
+        cap.release()
     if not ims: sys.exit('could not read frames from the video')
     return embed_images(ims)
 

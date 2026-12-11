@@ -1,0 +1,5 @@
+# Install the CPU-only torch wheel first; see PROJECT_PROGRESS.md.
+# Keep classifier versions identical to the protected CPU environment.
+-r requirements.txt
+# Bundled FFmpeg for full audio/video decoding validation; no GPU toolkit.
+imageio-ffmpeg==0.6.0
