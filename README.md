@@ -55,13 +55,7 @@ Stored cards reveal historical outputs; live text runs actual inference. Live vi
 
 Small size, product/source confounding, incomplete independent annotation evidence, language imbalance, post-result exclusions and historical/live frame-sampling differences limit the findings. Independent unseen evaluation, duplicate adjudication and validated automatic speech/screen-text extraction remain future work. Acquisition and new experiments have stopped for this internship handover.
 
-## Contributors
 
-| Member | Documented contribution |
-|---|---|
-| **Ankita Narsing Lomte** ([AnkitaLomte26](https://github.com/AnkitaLomte26)) | Directed the documented validation and finalization workflow: evaluation corrections, application verification, evidence-preserving documentation, manuscript/handover preparation and this GitHub handover, with disclosed AI assistance. New commits use her identity; prior work is not reattributed. |
-| **Pritee Karpe** ([pritee175](https://github.com/pritee175)) | Team repository maintainer. Existing history records her account's dataset, baseline/evaluation and documentation contributions. Those commits and authorship are preserved. |
-| **Tanvi Mulik** | Named project collaborator and manuscript coauthor in the original documents. Available records do not establish a separate individual task allocation; none is invented. |
 
 All three are credited in the original manuscript. Label verification was reported collectively, without individual reviewer-response attribution. This is not a finalized journal contribution statement.
 
